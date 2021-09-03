@@ -6,7 +6,11 @@
 
 ## Nivel 1
 
-[Vídeo 1.P01: Introducción](https://www.youtube.com/watch?v=GYwPDZaoAf4&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=1)
+* [Vídeo 1.P01: Introducción](https://www.youtube.com/watch?v=GYwPDZaoAf4&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=1)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/GYwPDZaoAf4/0.jpg)](https://www.youtube.com/watch?v=GYwPDZaoAf4&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=1)
+
+
 
 ### Instalación WinAPE en Ubuntu Linux
 
