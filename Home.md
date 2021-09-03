@@ -32,10 +32,11 @@ Para configurar WinApe para trabajar en el curso vamos a la opción `Settings/Di
 
 Así es como deben quedar las opciones:
 
-(Dibujo)
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-2/conf-02.png)
+
+Las opciones señaladas por flechas rojas son las que se han cambiado
 
 TODO:
-* Pantallazos de configuración de winape
 * Instalación de cpctelera
 * Ejecución de winApe desde cpctelera 
 
