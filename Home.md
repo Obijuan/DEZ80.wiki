@@ -10,3 +10,20 @@
 
 ## Reto 1.1
 
+* Código máquina: `3E 88 32 00 C0 18 FE`
+* Almacenado en dirección 0x4000
+* Resultado de la ejecución:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Reto-1.1/pant-01.png)
+
+
+* Programa desensamblado:
+```asm
+LD A,#88
+LD (#C000),A
+JR #4005
+```
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Reto-1.1/pant-02.png)
+
+
