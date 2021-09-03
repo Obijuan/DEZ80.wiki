@@ -98,14 +98,22 @@ Do you already have WinAPE installed (y/n)?n
 ```
 La primera vez se detecta que winape NO está instalado y si le indicamos que no lo tenemos instalado lo descarga automáticamente, lo instala y lo ejecuta
 
-Las siguientes veces se ejecutará directamente al ejecutar el mismo script:
+#### Ejecución de winape
+
+Si ya está instalado winape, bastará con ejecutar este script:
 
 ```
 cpct_winape
 ```
 
-### Reto 1.1
-* [Vídeo 1.P03](https://www.youtube.com/watch?v=NxI2kBarAhw&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=5)  
+Winape arrancará directamente
+
+### Reto 1.1: Pintar un pixel rojo en la pantalla
+
+* [Vídeo: DEZ80 1.P03](https://www.youtube.com/watch?v=NxI2kBarAhw&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=5)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/NxI2kBarAhw/0.jpg)](https://www.youtube.com/watch?v=NxI2kBarAhw&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=5)
+
 * Código máquina: `3E 88 32 00 C0 18 FE`
 * Almacenado en dirección `0x4000`
 * Explicación: Almacenar el valor 0x88 en la dirección 0xC000 (Memoria de video). Esto hace que aparezca un pixel rojo en la esquina superior izquierda
