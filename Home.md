@@ -21,7 +21,10 @@ Descripción del contenido del curso:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/aItoD7OfdkM/0.jpg)](https://www.youtube.com/watch?v=aItoD7OfdkM&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=3)
 
-
+TODO:
+* Pantallazos de configuración de winape
+* Instalación de cpctelera
+* Ejecución de winApe desde cpctelera 
 
 ### Reto 1.1
 * [Vídeo 1.P03](https://www.youtube.com/watch?v=NxI2kBarAhw&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=5)  
