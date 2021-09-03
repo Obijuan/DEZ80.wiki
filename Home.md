@@ -131,7 +131,7 @@ JR #4005
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Reto-1.1/pant-02.png)
 
-### Practica: Jugando con el código
+### Jugando con el código
 
 * [Vídeo: DEZ80 1.P04](https://www.youtube.com/watch?v=bdkhjQDioHY&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=6)
 
