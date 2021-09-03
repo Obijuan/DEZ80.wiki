@@ -8,8 +8,12 @@
 
 [Vídeo 1.P01: Introducción](https://www.youtube.com/watch?v=GYwPDZaoAf4&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=1)
 
-## Reto 1.1
+### Instalación WinAPE en Ubuntu Linux
 
+[Vídeo 2.P02](https://www.youtube.com/watch?v=aItoD7OfdkM&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=3)
+
+### Reto 1.1
+* [Vídeo 1.P03](https://www.youtube.com/watch?v=NxI2kBarAhw&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=5)  
 * Código máquina: `3E 88 32 00 C0 18 FE`
 * Almacenado en dirección `0x4000`
 * Resultado de la ejecución:
