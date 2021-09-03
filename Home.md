@@ -17,7 +17,11 @@ Descripción del contenido del curso:
 
 ### Instalación WinAPE en Ubuntu Linux
 
-[Vídeo 2.P02](https://www.youtube.com/watch?v=aItoD7OfdkM&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=3)
+* [Vídeo 2.P02](https://www.youtube.com/watch?v=aItoD7OfdkM&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=3)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/aItoD7OfdkM/0.jpg)](https://www.youtube.com/watch?v=aItoD7OfdkM&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=3)
+
+
 
 ### Reto 1.1
 * [Vídeo 1.P03](https://www.youtube.com/watch?v=NxI2kBarAhw&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=5)  
