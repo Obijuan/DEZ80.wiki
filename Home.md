@@ -42,7 +42,7 @@ Las opciones señaladas por flechas rojas son las que se han cambiado:
 * **On Screen Drive LED**: MARCADA
 * **Show Drive Cylinders**: MARCADA
 
-### Instalación de cpctelera
+#### Instalación de cpctelera
 
 TODO:
 * Instalación de cpctelera
