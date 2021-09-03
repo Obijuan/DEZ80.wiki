@@ -34,7 +34,15 @@ Así es como deben quedar las opciones:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-2/conf-02.png)
 
-Las opciones señaladas por flechas rojas son las que se han cambiado
+Las opciones señaladas por flechas rojas son las que se han cambiado:
+
+* **Hide mouse pointer**: DESMARCADA. Queremos que se vea el cursor del ratón al pasarlo por la ventana del emulador
+* **Directx strech**: DESMARCADA. Para evitar problemas con la visualización en wine
+* **PAL emulation**: DESMARCADA. La pantalla del emulador la veremos con más nitidez
+* **On Screen Drive LED**: MARCADA
+* **Show Drive Cylinders**: MARCADA
+
+### Instalación de cpctelera
 
 TODO:
 * Instalación de cpctelera
