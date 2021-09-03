@@ -20,6 +20,7 @@
 * [Vídeo 1.P03](https://www.youtube.com/watch?v=NxI2kBarAhw&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=5)  
 * Código máquina: `3E 88 32 00 C0 18 FE`
 * Almacenado en dirección `0x4000`
+* Explicación: Almacenar el valor 0x88 en la dirección 0xC000 (Memoria de video). Esto hace que aparezca un pixel rojo en la esquina superior izquierda
 * Resultado de la ejecución:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Reto-1.1/pant-01.png)
