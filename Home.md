@@ -44,9 +44,65 @@ Las opciones señaladas por flechas rojas son las que se han cambiado:
 
 #### Instalación de cpctelera
 
-TODO:
-* Instalación de cpctelera
-* Ejecución de winApe desde cpctelera 
+Aunque esto no es de este nivel, para instalar y arrancar Winape más fácilmente he utilizado [CPCtelera](http://lronaldo.github.io/cpctelera/)
+
+Para instalarlo en **Ubuntu 20.04** hay que seguir estos pasos:
+
+* **Instalar las dependencias**
+
+```
+sudo apt install gcc g++ make bison flex mono-complete libboost-dev libfreeimage-dev wget unzip
+```
+* **Instalar wine**
+
+* **Descargar**: [cpctelera-1-4-2.zip](https://github.com/lronaldo/cpctelera/archive/v1.4.2.zip)
+
+* **Descomprimir** el archivo de cpctelera. En mi caso lo tengo en este directorio: `/home/obijuan/Bin/cpctelera-1.4.2`
+
+* **Ejecutar setup.sh**:
+
+Dentro del directorio cpctelera-1.4.2 hay un archivo llamado `setup.sh`
+
+```
+obijuan@corellia:~/Bin/cpctelera-1.4.2$ ls
+cpctelera  examples  GPL-LICENSE  LICENSE  README.md  setup.sh
+```
+
+Al ejecutarse se comprueban las dependencias y se instala cpctelera:
+
+```
+./setup.sh
+```
+
+* Cerrar el terminal
+
+Cuando abramos otro terminal ya se tendrá acceso a todos los scripts y utilidades de cpctelera (se ha modificado el path en la instalación)
+
+#### Instalación de winape
+
+Para instalar **winape** ejecutar el siguiente script desde cualquier directorio:
+
+```
+obijuan@corellia:~$ cpct_winape 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%
+%% WinAPE laucher script
+%%%%%%%%%%%%%%%%%%%%%%%%%
+
+[Warning] WinAPE is not configured for your system yet.
+
+Proceeding to install/configure WinAPE on your system.
+
+Do you already have WinAPE installed (y/n)?n
+[...]
+```
+La primera vez se detecta que winape NO está instalado y si le indicamos que no lo tenemos instalado lo descarga automáticamente, lo instala y lo ejecuta
+
+Las siguientes veces se ejecutará directamente al ejecutar el mismo script:
+
+```
+cpct_winape
+```
 
 ### Reto 1.1
 * [Vídeo 1.P03](https://www.youtube.com/watch?v=NxI2kBarAhw&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=5)  
