@@ -21,6 +21,9 @@ Descripción del contenido del curso:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/aItoD7OfdkM/0.jpg)](https://www.youtube.com/watch?v=aItoD7OfdkM&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=3)
 
+* **Objetivo**: Instalar y poner en funcionamiento el emulador del Amstrad CPC. Se utiliza el [WinApe](http://www.winape.net/). Es una aplicación para Windows, pero se ejecuta perfectamente en Linux a través de Wine
+* **Observaciones**: La instalacion de wine en Ubuntu 20.04 es mucho más fácil (El vídeo se hizo para Ubuntu xxx)
+
 TODO:
 * Pantallazos de configuración de winape
 * Instalación de cpctelera
