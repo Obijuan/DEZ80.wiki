@@ -205,7 +205,7 @@ jr #4005
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p4-1.png)
 
-* **Prueba 4**
+* **Prueba 5**
 * Valor 08 en C000
 * Código máquina: `3E 08 32 00 c0 18 FE`
 * Programa desensamblado:
@@ -225,6 +225,45 @@ Esta es la imagen ampliada
 Y en este dibujo se comprueba que efectivamente es la misma posición que el pixel amarillo de la prueba 1
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p5-3.png)
+
+* **Prueba 6**
+* Valor 04 en C000
+* Código máquina: `3E 04 32 00 c0 18 FE`
+* Programa desensamblado:
+```asm
+ld a,#04
+ld (#c000),a
+jr #4005
+```
+* **Resultado**: Se dibuja un **pixel cyan** en la segunda posición
+
+* **Prueba 7**
+* Valor 02 en C000
+* Código máquina: `3E 02 32 00 c0 18 FE`
+* Programa desensamblado:
+```asm
+ld a,#02
+ld (#c000),a
+jr #4005
+```
+* **Resultado**: Se dibuja un **pixel cyan** en la tercera posición
+
+* **Prueba 8**
+* Valor 01 en C000
+* Código máquina: `3E 01 32 00 c0 18 FE`
+* Programa desensamblado:
+```asm
+ld a,#01
+ld (#c000),a
+jr #4005
+```
+* **Resultado**: Se dibuja un **pixel cyan** en la cuarta posición
+
+Los resultados de las pruebas 5,6,7 y 8 se representan en esta figura:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p6-1.png)
+
+Las posiciones son las mismas que en las pruebas 1,2,3 y 4, pero el pixel es cyan en vez de amarillo
 
 TODO
 
