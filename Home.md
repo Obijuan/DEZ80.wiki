@@ -192,6 +192,19 @@ jr #4005
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p3-1.png)
 
+* **Prueba 4**
+* Valor 10 en C000
+* Código máquina: `3E 10 32 00 c0 18 FE`
+* Programa desensamblado:
+```asm
+ld a,#10
+ld (#c000),a
+jr #4005
+```
+* **Resultado**: Se dibuja un **pixel amarillo** en la cuarta posición (Desplazado tres píxeles con respeto al pixel de la prueba 1)
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p4-1.png)
+
 TODO
 
 Bandera:
