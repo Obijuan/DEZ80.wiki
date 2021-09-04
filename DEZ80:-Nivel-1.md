@@ -12,10 +12,11 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/GYwPDZaoAf4/0.jpg)](https://www.youtube.com/watch?v=GYwPDZaoAf4&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=1)
 
-Descripción del contenido del curso:
-* Programar en código máquina
-* Binario y hexadecimal
-* Memoria principal y procesador
+* Descripción del contenido del curso:
+  * Programar en código máquina
+  * Binario y hexadecimal
+  * Memoria principal y procesador
+* **Desafío**: Pintar un Sprite en código ḿáquina
 
 ### Instalación WinAPE en Ubuntu Linux
 
