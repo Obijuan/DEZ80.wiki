@@ -137,6 +137,23 @@ JR #4005
 
 [![Click to see the youtube video](http://img.youtube.com/vi/bdkhjQDioHY/0.jpg)](https://www.youtube.com/watch?v=bdkhjQDioHY&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=6)
 
+Vamos a realizar varios **experimentos** para irnos familiarizando con el **código máquina**, el **emulador** y el funcionamiento de la **memoria de vídeo**. Como explica Fran, vamos a aprender por nuestra cuenta. Vamos a practicar y a experimentar. Y luego visualizaremos los vídeos de teoría para comprender perfectamente el funcionamiento
+
+#### Experimento 1: Escribiendo un único bit en C000
+
+La **memoria** del CPC es de **bytes**. En cada posición de memoria se almacena un byte. En un byte hay **8 bits**. El objetivo de este experimento es escribir valores que tengan **sólo un bit a 1** y el **resto a 0**, para descubrir el significado de cada bit
+
+Así, los valores que vamos a escribir en binario son: 1000000, 01000000, 00100000, 00010000, 0000100, 00000100, 00000010 y 00000001, que en hexadecimal se corresponden con estos números: 80, 40, 20, 10, 08, 04, 02 y 01
+
+El programa para guardar el valor 88 en la dirección c000 ya lo conocemos. Bastará con sustituir 88 por los nuevos valores y ver qué ocurre:
+
+* Prueba 1
+* Valor 80 en C000
+* Código máquina: `3E 80 32 00 c0 18 FE`
+* Resultado: Se dibuja un pixel amarillo en la primera posicion
+
+
+
 TODO
 
 Bandera:
