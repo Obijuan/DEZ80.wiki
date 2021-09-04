@@ -18,7 +18,7 @@
   * Memoria principal y procesador
 * **Desafío**: Pintar un Sprite en código ḿáquina
 
-### Instalación WinAPE en Ubuntu Linux
+## Vídeo 1.P02: Instalación de WinAPE en Ubuntu Linux
 
 * [Vídeo 2.P02](https://www.youtube.com/watch?v=aItoD7OfdkM&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=3)
 
