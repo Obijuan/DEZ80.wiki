@@ -34,7 +34,7 @@
 * **Objetivo**: Instalar y poner en funcionamiento el emulador del Amstrad CPC. Se utiliza el [WinApe](http://www.winape.net/). Es una aplicación para Windows, pero se ejecuta perfectamente en Linux a través de Wine
 * **Observaciones**: La instalacion de wine en Ubuntu 20.04 es mucho más fácil (El vídeo se hizo en el 2017 para Ubuntu 17.04)
 
-#### Configuración de WinApe
+### Configuración de WinApe
 
 Para configurar WinApe para trabajar en el curso vamos a la opción `Settings/Display`:
 
