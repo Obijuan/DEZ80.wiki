@@ -4,7 +4,7 @@
 
 # Nivel 1: Práctica
 
-* [Playlist con todos los vídeos de Prácticas del Nivl 1](https://www.youtube.com/playlist?list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m)
+* [Playlist con todos los vídeos de Prácticas del Nivel 1](https://www.youtube.com/playlist?list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m)
 
 ## Vídeo 1.P01: Introducción al nivel 1
 
