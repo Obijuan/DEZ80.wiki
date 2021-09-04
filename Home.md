@@ -147,7 +147,7 @@ Así, los valores que vamos a escribir en binario son: 1000000, 01000000, 001000
 
 El programa para guardar el valor 88 en la dirección c000 ya lo conocemos. Bastará con **sustituir 88** por los nuevos valores y ver qué ocurre:
 
-* Prueba 1
+* **Prueba 1**
 * Valor 80 en C000
 * Código máquina: `3E 80 32 00 c0 18 FE`
 * Programa desensamblado:
@@ -163,6 +163,21 @@ jr #4005
 En esta imagen se ve **ampliado**:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p1-2.png)
+
+* **Prueba 2**
+* Valor 40 en C000
+* Código máquina: `3E 40 32 00 c0 18 FE`
+* Programa desensamblado:
+```asm
+ld a,#40
+ld (#c000),a
+jr #4005
+```
+* **Resultado**: Se dibuja un **pixel amarillo** en la segunda posición (justo a continuación de la posición del pixel de la prueba anterior)
+
+Para comprobar la posición del nuevo pixel respecto al anterior hacemos una captura y la alineamos con la captura de la prueba anterior. Vemos que el nuevo pixel está en la misma horizontal que el anterior, y que en la vertical está desplazado exactametne un pixel a la derecha
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p2-2.png)
 
 TODO
 
