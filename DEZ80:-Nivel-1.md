@@ -1,6 +1,10 @@
 # Introducción
 
-* [Vídeo 1.P01: Introducción](https://www.youtube.com/watch?v=GYwPDZaoAf4&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=1)
+* [Contenido del nivel 1](http://dez80.byterealms.com/nivel_1.html)  
+
+# Nivel 1: Práctica
+
+* [Vídeo 1.P01: Introducción al nivel 1](https://www.youtube.com/watch?v=GYwPDZaoAf4&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=1)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/GYwPDZaoAf4/0.jpg)](https://www.youtube.com/watch?v=GYwPDZaoAf4&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=1)
 
