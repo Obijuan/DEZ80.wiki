@@ -1,6 +1,6 @@
 # Índice
 
-* Introducción
+* [Introducción](https://github.com/Obijuan/DEZ80/wiki/DEZ80:-Nivel-1#introducci%C3%B3n)  
 * Nivel 1: Práctica
 
 # Introducción
