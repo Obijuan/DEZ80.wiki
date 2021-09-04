@@ -179,6 +179,19 @@ Para comprobar la posición del nuevo pixel respecto al anterior hacemos una cap
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p2-2.png)
 
+* **Prueba 3**
+* Valor 20 en C000
+* Código máquina: `3E 20 32 00 c0 18 FE`
+* Programa desensamblado:
+```asm
+ld a,#20
+ld (#c000),a
+jr #4005
+```
+* **Resultado**: Se dibuja un **pixel amarillo** en la tercera posición (Desplazado dos píxeles con respeto al pixel de la prueba 1)
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p3-1.png)
+
 TODO
 
 Bandera:
