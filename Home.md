@@ -4,17 +4,19 @@
 
 * [Menú principal](http://dez80.byterealms.com/)
 
-## DEZ80 Nivel 0
+* [Vídeo DEZ80 Introducción al curso](https://www.youtube.com/watch?v=smwXc3vShZw&list=PLmxqg54iaXrijQi4-J9IkAWDEguKRX9Dh&index=1)
 
-* [Playlist del Nivel 0](https://www.youtube.com/playlist?list=PLmxqg54iaXrijQi4-J9IkAWDEguKRX9Dh)
+[![Click to see the youtube video](http://img.youtube.com/vi/smwXc3vShZw/0.jpg)](https://www.youtube.com/watch?v=smwXc3vShZw&list=PLmxqg54iaXrijQi4-J9IkAWDEguKRX9Dh&index=1)
 
+## Nivel 0
+
+* [Contenido del nivel 0](http://dez80.byterealms.com/nivel_0_introduccin.html)  
+* [Playlist del Nivel 0](https://www.youtube.com/playlist?list=PLmxqg54iaXrijQi4-J9IkAWDEguKRX9Dh)  
 * Objetivo: Presentación del curso
 
 ### Introducción al curso
 
-* [Vídeo DEZ80 Introducción al curso](https://www.youtube.com/watch?v=smwXc3vShZw&list=PLmxqg54iaXrijQi4-J9IkAWDEguKRX9Dh&index=1)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/smwXc3vShZw/0.jpg)](https://www.youtube.com/watch?v=smwXc3vShZw&list=PLmxqg54iaXrijQi4-J9IkAWDEguKRX9Dh&index=1)
 
 ## Nivel 1
 
