@@ -5,6 +5,7 @@
   * [Vídeo 1.P01: Introducción al nivel 1](#v%C3%ADdeo-1p01-introducci%C3%B3n-al-nivel-1)  
   * [Vídeo 1.P02: Instalación de Winape en Ubuntu Linux](#v%C3%ADdeo-1p02-instalaci%C3%B3n-de-winape-en-ubuntu-linux)  
     * [Configuración de winape](#configuraci%C3%B3n-de-winape)  
+    * [Instalación de CPCtelera](#instalaci%C3%B3n-de-cpctelera)  
 
 # Introducción
 
