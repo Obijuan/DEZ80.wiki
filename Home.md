@@ -137,3 +137,22 @@ JR #4005
 
 [![Click to see the youtube video](http://img.youtube.com/vi/bdkhjQDioHY/0.jpg)](https://www.youtube.com/watch?v=bdkhjQDioHY&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=6)
 
+TODO
+
+Bandera:
+
+```
+ld A,#FF
+ld (#C000),A
+ld (#C800),A
+ld A,#F0
+ld (#D000),A
+ld (#D800),A
+ld (#E000),A
+ld (#E800),A
+ld A,#FF
+ld (#F000),A
+ld (#F800),A
+```
+
+Código máquina: 3E,FF,32,00,C0,3E,FF,32,00,C8,3E,F0,32,00,D0,3E,F0,32,00,D8,3E,F0,32,00,E0,3E,F0,32,00,E8,3E,FF,32,00,F0,3E,FF,32,00,F8,18,FE
