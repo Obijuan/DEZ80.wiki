@@ -205,6 +205,25 @@ jr #4005
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p4-1.png)
 
+* **Prueba 4**
+* Valor 08 en C000
+* Código máquina: `3E 08 32 00 c0 18 FE`
+* Programa desensamblado:
+```asm
+ld a,#08
+ld (#c000),a
+jr #4005
+```
+* **Resultado**: Se dibuja un **pixel cyan** en la primera posición (Misma posición que el pixel amarillo de la prueba 1)
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p5-1.png)
+
+Esta es la imagen ampliada
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p5-2.png)
+
+Y en este dibujo se comprueba que efectivamente es la misma posición que el pixel amarillo de la prueba 1
+
 TODO
 
 Bandera:
