@@ -53,7 +53,7 @@ Las opciones señaladas por flechas rojas son las que se han cambiado:
 * **On Screen Drive LED**: MARCADA
 * **Show Drive Cylinders**: MARCADA
 
-#### Instalación de cpctelera
+### Instalación de cpctelera
 
 Aunque esto no es de este nivel, para instalar y arrancar Winape más fácilmente he utilizado [CPCtelera](http://lronaldo.github.io/cpctelera/)
 
@@ -89,7 +89,7 @@ Al ejecutarse se comprueban las dependencias y se instala cpctelera:
 
 Cuando abramos otro terminal ya se tendrá acceso a todos los scripts y utilidades de cpctelera (se ha modificado el path en la instalación)
 
-#### Instalación de winape
+### Instalación de winape desde cpctelera
 
 Para instalar **winape** ejecutar el siguiente script desde cualquier directorio:
 
@@ -109,7 +109,7 @@ Do you already have WinAPE installed (y/n)?n
 ```
 La primera vez se detecta que winape NO está instalado y si le indicamos que no lo tenemos instalado lo descarga automáticamente, lo instala y lo ejecuta
 
-#### Ejecución de winape
+### Ejecución de winape
 
 Si ya está instalado winape, bastará con ejecutar este script:
 
