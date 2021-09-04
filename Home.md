@@ -8,16 +8,6 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/smwXc3vShZw/0.jpg)](https://www.youtube.com/watch?v=smwXc3vShZw&list=PLmxqg54iaXrijQi4-J9IkAWDEguKRX9Dh&index=1)
 
-## Nivel 0
-
-* [Contenido del nivel 0](http://dez80.byterealms.com/nivel_0_introduccin.html)  
-* [Playlist del Nivel 0](https://www.youtube.com/playlist?list=PLmxqg54iaXrijQi4-J9IkAWDEguKRX9Dh)  
-* Objetivo: Presentación del curso
-
-### Introducción al curso
-
-
-
 ## Nivel 1
 
 * [Vídeo 1.P01: Introducción](https://www.youtube.com/watch?v=GYwPDZaoAf4&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=1)
