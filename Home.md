@@ -224,6 +224,8 @@ Esta es la imagen ampliada
 
 Y en este dibujo se comprueba que efectivamente es la misma posición que el pixel amarillo de la prueba 1
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p5-3.png)
+
 TODO
 
 Bandera:
