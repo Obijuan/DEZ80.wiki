@@ -1,3 +1,3 @@
-# DEZ80: Dominando ensamblador del Z80
+# DEZ80
 
-[Página principal](https://github.com/Obijuan/DEZ80/wiki/)
+* [Página principal](https://github.com/Obijuan/DEZ80/wiki/)
