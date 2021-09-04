@@ -150,7 +150,13 @@ El programa para guardar el valor 88 en la dirección c000 ya lo conocemos. Bast
 * Prueba 1
 * Valor 80 en C000
 * Código máquina: `3E 80 32 00 c0 18 FE`
-* Resultado: Se dibuja un pixel amarillo en la primera posicion
+* Programa desensamblado:
+```asm
+ld a,#80
+ld (#c000),a
+jr #4005
+```
+* **Resultado**: Se dibuja un **pixel amarillo** en la primera posicion
 
 
 
