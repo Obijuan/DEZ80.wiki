@@ -122,7 +122,7 @@ Las opciones señaladas por flechas rojas son las que se han cambiado:
 * **On Screen Drive LED**: MARCADA
 * **Show Drive Cylinders**: MARCADA
 
-## Ejemplo: Reto 1.1: Pintar un pixel rojo en la pantalla
+## Vídeo 1.P03:Ejemplo: Reto 1.1: Pintar un pixel rojo en la pantalla
 
 * [Vídeo: DEZ80 1.P03](https://www.youtube.com/watch?v=NxI2kBarAhw&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=5)
 
