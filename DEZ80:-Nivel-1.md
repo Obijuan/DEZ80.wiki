@@ -4,9 +4,9 @@
 * [Nivel 1: Práctica](#nivel-1-pr%C3%A1ctica)  
   * [Vídeo 1.P01: Introducción al nivel 1](#v%C3%ADdeo-1p01-introducci%C3%B3n-al-nivel-1)  
   * [Vídeo 1.P02: Instalación de Winape en Ubuntu Linux](#v%C3%ADdeo-1p02-instalaci%C3%B3n-de-winape-en-ubuntu-linux)  
-    * [Configuración de winape](#configuraci%C3%B3n-de-winape)  
     * [Instalación de CPCtelera](#instalaci%C3%B3n-de-cpctelera)  
     * [Instalación de winape desde CPCtelera](#instalaci%C3%B3n-de-winape-desde-cpctelera)  
+    * [Configuración de winape](#configuraci%C3%B3n-de-winape)  
 
 # Introducción
 
@@ -36,24 +36,6 @@
 
 * **Objetivo**: Instalar y poner en funcionamiento el emulador del Amstrad CPC. Se utiliza el [WinApe](http://www.winape.net/). Es una aplicación para Windows, pero se ejecuta perfectamente en Linux a través de Wine
 * **Observaciones**: La instalacion de wine en Ubuntu 20.04 es mucho más fácil (El vídeo se hizo en el 2017 para Ubuntu 17.04)
-
-### Configuración de WinApe
-
-Para configurar WinApe para trabajar en el curso vamos a la opción `Settings/Display`:
-
-![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-2/conf-01.png)
-
-Así es como deben quedar las opciones:
-
-![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-2/conf-02.png)
-
-Las opciones señaladas por flechas rojas son las que se han cambiado:
-
-* **Hide mouse pointer**: DESMARCADA. Queremos que se vea el cursor del ratón al pasarlo por la ventana del emulador
-* **Directx strech**: DESMARCADA. Para evitar problemas con la visualización en wine
-* **PAL emulation**: DESMARCADA. La pantalla del emulador la veremos con más nitidez
-* **On Screen Drive LED**: MARCADA
-* **Show Drive Cylinders**: MARCADA
 
 ### Instalación de cpctelera
 
@@ -120,6 +102,24 @@ cpct_winape
 ```
 
 Winape arrancará directamente
+
+### Configuración de WinApe
+
+Para configurar WinApe para trabajar en el curso vamos a la opción `Settings/Display`:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-2/conf-01.png)
+
+Así es como deben quedar las opciones:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-2/conf-02.png)
+
+Las opciones señaladas por flechas rojas son las que se han cambiado:
+
+* **Hide mouse pointer**: DESMARCADA. Queremos que se vea el cursor del ratón al pasarlo por la ventana del emulador
+* **Directx strech**: DESMARCADA. Para evitar problemas con la visualización en wine
+* **PAL emulation**: DESMARCADA. La pantalla del emulador la veremos con más nitidez
+* **On Screen Drive LED**: MARCADA
+* **Show Drive Cylinders**: MARCADA
 
 ### Reto 1.1: Pintar un pixel rojo en la pantalla
 
