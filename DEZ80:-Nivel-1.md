@@ -1,3 +1,8 @@
+# Índice
+
+* Introducción
+* Nivel 1: Práctica
+
 # Introducción
 
 * [Contenido del nivel 1](http://dez80.byterealms.com/nivel_1.html)  
