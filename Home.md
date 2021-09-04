@@ -5,6 +5,7 @@
 ## DEZ80 Nivel 0
 
 * [Playlist del Nivel 0](https://www.youtube.com/playlist?list=PLmxqg54iaXrijQi4-J9IkAWDEguKRX9Dh)
+* Objetivo: Presentación del curso
 
 ### Presentación
 
