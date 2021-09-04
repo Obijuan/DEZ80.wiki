@@ -267,10 +267,10 @@ Las posiciones son las mismas que en las pruebas 1,2,3 y 4, pero el pixel es cya
 
 TODO
 
-Experimento 2: Escribir en la posicion C001
-Experimento 3: Localizar posiciones de memoria de las lineas
-Experimento 4: Localizar posicion de memoria de la linea 2
-Experimento 5: Pintar una bandera
+Experimento 2: Escribir en la posicion C001  
+Experimento 3: Localizar posiciones de memoria de las lineas  
+Experimento 4: Localizar posicion de memoria de la linea 2  
+Experimento 5: Pintar una bandera  
 
 Bandera:
 
