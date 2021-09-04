@@ -143,9 +143,9 @@ Vamos a realizar varios **experimentos** para irnos familiarizando con el **cód
 
 La **memoria** del CPC es de **bytes**. En cada posición de memoria se almacena un byte. En un byte hay **8 bits**. El objetivo de este experimento es escribir valores que tengan **sólo un bit a 1** y el **resto a 0**, para descubrir el significado de cada bit
 
-Así, los valores que vamos a escribir en binario son: 1000000, 01000000, 00100000, 00010000, 0000100, 00000100, 00000010 y 00000001, que en hexadecimal se corresponden con estos números: 80, 40, 20, 10, 08, 04, 02 y 01
+Así, los valores que vamos a escribir en binario son: 1000000, 01000000, 00100000, 00010000, 0000100, 00000100, 00000010 y 00000001, que en hexadecimal se corresponden con estos números: **80**, **40**, **20**, **10**, **08**, **04**, **02** y **01**
 
-El programa para guardar el valor 88 en la dirección c000 ya lo conocemos. Bastará con sustituir 88 por los nuevos valores y ver qué ocurre:
+El programa para guardar el valor 88 en la dirección c000 ya lo conocemos. Bastará con **sustituir 88** por los nuevos valores y ver qué ocurre:
 
 * Prueba 1
 * Valor 80 en C000
