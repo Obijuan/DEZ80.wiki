@@ -158,7 +158,11 @@ jr #4005
 ```
 * **Resultado**: Se dibuja un **pixel amarillo** en la primera posicion
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p1-1.png)
 
+En esta imagen se ve **ampliado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p1-2.png)
 
 TODO
 
