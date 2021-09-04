@@ -6,6 +6,7 @@
   * [Vídeo 1.P02: Instalación de Winape en Ubuntu Linux](#v%C3%ADdeo-1p02-instalaci%C3%B3n-de-winape-en-ubuntu-linux)  
     * [Instalación de CPCtelera](#instalaci%C3%B3n-de-cpctelera)  
     * [Instalación de winape desde CPCtelera](#instalaci%C3%B3n-de-winape-desde-cpctelera)  
+    * [Ejecución de Winape](#ejecuci%C3%B3n-de-winape)  
     * [Configuración de winape](#configuraci%C3%B3n-de-winape)  
 
 # Introducción
