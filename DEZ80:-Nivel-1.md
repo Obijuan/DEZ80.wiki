@@ -8,6 +8,7 @@
     * [Instalación de winape desde CPCtelera](#instalaci%C3%B3n-de-winape-desde-cpctelera)  
     * [Ejecución de Winape](#ejecuci%C3%B3n-de-winape)  
     * [Configuración de winape](#configuraci%C3%B3n-de-winape)  
+  * [Vídeo 1.P03:Ejemplo: Reto 1.1: Pintar un pixel rojo en pantalla](#v%C3%ADdeo-1p03ejemplo-reto-11-pintar-un-pixel-rojo-en-la-pantalla)  
 
 # Introducción
 
