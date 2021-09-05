@@ -383,3 +383,20 @@ La pantalla nos quedará así:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/pant-01.png)  
 
+### Codificación de colores
+
+Por los experimentos realizados en el **vídeo 1.P04** y por los **vídeos de teoría**, sabemos que cada byte que se escribe en la memoria de video hay **4 pixeles** codificados. Para cada pixel se usan **2 bits**, lo que nos permite establecer **4 colores** diferentes:
+* **00**: Color del fondo
+* **01**: Cyan
+* **10**: Amarillo
+* **11**: Rojo
+
+Cada posición de memoria de vídeo la podemos representar como **2 nibbles** (4 bits) uno encima de otro (el nibble superior encima). Cada Columna representa un pixel: **P1**, **P2**, **P3** y **P4**. El que tenemos que pintar en este reto es el **Pixel 1**. Así por ejemplo, el valor 88 (que ya hemos usado y que sabemos que produce un color rojo) en binario es: 10001000. Y si lo dibujamos como nibbles tendría esta estructura:
+
+| P1  | P2    | P3    | P4    |
+|-----|-------|-------|-------|
+|  1  |  0    |  0    |  0    |
+|  1  |  0    |  0    |  0    |
+| Rojo| Fondo | Fondo | Fondo |
+
+
