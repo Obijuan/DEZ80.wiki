@@ -484,11 +484,30 @@ JR #4005
 ```
 * **Resultado**:
 
-![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-3-1.png)
-
-En esta imagen está ampliado:
-
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-3-1.png)  
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-3-2.png)
 
 ### Actividad 4
 
+* **Objetivo**: Pintar el Pixel 1 de color del fondo
+* **Codificación** del byte
+
+| P1      | P2    | P3    | P4    |
+|---------|-------|-------|-------|
+|  0      |  0    |  0    |  0    |
+|  0      |  0    |  0    |  0    |
+| Rojo    | Fondo | Fondo | Fondo |
+
+* Valor binario: 00000000
+* Valor hexadecimal: 00
+* **Codigo máquina**: `3E 00 32 00 C0 18 FE` 
+* **Programa desensamblado**:
+```
+LD A,#00
+LD (#C000),A
+JR #4005
+```
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-4-1.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-4-2.png)
