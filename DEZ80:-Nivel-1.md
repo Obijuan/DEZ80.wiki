@@ -22,6 +22,7 @@
   * [Video 1.P06: Reto: Utilizar los colores](#v%C3%ADdeo-1p06-reto-utilizar-los-colores)  
     * [Codificación de colores](#codificaci%C3%B3n-de-colores)  
       * [Actividad 1](#actividad-1)  
+      * [Actividad 2](#actividad-2)  
      
 
 # Introducción
@@ -432,6 +433,18 @@ En esta imagen está ampliado:
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-1-2.png)
 
 ### Actividad 2
+
+* **Objetivo**: Pintar en **cyan** el pixel P1
+
+Para pintar en **cyan** los dos bits del pixel 1 deben ser `01`:
+
+| P1      | P2    | P3    | P4    |
+|---------|-------|-------|-------|
+|  0      |  0    |  0    |  0    |
+|  1      |  0    |  0    |  0    |
+| Cyan    | Fondo | Fondo | Fondo |
+
+Es decir, que hay que escribir el valor (binario) **00001000** en la posición C000. Este valor es **0x08** en hexadecimal
 
 ### Actividad 3
 
