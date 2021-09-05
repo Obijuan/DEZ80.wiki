@@ -331,3 +331,14 @@ Código máquina: 3E,FF,32,00,C0,32,00,C8,3E,F0,32,00,D0,32,00,D8,32,00,E0,32,00
 
 [![Click to see the youtube video](http://img.youtube.com/vi/sLNwD2LPEOA/0.jpg)](https://www.youtube.com/watch?v=sLNwD2LPEOA&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=8)
 
+* **Resumen**:  Para depurar nuestros programas utilizamos la ejecución paso a paso. Pulsando la tecla F7 hacemos que el procesador ejecuta una única instrucción y que se pare. Esto nos permite comprobar qué es lo que va sucediendo. Para editar nuestros programas en código máquina podemos hacer **copy & paste** en la memoria
+
+* **Programa inicial de pruebas**: Se quiere sacar por la pantalla un total de 8 píxeles, por lo que hay que escribir dos valores, uno en la dirección C000 y otro en la C001. El programa inicial propuesto (que no funciona, pero que vamos a depurar) es este:
+  * Código máquina: `3E 88 3E 93 32 00 C0 18 FE`
+  * Programa desensamblado:
+```asm
+LD A, #88
+LD A, #93
+LD (#C000),A
+JR #4007
+```
