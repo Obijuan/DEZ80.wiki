@@ -555,6 +555,6 @@ JR #4006
 
 ## Vídeo 1.P08: Reto: Dominando el formato
 
-* [Vídeo: DEZ80 1.P08](https://www.youtube.com/watch?v=nY0rVGi0vuc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=10)
+* [Vídeo: DEZ80 1.P08](https://www.youtube.com/watch?v=xot6JFIwHtM&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=11)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/nY0rVGi0vuc/0.jpg)](https://www.youtube.com/watch?v=nY0rVGi0vuc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=10)
+[![Click to see the youtube video](http://img.youtube.com/vi/xot6JFIwHtM/0.jpg)](https://www.youtube.com/watch?v=xot6JFIwHtM&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=11)
