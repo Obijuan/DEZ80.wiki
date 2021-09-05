@@ -136,6 +136,9 @@ Las opciones señaladas por flechas rojas son las que se han cambiado:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Reto-1.1/pant-01.png)
 
+En esta imagen ampliada se puede ver mejor el  pixel que aparece:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Reto-1.1/pant-03.png)
 
 * Programa desensamblado:
 ```asm
