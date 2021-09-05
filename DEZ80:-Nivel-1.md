@@ -149,7 +149,7 @@ JR #4005
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Reto-1.1/pant-02.png)
 
-### Jugando con el código
+## Vídeo 1.P04: Jugando con el código
 
 * [Vídeo: DEZ80 1.P04](https://www.youtube.com/watch?v=bdkhjQDioHY&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=6)
 
@@ -157,7 +157,7 @@ JR #4005
 
 Vamos a realizar varios **experimentos** para irnos familiarizando con el **código máquina**, el **emulador** y el funcionamiento de la **memoria de vídeo**. Como explica Fran, vamos a aprender por nuestra cuenta. Vamos a practicar y a experimentar. Y luego visualizaremos los vídeos de teoría para comprender perfectamente el funcionamiento
 
-#### Experimento 1: Escribiendo un único bit en C000
+### Experimento 1: Escribiendo un único bit en C000
 
 La **memoria** del CPC es de **bytes**. En cada posición de memoria se almacena un byte. En un byte hay **8 bits**. El objetivo de este experimento es escribir valores que tengan **sólo un bit a 1** y el **resto a 0**, para descubrir el significado de cada bit
 
@@ -165,7 +165,8 @@ Así, los valores que vamos a escribir en binario son: 1000000, 01000000, 001000
 
 El programa para guardar el valor 88 en la dirección c000 ya lo conocemos. Bastará con **sustituir 88** por los nuevos valores y ver qué ocurre:
 
-* **Prueba 1**
+#### Prueba 1
+
 * Valor 80 en C000
 * Código máquina: `3E 80 32 00 c0 18 FE`
 * Programa desensamblado:
