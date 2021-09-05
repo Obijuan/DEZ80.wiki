@@ -654,3 +654,24 @@ Como ahora son 12 píxeles, y hay 4 pixeles en un byte, necesitamos en total 12/
 | Cyan  Amarillo | cyan  rojo  | amarillo rojo  |
 | 0 0   1 1      | 0 0    1 1  | 1 1      1 1   |
 | 1 1   0 0      | 1 1    1 1  | 0 0      1 1   |
+
+A partir de esta tabla, sacamos los bytes a guardar en cada una de las posiciones:
+
+| C000   | C001 | C002 |
+|--------|------|------|
+| 3C     | 3F   | F3   |
+
+* **Código máquina**: `3E 3C 32 00 C0 3E 3F 32 01 C0 3E F3 32 02 C0 18 FE`
+* **Programa desensamblado**:
+```
+LD A,#3C
+LD (#C000),A
+LD A,#3F
+LD (#C001),A
+LD A,#F3
+LD (#C002),A
+JR #400F
+```
+
+* **Resultado**:  
+
