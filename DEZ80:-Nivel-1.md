@@ -519,4 +519,4 @@ Para probarlo primero hay que ejecutar alguno de los programas anteriores, y a c
 
 * [Vídeo: DEZ80 1.P07](https://www.youtube.com/watch?v=nY0rVGi0vuc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=10)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/Uzqsd0gurO8/0.jpg)](https://www.youtube.com/watch?v=nY0rVGi0vuc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=10)
+[![Click to see the youtube video](http://img.youtube.com/vi/nY0rVGi0vuc/0.jpg)](https://www.youtube.com/watch?v=nY0rVGi0vuc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=10)
