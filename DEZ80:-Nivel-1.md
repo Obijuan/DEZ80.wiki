@@ -521,6 +521,26 @@ Para probarlo primero hay que ejecutar alguno de los programas anteriores, y a c
 
 [![Click to see the youtube video](http://img.youtube.com/vi/nY0rVGi0vuc/0.jpg)](https://www.youtube.com/watch?v=nY0rVGi0vuc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=10)
 
-* **Resumen**: Introducción de dos nuevass instrucciones en código máquina: 21 y 22, que permite usar el registro HL de 16 bits tanto para almacenar un valor en él como para guardarlo en dos posiciones de memoria
+* **Resumen**: Introducción de dos nuevas instrucciones en código máquina: 21 y 22, que permite usar el registro HL de 16 bits tanto para almacenar un valor en él como para guardarlo en dos posiciones de memoria
+  * **Instrucción 21**: `LD HL, ####`
+  * **Instrucción 22**: `LD (####),HL`
+
+### Ejemplo: Guardando 8888 en C000 y C001
+
+Este ejemplo almacena los valores 88 en C000 y 88 en C001 lo que provoca que aparezcan dos píxeles rojos. El resto de píxeles tienen el color de fondo (en cada byte tenemos codificados 4 píxeles)
+
+* **Código máquina**: 
+* **Programa desensamblado**:
+* **Resultado**:
+
 
 ### Resumen de instrucciones hasta el momento
+
+| Instrucción | Código máquina | Tamaño | Descripción |
+|-------------|----------------|--------|-------------|
+| LD A, ##    |  3E ##         | 2 bytes| Cargar un valor en el registro A |
+| LD (####),A |  32 ## ##      | 3 bytes| Almacenar A en la posición de memoria indicada |
+| LD HL, #### |  21 ## ##      | 3 bytes| Cargar un valor en el registro HL |
+| LD (####),HL|  22 ## ##      | 3 bytes| Almacenar HL en las posiciones #### y #### + 1 |
+| JR ##       |  18 FE         | 2 bytes| Bucle infinito |
+
