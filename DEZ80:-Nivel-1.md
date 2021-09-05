@@ -365,6 +365,6 @@ En esta imagen se pueden ver los píxeles ampliados:
 
 ## Vídeo 1.P06: Reto: Utilizar los colores
 
-* [Vídeo: DEZ80 1.P05](https://www.youtube.com/watch?v=Uzqsd0gurO8&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=9)
+* [Vídeo: DEZ80 1.P06](https://www.youtube.com/watch?v=Uzqsd0gurO8&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=9)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Uzqsd0gurO8/0.jpg)](https://www.youtube.com/watch?v=Uzqsd0gurO8&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=9)
