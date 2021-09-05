@@ -297,9 +297,10 @@ Los resultados de las pruebas 5,6,7 y 8 se representan en esta figura:
 
 Las posiciones son las mismas que en las pruebas 1,2,3 y 4, pero el pixel es cyan en vez de amarillo
 
+### Experimento 2: Escritura en la posición C001
+
 TODO
 
-Experimento 2: Escribir en la posicion C001  
 Experimento 3: Localizar posiciones de memoria de las lineas  
 Experimento 4: Localizar posicion de memoria de la linea 2  
 Experimento 5: Pintar una bandera  
