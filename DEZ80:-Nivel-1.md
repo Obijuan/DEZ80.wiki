@@ -553,3 +553,8 @@ JR #4006
 | LD (####),HL|  22 ## ##      | 3 bytes| Almacenar HL en las posiciones #### y #### + 1 |
 | JR ##       |  18 FE         | 2 bytes| Bucle infinito |
 
+## Vídeo 1.P08: Reto: Dominando el formato
+
+* [Vídeo: DEZ80 1.P08](https://www.youtube.com/watch?v=nY0rVGi0vuc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=10)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/nY0rVGi0vuc/0.jpg)](https://www.youtube.com/watch?v=nY0rVGi0vuc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=10)
