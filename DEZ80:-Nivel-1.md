@@ -369,13 +369,13 @@ En esta imagen se pueden ver los píxeles ampliados:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Uzqsd0gurO8/0.jpg)](https://www.youtube.com/watch?v=Uzqsd0gurO8&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=9)
 
-* En este reto hay que realizar 4 actividades:
-  * Actividad 1: Pinta el primer pixel en amarillo (¡OJO! Debe haber sólo un pixel, y tiene que ser el primero)
-  * Actividad 2: Pintar el mismo pixel en Cyan
-  * Actividad 3: Pintar el mismo pixel en Rojo
-  * Actividad 4: Pintar el mismo pixel en color del fondo (para que no se vea)
+* En este reto hay que realizar **4 actividades**:
+  * **Actividad 1**: Pinta el primer pixel en **amarillo** (¡OJO! Debe haber sólo un pixel, y tiene que ser el primero)
+  * **Actividad 2**: Pintar el mismo pixel en **Cyan**
+  * **Actividad 3**: Pintar el mismo pixel en **Rojo**
+  * **Actividad 4**: Pintar el mismo pixel en **color del fondo** (para que no se vea)
 
-* **Truco**: Para distinguir si el pixel pintado es el primero ponemos el borde negro utilizando este comando en basic
+* **Truco**: Para distinguir si el pixel pintado es el primero ponemos el **borde negro** utilizando este comando en basic
 ```
 border 0
 ```
