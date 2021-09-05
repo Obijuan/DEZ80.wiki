@@ -30,6 +30,7 @@
     * [Resumen de instrucciones hasta el momento](#resumen-de-instrucciones-hasta-el-momento)  
   * [Video 1.P08: Reto: Domina el formato](#v%C3%ADdeo-1p08-reto-dominando-el-formato)  
     * [Actividad 1: 4 pixeles de color rojo](#actividad-1-4-pixeles-de-color-rojo)  
+    * [Actividad 2: 24 píxeles en grupos de 4](#actividad-2-24-pixeles-en-grupos-de-4)  
      
 
 # Introducción
