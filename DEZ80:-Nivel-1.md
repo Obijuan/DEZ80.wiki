@@ -27,6 +27,7 @@
       * [Actividad 4](#actividad-4)  
   * [Video 1.P07: Ejemplo. De 2 en 2](#v%C3%ADdeo-1p07-ejemplo-de-2-en-2)  
     * [Ejemplo: Guardando 8888 en C000 y C001](#ejemplo-guardando-8888-en-c000-y-c001)  
+    * [Resumen de instrucciones hasta el momento](#resumen-de-instrucciones-hasta-el-momento)  
      
 
 # Introducción
