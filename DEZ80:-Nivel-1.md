@@ -531,9 +531,14 @@ Para probarlo primero hay que ejecutar alguno de los programas anteriores, y a c
 
 Este ejemplo almacena los valores 88 en C000 y 88 en C001 lo que provoca que aparezcan dos píxeles rojos. El resto de píxeles tienen el color de fondo (en cada byte tenemos codificados 4 píxeles)
 
-* **Código máquina**: 
+* **Código máquina**: `21 88 88 22 00 C0 18 FE`
 * **Programa desensamblado**:
-* **Resultado**:
+```
+LD HL,#8888
+LD (#C0000),HL
+JR #4006
+```
+* **Resultado**: Aparecen **dos píxeles** rojos separados por 3 píxeles
 
 
 ### Resumen de instrucciones hasta el momento
