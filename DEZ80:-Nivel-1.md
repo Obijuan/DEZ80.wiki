@@ -642,4 +642,15 @@ JR #4012
 
 ### Actividad 3: 12 píxeles en grupos de 2
 
+* **Descripción**: Dibujar **12 pixeles en total**, en **grupos de 2**, usando todos los colores. Pero todos los píxeles del grupo deben ser del mismo color
+* **Bonus**: Usar las instrucciones **3E** y **21**
+* **Patrón de 12 píxeles** a mostrar: El mismo de antes, pero con grupos de 2 pixeles: cyan-amarillo-cyan-rojo-amarillo-rojo
 
+Como ahora son 12 píxeles, y hay 4 pixeles en un byte, necesitamos en total 12/4 = 3 bytes. Vamos a ver la codificación necesaria:
+
+| C000           | C001        | C002           |
+|----------------|-------------|----------------|
+| P1 P2  P3 P4   | P1 P2 P3 P4 | P1 P2    P3 P4 | 
+| Cyan  amarillo | cyan  rojo  | amarillo rojo  |
+| 00   11        | 00    11    | 11     11      |
+| 11   00        | 11    11    | 00     11      |
