@@ -413,6 +413,7 @@ Para pintar en **amarillo** los dos bits del pixel 1 deben ser `10`:
 |  0      |  0    |  0    |  0    |
 | Amarillo| Fondo | Fondo | Fondo |
 
+Es decir, que hay que escribir el valor (binario) **10000000** en la posición C000. Este valor es **0x80** en hexadecimal
 
 ### Actividad 2
 
