@@ -511,4 +511,8 @@ JR #4005
 * **Resultado**:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-4-1.png)  
-![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-4-2.png)
+
+Para probarlo primero hay que ejecutar alguno de los programas anteriores, y a continuación este, que borrará el pixel 1
+
+## Vídeo 1.P07: Ejemplo. De 2 en 2
+
