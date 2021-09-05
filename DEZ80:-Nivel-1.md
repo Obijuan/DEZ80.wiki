@@ -356,3 +356,9 @@ JR #400A
 
 Y este es el resultado obtenido al ejecutarlo:
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-4-1.P05/pant-01.png)
+
+En esta imagen se pueden ver los píxeles ampliados:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-4-1.P05/pant-02.png)
+
