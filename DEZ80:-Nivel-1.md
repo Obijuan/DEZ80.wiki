@@ -23,6 +23,7 @@
     * [Codificación de colores](#codificaci%C3%B3n-de-colores)  
       * [Actividad 1](#actividad-1)  
       * [Actividad 2](#actividad-2)  
+      * [Actividad 3](#actividad-3)  
      
 
 # Introducción
