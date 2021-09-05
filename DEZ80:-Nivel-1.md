@@ -12,6 +12,11 @@
   * [Video 1.P04: Jugando con el código](#v%C3%ADdeo-1p04-jugando-con-el-c%C3%B3digo)  
     * [Experimento 1: Escribiendo un único bit en C000](#experimento-1-escribiendo-un-%C3%BAnico-bit-en-c000)  
       * [Prueba 1](#prueba-1)  
+      * [Prueba 2](#prueba-2) 
+      * [Prueba 3](#prueba-3)  
+      * [Prueba 4](#prueba-4)  
+      * [Prueba 5](#prueba-5)
+      * [Prueba 6](#prueba-6)  
 
 # Introducción
 
