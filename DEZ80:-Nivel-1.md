@@ -559,3 +559,32 @@ JR #4006
 * [Vídeo: DEZ80 1.P08](https://www.youtube.com/watch?v=xot6JFIwHtM&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=11)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/xot6JFIwHtM/0.jpg)](https://www.youtube.com/watch?v=xot6JFIwHtM&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=11)
+
+En este reto hay 5 actividades. Hay que pintar píxeles de varios colores
+
+### Actividad 1: 4 pixeles de color rojo
+
+Los **4 primeros píxeles** hay que ponerlos todos de **color rojo**
+
+* **Codificación** del byte
+
+| P1      | P2    | P3    | P4    |
+|---------|-------|-------|-------|
+|  1      |  1    |  1    |  1    |
+|  1      |  1    |  1    |  1    |
+| Rojo    | rojo  | rojo  | rojo  |
+
+* Valor binario: 11111111
+* Valor hexadecimal: FF
+* **Código máquina**: `3E FF 32 00 C0 18 FE`
+* **Programa desensamblado**:
+```
+LD A, #FF
+LD (#C000),A
+JR #4005
+```
+* **Resultado**: 
+
+
+
+
