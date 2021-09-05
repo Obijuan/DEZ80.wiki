@@ -21,6 +21,7 @@
   * [Vídeo 1.P05: Ejecutando Paso a paso](#v%C3%ADdeo-1p05-ejecutando-paso-a-paso)  
   * [Video 1.P06: Reto: Utilizar los colores](#v%C3%ADdeo-1p06-reto-utilizar-los-colores)  
     * [Codificación de colores](#codificaci%C3%B3n-de-colores)  
+      * [Actividad 1](#actividad-1)  
 
 # Introducción
 
