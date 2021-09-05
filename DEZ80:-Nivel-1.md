@@ -639,4 +639,6 @@ JR #4012
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-2-1.png)
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-2-2.png)
 
-### Actividad 3: 
+### Actividad 3: 12 píxeles en grupos de 2
+
+
