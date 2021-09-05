@@ -342,3 +342,17 @@ LD A, #93
 LD (#C000),A
 JR #4007
 ```
+* **Depuración**: Al ejecutar el programa paso a paso vemos que el registro A se carga con el valor 88 y en el siguiente paso se escribe uno nuevo: 93, machacando el valro anterior. En la posición de memoria C000 se escribe por tanto sólo el valor 93
+* **Solución**: Lo que se quiere es que salgan 8 píxeles por lo que habrá que escribir el valor 88 en C000 y el valor 93 en C001. El número código (que ya funciona) es este:
+  * Código máquina: `3E 88 32 00 C0 3E 93 32 01 C0 18 FE`
+  * Programa desensamblado:
+```asm
+LD A, #88
+LD (#C000),A
+LD A, #93
+LD (#C001),A
+JR #400A
+```
+
+Y este es el resultado obtenido al ejecutarlo:
+
