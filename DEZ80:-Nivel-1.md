@@ -515,5 +515,8 @@ JR #4005
 
 Para probarlo primero hay que ejecutar alguno de los programas anteriores, y a continuación este, que borrará el pixel 1
 
-## Vídeo 1.P07: Ejemplo. De 2 en 2
+## Vídeo 1.P07: Ejemplo: De 2 en 2
 
+* [Vídeo: DEZ80 1.P07](https://www.youtube.com/watch?v=nY0rVGi0vuc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=10)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/Uzqsd0gurO8/0.jpg)](https://www.youtube.com/watch?v=nY0rVGi0vuc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=10)
