@@ -400,4 +400,22 @@ Cada posición de memoria de vídeo la podemos representar como **2 nibbles** (4
 |  1  |  0    |  0    |  0    |
 | Rojo| Fondo | Fondo | Fondo |
 
+### Actividad 1
+
+* **Objetivo**: Pintar en amarillo el pixel P1
+
+Para pintar en **amarillo** los dos bits del pixel 1 deben ser `10`:
+
+| P1      | P2    | P3    | P4    |
+|---------|-------|-------|-------|
+|  1      |  0    |  0    |  0    |
+|  0      |  0    |  0    |  0    |
+| Amarillo| Fondo | Fondo | Fondo |
+
+
+### Actividad 2
+
+### Actividad 3
+
+### Actividad 4
 
