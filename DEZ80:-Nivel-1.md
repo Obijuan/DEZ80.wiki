@@ -17,7 +17,7 @@
       * [Prueba 4](#prueba-4)  
       * [Prueba 5](#prueba-5)
       * [Pruebas 6, 7 y 8](#pruebas-67-y-8)  
-    * [Experimento 2](#experimento-2-escritura-en-la-posici%C3%B3n-c001)  
+    * [Experimento 2: Escritura en la posición C001](#experimento-2-escritura-en-la-posici%C3%B3n-c001)  
 
 # Introducción
 
