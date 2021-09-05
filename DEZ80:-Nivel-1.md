@@ -650,7 +650,7 @@ Como ahora son 12 píxeles, y hay 4 pixeles en un byte, necesitamos en total 12/
 
 | C000           | C001        | C002           |
 |----------------|-------------|----------------|
-| P1 P2  P3 P4   | P1 P2 P3 P4 | P1 P2    P3 P4 | 
-| Cyan  amarillo | cyan  rojo  | amarillo rojo  |
-| 00   11        | 00    11    | 11     11      |
-| 11   00        | 11    11    | 00     11      |
+| P1 P2 P3 P4    | P1 P2 P3 P4 | P1 P2    P3 P4 | 
+| Cyan  Amarillo | cyan  rojo  | amarillo rojo  |
+| 0 0   1 1      | 0 0    1 1  | 1 1      1 1   |
+| 1 1   0 0      | 1 1    1 1  | 0 0      1 1   |
