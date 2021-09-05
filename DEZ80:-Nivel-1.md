@@ -589,4 +589,34 @@ JR #4005
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-1-1.png)  
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-1-2.png)
 
-### Actividad 2: 
+### Actividad 2: 24 pixeles en grupos de 4
+
+* **Descripción**: Dibujar **24 pixeles en total**, en **grupos de 4**, usando todos los colores. Pero todos los píxeles del grupo deben ser del mismo color
+* **Bonus**: Usar la **instrucción 21**
+
+Dado que los 4 píxeles ocupan un byte, tendremos en total 24/4 = **6 bytes**. Hay que escribir información en las posiciones de memoria **C000** - **C005**
+
+Los valores a escribir para pintar 4 píxeles del mismo color son:
+
+* 4 pixeles rojos: 0xFF (Actividad anterior)
+* 4 pixeles cyan: 0x0F
+
+| P1      | P2    | P3    | P4    |
+|---------|-------|-------|-------|
+|  0      |  0    |  0    |  0    |
+|  1      |  1    |  1    |  1    |
+| Cyan    | Cyan  | Cyan  | Cyan  |
+
+* 4 pixeles amarillos: 0xF0
+
+| P1       | P2       | P3       | P4       |
+|----------|----------|----------|----------|
+|  1       |  1       |  1       |  1       |
+|  0       |  0       |  0       |  0       |
+| Amarillo | Amarillo | Amarillo | Amarillo |
+
+* Código máquina: ``
+* Programa desensamblado:
+* Resultado:  
+
+
