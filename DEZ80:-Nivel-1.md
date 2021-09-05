@@ -615,8 +615,27 @@ Los valores a escribir para pintar 4 píxeles del mismo color son:
 |  0       |  0       |  0       |  0       |
 | Amarillo | Amarillo | Amarillo | Amarillo |
 
-* Código máquina: ``
+* **Patrón de 24 píxeles**: El patrón que voy a utilizar es Cyan-amarillo-Cyan-Rojo-Amarillo-Rojo. Por tanto los valores a escribir en la memoria son los siguientes:
+
+| C000 | C001     | C002 | C003 | C004     | C005 |
+|------|----------|------|------|----------|------|
+| cyan | Amarillo | Cyan | Rojo | Amarillo | Rojo |
+| 0F   | F0       | 0F   | FF   | F0       | FF   |
+
+* Código máquina: `21 0F F0 22 00 C0 21 0F FF 22 02 C0 21 F0 FF 22 04 C0 18 FE`
 * Programa desensamblado:
+```
+LD HL,F00F
+LD (C000),HL
+LD HL,FF0F
+LD (C002),HL
+LD HL,FFF0
+LD (C004),HL
+JR #4012
+```
 * Resultado:  
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-2-1.png)
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-2-2.png)
 
+### Actividad 3: 
