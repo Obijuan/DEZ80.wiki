@@ -446,7 +446,48 @@ Para pintar en **cyan** los dos bits del pixel 1 deben ser `01`:
 
 Es decir, que hay que escribir el valor (binario) **00001000** en la posición C000. Este valor es **0x08** en hexadecimal
 
+* **Codigo máquina**: `3E 08 32 00 C0 18 FE` 
+* **Programa desensamblado**:
+```
+LD A,#08
+LD (#C000),A
+JR #4005
+```
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-2-1.png)
+
+En esta imagen está ampliado:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-2-2.png)
+
 ### Actividad 3
+
+* **Objetivo**: Pintar en **rojo** el pixel P1
+* **Codificación** del byte
+
+| P1      | P2    | P3    | P4    |
+|---------|-------|-------|-------|
+|  1      |  0    |  0    |  0    |
+|  1      |  0    |  0    |  0    |
+| Rojo    | Fondo | Fondo | Fondo |
+
+* Valor binario: 10001000
+* Valor hexadecimal: 88
+* **Codigo máquina**: `3E 88 32 00 C0 18 FE` 
+* **Programa desensamblado**:
+```
+LD A,#88
+LD (#C000),A
+JR #4005
+```
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-3-1.png)
+
+En esta imagen está ampliado:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-3-2.png)
 
 ### Actividad 4
 
