@@ -540,6 +540,8 @@ JR #4006
 ```
 * **Resultado**: Aparecen **dos píxeles** rojos separados por 3 píxeles
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-6-1.P07/pant-01.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-6-1.P07/pant-02.png)
 
 ### Resumen de instrucciones hasta el momento
 
