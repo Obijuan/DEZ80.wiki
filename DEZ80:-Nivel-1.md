@@ -16,7 +16,7 @@
       * [Prueba 3](#prueba-3)  
       * [Prueba 4](#prueba-4)  
       * [Prueba 5](#prueba-5)
-      * [Prueba 6](#prueba-6)  
+      * [Pruebas 6, 7 y 8](#pruebas-67-y-8)  
 
 # Introducción
 
