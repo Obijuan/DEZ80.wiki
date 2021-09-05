@@ -25,6 +25,7 @@
       * [Actividad 2](#actividad-2)  
       * [Actividad 3](#actividad-3)  
       * [Actividad 4](#actividad-4)  
+  * [Video 1.P07: Ejemplo. De 2 en 2](#v%C3%ADdeo-1p07-ejemplo-de-2-en-2)  
      
 
 # Introducción
