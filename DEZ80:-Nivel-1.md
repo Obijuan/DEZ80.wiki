@@ -675,3 +675,5 @@ JR #400F
 
 * **Resultado**:  
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-3-1.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-3-2.png)  
