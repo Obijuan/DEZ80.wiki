@@ -186,7 +186,8 @@ En esta imagen se ve **ampliado**:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p1-2.png)
 
-* **Prueba 2**
+#### Prueba 2
+
 * Valor 40 en C000
 * Código máquina: `3E 40 32 00 c0 18 FE`
 * Programa desensamblado:
@@ -201,7 +202,8 @@ Para comprobar la posición del nuevo pixel respecto al anterior hacemos una cap
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p2-2.png)
 
-* **Prueba 3**
+#### Prueba 3
+
 * Valor 20 en C000
 * Código máquina: `3E 20 32 00 c0 18 FE`
 * Programa desensamblado:
@@ -214,7 +216,8 @@ jr #4005
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p3-1.png)
 
-* **Prueba 4**
+#### Prueba 4
+
 * Valor 10 en C000
 * Código máquina: `3E 10 32 00 c0 18 FE`
 * Programa desensamblado:
@@ -227,7 +230,8 @@ jr #4005
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p4-1.png)
 
-* **Prueba 5**
+#### Prueba 5
+
 * Valor 08 en C000
 * Código máquina: `3E 08 32 00 c0 18 FE`
 * Programa desensamblado:
@@ -248,7 +252,8 @@ Y en este dibujo se comprueba que efectivamente es la misma posición que el pix
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-3-1.P04/exp-01-p5-3.png)
 
-* **Prueba 6**
+#### Pruebas 6,7 y 8
+
 * Valor 04 en C000
 * Código máquina: `3E 04 32 00 c0 18 FE`
 * Programa desensamblado:
