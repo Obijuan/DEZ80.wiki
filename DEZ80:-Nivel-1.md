@@ -22,6 +22,7 @@
   * [Video 1.P06: Reto: Utilizar los colores](#v%C3%ADdeo-1p06-reto-utilizar-los-colores)  
     * [Codificación de colores](#codificaci%C3%B3n-de-colores)  
       * [Actividad 1](#actividad-1)  
+     
 
 # Introducción
 
@@ -414,6 +415,21 @@ Para pintar en **amarillo** los dos bits del pixel 1 deben ser `10`:
 | Amarillo| Fondo | Fondo | Fondo |
 
 Es decir, que hay que escribir el valor (binario) **10000000** en la posición C000. Este valor es **0x80** en hexadecimal
+
+* **Codigo máquina**: `3E 80 32 00 C0 18 FE` 
+* **Programa desensamblado**:
+```
+LD A,#80
+LD (#C000),A
+JR #4005
+```
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-1-1.png)
+
+En esta imagen está ampliado:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/act-1-2.png)
 
 ### Actividad 2
 
