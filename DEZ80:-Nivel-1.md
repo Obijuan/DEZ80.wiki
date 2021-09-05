@@ -520,3 +520,7 @@ Para probarlo primero hay que ejecutar alguno de los programas anteriores, y a c
 * [Vídeo: DEZ80 1.P07](https://www.youtube.com/watch?v=nY0rVGi0vuc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=10)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/nY0rVGi0vuc/0.jpg)](https://www.youtube.com/watch?v=nY0rVGi0vuc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=10)
+
+* **Resumen**: Introducción de dos nuevass instrucciones en código máquina: 21 y 22, que permite usar el registro HL de 16 bits tanto para almacenar un valor en él como para guardarlo en dos posiciones de memoria
+
+### Resumen de instrucciones hasta el momento
