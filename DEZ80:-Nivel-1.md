@@ -324,3 +324,9 @@ ld (#F800),A
 
 Código máquina: 3E,FF,32,00,C0,32,00,C8,3E,F0,32,00,D0,32,00,D8,32,00,E0,32,00,E8,3E,FF,32,00,F0,32,00,F8,18,FE
 
+## Vídeo 1.P05: Ejecutando Paso a paso
+
+* [Vídeo: DEZ80 1.P05](https://www.youtube.com/watch?v=sLNwD2LPEOA&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=8)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/sLNwD2LPEOA/0.jpg)](https://www.youtube.com/watch?v=sLNwD2LPEOA&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=8)
+
