@@ -381,4 +381,5 @@ border 0
 ```
 La pantalla nos quedará así:
 
-(grafico)
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-5-1.P06/pant-01.png)  
+
