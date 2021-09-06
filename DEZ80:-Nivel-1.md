@@ -883,3 +883,5 @@ JR #400F
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-2-1.png)  
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-2-2.png)  
 
+### Actividad 3: Pintar cinco píxeles en columna
+
