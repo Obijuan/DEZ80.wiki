@@ -835,4 +835,6 @@ jr #4020
 
 ### Actividad 1: Pixel rojo entre dos letras
 
+* **Posición a pintar**: En la primera línea de la frase "Amstrad Microcomputer", entre las letras M e i
 
+3E 44 32 64 C0 18 FE
