@@ -39,6 +39,7 @@
     * [Actividad 1: Pixel rojo entre dos letras](#actividad-1-pixel-rojo-entre-dos-letras)  
     * [Actividad 2: Tres pixeles debajo de caracteres](#actividad-2-tres-pixeles-debajo-de-caracteres)  
     * [Actividad 3: Pintar cinco píxeles en columna](#actividad-3-pintar-cinco-p%C3%ADxeles-en-columna)  
+    * [Actividad 4: Pintar tres columnas](#actividad-4-pintar-tres-columnas)  
      
 
 # Introducción
