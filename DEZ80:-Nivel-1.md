@@ -690,7 +690,9 @@ ld (#c100),HL
 JR #400B
 ```
 
-### Actividad 4
+### Actividad 4: 8 píxeles, cada uno de un color diferente
 
-### Actividad 5
+
+
+### Actividad 5: 80 píxeles o más, usando todos los colores
 
