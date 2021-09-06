@@ -693,7 +693,43 @@ JR #400B
 
 ### Actividad 4: 8 píxeles, cada uno de un color diferente
 
+* **Descripción**: Dibujar **8 pixeles en total** usando todos los colores
+* **Patrón de 8 píxeles** a mostrar: cyan-amarillo-cyan-rojo-amarillo-rojo-cyan-amarilllo
 
+Como ahora son 8 píxeles, y hay 4 pixeles en un byte, necesitamos en total 8/4 = 2 bytes. Vamos a ver la codificación necesaria:
+
+| C000           | C001        | 
+|----------------|-------------|
+| P1 P2 P3 P4    | P1 P2 P3 P4 | 
+| C A   C R      | A R    C A  | 
+| 1 0   1 1      | 0 1    1 0  | 
+| 0 1   0 1      | 1 1    0 1  | 
+| Valor: 5B      | Valor: D6   |
+
+* **Código máquina**: `3E 5B 32 00 C0 3E D6 32 01 C0 18 FE`
+* **Código desensamblado**:
+
+```
+ld a,#5B
+ld (#c000),A
+ld a,#D6
+ld (#c001),A
+jr #400a
+```
+
+* También se puede hacer con el registro HL. Código máquina: `21 5B D6 22 00 C0 18 FE`
+* **Desensamblado**
+
+```
+ld HL,#D65B
+ld (#c000),HL
+jr #4006
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-4-1.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-4-2.png)  
 
 ### Actividad 5: 80 píxeles o más, usando todos los colores
 
