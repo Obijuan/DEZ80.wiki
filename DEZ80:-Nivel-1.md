@@ -886,3 +886,32 @@ JR #400F
 
 ### Actividad 3: Pintar cinco píxeles en columna
 
+* **Posición de partida**: 0xC0FC
+
+Para pasar a la línea de abajo hay que sumar 0x800. Dirección pixel inferior: 0xC0FC + 0x800 = 0xC8FC
+
+Línea 3:  0xC0FC + 2 * 0x800 = 0xC0FC + 0x1000 = D0FC  
+Linea 4:  0xC0FC + 3 * 0x800 = D8FC
+Línea 5:  0xC0FC + 4 * 0x800 = E0FC
+
+
+
+* **Código máquina**: `3E 11 32 FC C0 32 FC C8 3E 10 32 FC D0 32 FC D8 3E 01 32 FC E0 18 FE`
+* **Programa desensamblado**:
+
+```
+ld A,#11
+ld (#c0fc),A
+ld (#c8fc),A
+ld A,#10
+ld (#D0fc),A
+ld (#D8fc),A
+ld A,#01
+ld (#E0fc),A
+JR #4015
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-3-1.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-3-2.png)  
