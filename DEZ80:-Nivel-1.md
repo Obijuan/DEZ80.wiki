@@ -678,4 +678,17 @@ JR #400F
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-3-1.png)  
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-3-2.png)  
 
-TODO: Bonus
+* **BONUS**:
+
+* Código máquina: `3E 3C 32 00 C0 21 3F F3 22 01 C0 18 FE`
+* Programa desensamblado:
+```
+ld a,#3C
+ld (#C000),A
+ld HL, #F33F
+ld (#c100),HL
+JR #400B
+```
+
+### Actividad 5
+
