@@ -819,5 +819,10 @@ jr #4020
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-8-1.P09/pant-01.png)  
 
-## Vídeo 1.P10: 
+## Vídeo 1.P10: Reto: Pinta por la pantalla
+
+* [Vídeo: DEZ80 1.P10](https://www.youtube.com/watch?v=7zZU66VktTk&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=13)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/7zZU66VktTk/0.jpg)](https://www.youtube.com/watch?v=7zZU66VktTk&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=13)
+
 
