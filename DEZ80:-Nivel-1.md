@@ -837,4 +837,19 @@ jr #4020
 
 * **Posición a pintar**: En la primera línea de la frase "Amstrad Microcomputer", entre las letras M e i
 
-3E 44 32 64 C0 18 FE
+Contando caracteres vemos que está en la segunda file (empieza en C050) y hasta la M hay 10 caracteres. Como cada caracter tiene 8 pixeles, en total hay 80 píxeles --> 80/4 = 20 bytes. La posición es C050 + 0x14 = C064 (0x14 es 20)
+
+En la posición 0xC064 escribimos por ejemplo el valor 0x44
+
+* **Código máquina**: `3E 44 32 64 C0 18 FE`
+* **Programa desensamblado**:
+
+```
+ld A,#44
+ld (#C064),A
+JR #4005
+```
+
+* **Resultado**:
+
+ 
