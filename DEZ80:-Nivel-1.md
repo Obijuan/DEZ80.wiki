@@ -739,10 +739,12 @@ jr #4006
 En total hay 80 píxeles --> 20 bytes. Desde la dirección C000 hasta C013
 
 | 00   | 01   | 02   | 03  | 04 | 05 | 06 | 07 | 08 | 09 | Cantidad |
+|------|------|------|-----|----|----|----|----|----|----|----------|
 | RRRR | RRRR | AAAA |AAAA |CCCC|CCCC|RRRR|AAAA|CCCC|RRAA| 40 pixeles |
 | FF   | FF   |  F0  | F0  | 0F | 0F | FF | F0 | 0F | FC | 10 bytes |  
 
 | 0A   | 0B   | 0C   | 0D  | 0E | 0F | 10 | 11 | 12 | 13 | Cantidad |
+|------|------|------|-----|----|----|----|----|----|----|----------|
 |CCFR  |RFAA  |FCCF  |RFAF |CFFR|FFAF|FCFF|FRFF|FAFF|FCFR| 40 pixeles |
 | 1D   | B8   | CC   |  CD | 19 | 20 | 04 | 44 | 40 | 15 | 10 bytes |
 
