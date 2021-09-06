@@ -790,10 +790,34 @@ JR #403C
 
 * La memoria de vídeo es de **16K**, y va desde las direcciones **C000** hasta la **FFFF**
 * La pantalla tiene un acho de 320 píxeles. Cada línea son 80 bytes (80 * 4 = 320)
-* 
+* Por tanto, la primera posición es la C000 y la última de esa línea es C000 + (80 - 1). El valor 80 es 50 en hexadecimal así que los últimos 4 píxeles de la primera línea están en C04F
+* La segunda línea empieza en C050 y llega hasta C09F
+* La siguiente en pieza en C0A0 y llega hasta C0EF
 
-* **Código máquina**: `3E FF 32 00 C0 32 4F C0 32 50 C0 32 9F C0 32 A0 C0 32 EF C0 18 FE`
+Para ir la posición central hay que escribir en los bytes 39 y 40 (que en hexadecimal son 27 y 28). Para llegar al centro sólo hay que sumar a la posición de memoria del extremo izquierdo de la línea el valor 0x27 y pintar 8 píxeles
 
+Este programa imprime los 4 primeros píxeles y los 4 últimos pixeles de las líneas 1, 2 y 3. Además, pone 8 píxeles en el centro de cada una de ellas
 
+* **Código máquina**: `3E FF 32 00 C0 32 4F C0 32 50 C0 32 9F C0 32 A0 C0 32 EF C0 21 FF FF 22 27 C0 22 77 C0 22 C7 C0 18 FE`
+* **Programa desensamblado**:
 
+```
+la A, #ff
+ld (#c000),A
+ld (#c04F),A
+ld (#c050),A
+ld (#c09F),A
+ld (#c0A0),A
+ld (#c0EF),A
+ld hl,#ffff
+ld (#c027),hl
+ld (#c077),hl
+ld (#c0c7),hl
+jr #4020
+```
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-8-1.P09/pant-01.png)  
+
+## Vídeo 1.P10: 
 
