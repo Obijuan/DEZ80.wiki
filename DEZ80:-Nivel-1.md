@@ -915,3 +915,6 @@ JR #4015
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-3-1.png)  
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-3-2.png)  
+
+### Actividad 4: Pintar tres columnas
+
