@@ -32,6 +32,7 @@
     * [Actividad 1: 4 pixeles de color rojo](#actividad-1-4-pixeles-de-color-rojo)  
     * [Actividad 2: 24 píxeles en grupos de 4](#actividad-2-24-pixeles-en-grupos-de-4)  
     * [Actividad 3: 12 píxeles en grupos de 2](#actividad-3-12-p%C3%ADxeles-en-grupos-de-2)  
+    * [Actividad 4: 8 píxeles, cada uno de un color diferente](#actividad-4-8-p%C3%ADxeles-cada-uno-de-un-color-diferente)  
      
 
 # Introducción
