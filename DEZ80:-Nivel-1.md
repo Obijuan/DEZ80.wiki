@@ -33,7 +33,7 @@
     * [Actividad 2: 24 píxeles en grupos de 4](#actividad-2-24-pixeles-en-grupos-de-4)  
     * [Actividad 3: 12 píxeles en grupos de 2](#actividad-3-12-p%C3%ADxeles-en-grupos-de-2)  
     * [Actividad 4: 8 píxeles, cada uno de un color diferente](#actividad-4-8-p%C3%ADxeles-cada-uno-de-un-color-diferente)  
-    * []()
+    * [Actividad 5: 80 píxeles o más usando todos los colores](#actividad-5-80-p%C3%ADxeles-o-m%C3%A1s-usando-todos-los-colores)  
      
 
 # Introducción
