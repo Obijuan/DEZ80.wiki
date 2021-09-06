@@ -734,3 +734,45 @@ jr #4006
 
 ### Actividad 5: 80 píxeles o más, usando todos los colores
 
+* **Patrón de 80 bits a pintar**: RRRRRRRR-AAAAAAAA-CCCCCCCC-RRRR-AAAA-CCCC-RR-AA-CC-F-RR-F-AA-F-CC-F-R-F-A-F-C-FF-R-FF-A-FF-C-FFFR-FFF-A-FFF-C-F-R
+
+En total hay 80 píxeles --> 20 bytes. Desde la dirección C000 hasta C013
+
+| 00   | 01   | 02   | 03  | 04 | 05 | 06 | 07 | 08 | 09 | Cantidad |
+| RRRR | RRRR | AAAA |AAAA |CCCC|CCCC|RRRR|AAAA|CCCC|RRAA| 40 pixeles |
+| FF   | FF   |  F0  | F0  | 0F | 0F | FF | F0 | 0F | FC | 10 bytes |  
+
+| 0A   | 0B   | 0C   | 0D  | 0E | 0F | 10 | 11 | 12 | 13 | Cantidad |
+|CCFR  |RFAA  |FCCF  |RFAF |CFFR|FFAF|FCFF|FRFF|FAFF|FCFR| 40 pixeles |
+| 1D   | B8   | CC   |  CD | 19 | 20 | 04 | 44 | 40 | 15 | 10 bytes |
+
+* **Código máquina**: `21 FF FF 22 00 C0 21 F0 F0 22 02 C0 21 0F 0F 22 04 C0 21 FF F0 22 06 C0 21 0F FC 22 08 C0 21 1D B8 22 0A C0 21 06 A8 22 0C C0 21 19 20 22 0E C0 21 04 44 22 10 C0 21 40 15 22 12 C0 18 FE`
+
+* **Programa desensamblado**:
+
+```
+ld hl,#FFFF
+ld (#c000),hl
+ld hl,#F0f0
+ld (#c002),hl
+ld hl,#0f0f
+ld (#c004),hl
+ld hl,#f0ff
+ld (#c006),hl
+ld hl,#fc0f
+ld (#c008),hl
+ld hl,#b81d
+ld (#c00a),hl
+ld hl,#a806
+ld (#c00c),hl
+ld hl,#2019
+ld (#c00e),hl
+ld hl,#4404
+ld (#c010),hl
+ld hl,#1540
+ld (#c012),hl
+JR #403C
+```
+
+
+
