@@ -852,4 +852,5 @@ JR #4005
 
 * **Resultado**:
 
- 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-1-1.png)   
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-1-2.png)  
