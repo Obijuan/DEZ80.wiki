@@ -781,5 +781,10 @@ JR #403C
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-5-1.png)  
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-7-1.P08/act-5-2.png)  
 
-## Vídeo 1.P09: 
+## Vídeo 1.P09: Pintando por la pantalla
+
+* [Vídeo: DEZ80 1.P09](https://www.youtube.com/watch?v=JPabJE_-IGA&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=12)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/JPabJE_-IGA/0.jpg)](https://www.youtube.com/watch?v=JPabJE_-IGA&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=12)
+
 
