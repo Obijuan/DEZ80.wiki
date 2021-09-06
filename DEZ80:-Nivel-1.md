@@ -854,3 +854,31 @@ JR #4005
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-1-1.png)   
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-1-2.png)  
+
+### Actividad 2: Tres pixeles debajo de caracteres
+
+* **Posición a pintar**: Debajo de las letras e, a y d de `Ready`
+
+Contando caracteres con el cursos, el primero punto está en el carácter (x,y)=(1,11). La cuenta a realizar es C000 + 80*11. Con esto llegamos a la línea debajo de R. Para llegar a la 3 hay 12 píxeles hasta la mitad, pero nos vamos al otro byte, por lo que sumamos 3. La posición final es:
+* Punto rojo debajo de `e`: Dirección: 0xC000 + 11*80 + 3 = 0xC373
+* Punto amarillo debajo de a: Sumamos 1 byte: 0xC374
+* Punto cyan debajo de d: Sumamos 2 bytes: 0xC376
+
+* **Código máquina**: `3E 88 32 73 C3 3E 10 32 74 C3 3E 01 32 76 C3 18 FE`
+* **Programa desensamblado**:
+
+```
+ld A,#88
+ld (#C373),A
+ld A,#10
+ld (#c374),A
+ld A,#01
+ld (#c376),A
+JR #400F
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-2-1.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-2-2.png)  
+
