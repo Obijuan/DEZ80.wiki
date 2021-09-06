@@ -826,4 +826,12 @@ jr #4020
 
 [![Click to see the youtube video](http://img.youtube.com/vi/7zZU66VktTk/0.jpg)](https://www.youtube.com/watch?v=7zZU66VktTk&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=13)
 
+* En este reto hay **4 actividades**:
+* **Actividad 1**: Pintar un pixel rojo en una posición concreta de la pantalla, entre dos letras
+* **Actividad 2**: Pintar tres pixeles de colores diferentes en la misma fila y debajo de 3 letras
+* **Actividad 3**: Pintar cinco píxeles de distintos colores formando una columna
+* **Actividad 4**: Pintar tres columnas de 4 píxeles cada una, en distintos bytes
+
+### Actividad 1: Pixel rojo entre dos letras
+
 
