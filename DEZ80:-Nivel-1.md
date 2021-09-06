@@ -35,6 +35,7 @@
     * [Actividad 4: 8 píxeles, cada uno de un color diferente](#actividad-4-8-p%C3%ADxeles-cada-uno-de-un-color-diferente)  
     * [Actividad 5: 80 píxeles o más usando todos los colores](#actividad-5-80-p%C3%ADxeles-o-m%C3%A1s-usando-todos-los-colores)  
   * [Vídeo-1.P09: Pintando por la pantalla](#v%C3%ADdeo-1p09-pintando-por-la-pantalla)  
+  * [Video-1.P10: Reto: Pinta por la pantalla](#v%C3%ADdeo-1p10-reto-pinta-por-la-pantalla)  
      
 
 # Introducción
