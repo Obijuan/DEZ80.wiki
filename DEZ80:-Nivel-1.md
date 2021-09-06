@@ -37,6 +37,7 @@
   * [Vídeo-1.P09: Pintando por la pantalla](#v%C3%ADdeo-1p09-pintando-por-la-pantalla)  
   * [Video-1.P10: Reto: Pinta por la pantalla](#v%C3%ADdeo-1p10-reto-pinta-por-la-pantalla)  
     * [Actividad 1: Pixel rojo entre dos letras](#actividad-1-pixel-rojo-entre-dos-letras)  
+    * [Actividad 2: Tres pixeles debajo de caracteres](#actividad-2-tres-pixeles-debajo-de-caracteres)  
      
 
 # Introducción
