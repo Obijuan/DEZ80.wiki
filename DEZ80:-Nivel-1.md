@@ -788,4 +788,12 @@ JR #403C
 
 [![Click to see the youtube video](http://img.youtube.com/vi/JPabJE_-IGA/0.jpg)](https://www.youtube.com/watch?v=JPabJE_-IGA&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=12)
 
+* La memoria de vídeo es de **16K**, y va desde las direcciones **C000** hasta la **FFFF**
+* La pantalla tiene un acho de 320 píxeles. Cada línea son 80 bytes (80 * 4 = 320)
+* 
+
+* **Código máquina**: `3E FF 32 00 C0 32 4F C0 32 50 C0 32 9F C0 32 A0 C0 32 EF C0 18 FE`
+
+
+
 
