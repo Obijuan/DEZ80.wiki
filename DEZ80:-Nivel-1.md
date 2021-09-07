@@ -45,6 +45,7 @@
     * [Actividad 2: Subrayado de Ready con filas de colores](#actividad-2-subrayado-de-ready-con-filas-de-colores)  
     * [Actividad 3: Rectangulo alrededor de la versión de Basic](#actividad-3-rect%C3%A1ngulo-alrededor-de-la-versi%C3%B3n-de-basic)  
     * [Actividad 4: Dibujar un dado](#actividad-4-dibujar-un-dado)  
+  * [Video-1.P12: Desafio: Pinta un sprite](#v%C3%ADdeo-1p12-desaf%C3%ADo-pinta-un-sprite)  
      
 
 # Introducción
