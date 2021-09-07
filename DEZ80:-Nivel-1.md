@@ -41,6 +41,8 @@
     * [Actividad 3: Pintar cinco píxeles en columna](#actividad-3-pintar-cinco-p%C3%ADxeles-en-columna)  
     * [Actividad 4: Pintar tres columnas](#actividad-4-pintar-tres-columnas)  
   * [Video-1.P11: Domina la memoria de vídeo](#v%C3%ADdeo-1p11-reto-domina-la-memoria-de-v%C3%ADdeo)  
+    * [Actividad 1: Filas de colores](#actividad-1-filas-de-colores)  
+
      
 
 # Introducción
