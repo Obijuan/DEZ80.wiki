@@ -986,7 +986,7 @@ ld (#E298),a
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-4-1.png)  
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-4-2.png)  
 
-## Vídeo 1.P11: Reto: Pinta por la pantalla
+## Vídeo 1.P11: Reto: Domina la memoria de vídeo
 
 * [Vídeo: DEZ80 1.P11](https://www.youtube.com/watch?v=ZbGS3b7NI14&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=13)
 
