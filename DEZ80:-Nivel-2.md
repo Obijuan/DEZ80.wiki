@@ -4,7 +4,7 @@
 * [Nivel 2: Práctica](#nivel-2-pr%C3%A1ctica)  
   * [Video 2.P01: Introducción al nivel 2](#v%C3%ADdeo-2p01-introducci%C3%B3n-al-nivel-2)  
   * [Video 2.P02: Anima tus pixeles](#v%C3%ADdeo-2p02-anima-tus-p%C3%ADxeles)  
-  * [Video 2.P03: EJEMPLO. Reto 1.1: Animación de un pixel](v%C3%ADdeo-2p03-ejemplo-reto-11-animaci%C3%B3n-de-un-pixel)  
+  * [Video 2.P03: EJEMPLO. Reto 1.1: Animación de un pixel](#v%C3%ADdeo-2p03-ejemplo-reto-11-animaci%C3%B3n-de-un-pixel)  
 
 # Introducción
 
