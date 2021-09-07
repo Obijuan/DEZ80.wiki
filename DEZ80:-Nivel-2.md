@@ -1,6 +1,6 @@
 # Índice
 
-TODO
+* [Introducción](#introducci%C3%B3n)  
 
 # Introducción
 
@@ -9,3 +9,4 @@ TODO
 # Nivel 2: Práctica
 
 TODO
+
