@@ -1402,37 +1402,41 @@ LD (#FBE4),HL
 LD HL,#0003
 LD (#FBE6),HL
 
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-LD HL,#
-LD (#),HL
-
+LD HL,#0060
+LD (#C434),HL
+LD HL,#0003
+LD (#C436),HL
+LD HL,#8010
+LD (#CC34),HL
+LD HL,#0003
+LD (#CC36),HL
+LD HL,#0000
+LD (#D434),HL
+LD HL,#0003
+LD (#D436),HL
+LD HL,#8070
+LD (#DC34),HL
+LD HL,#0033
+LD (#DC36),HL
+LD HL,#0000
+LD (#E434),HL
+LD HL,#8844
+LD (#E436),HL
+LD HL,#8010
+LD (#EC34),HL
+LD HL,#4444
+LD (#EC36),HL
+LD HL,#1060
+LD (#F434),HL
+LD HL,#4488
+LD (#F436),HL
+LD HL,#1000
+LD (#FC34),HL
+LD HL,#6000
+LD (#FC36),HL
+JR #40B4
 ```
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-11-1.P12/desafio-1.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-11-1.P12/desafio-2.png)   
