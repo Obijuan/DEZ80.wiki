@@ -1143,5 +1143,23 @@ ld (#FB78),HL
 * **Descripción**: Rectángulo en 2 colores de 2 píxeles de ancho sin modificar el texto 1.1
 * **Bonus**: Programa más corto
 
+* **Línea horizontal superior**: La dirección base la calculamos así: 0xC000 + 80 * 7 + 7*2 = 0xC23E. Es la dirección de la primera fila del caracter encima del primer 1. Sobre esta dirección base hay que obtener la dirección de la líena 7 del carácter: 0xC23E + 0x800 * 7 = `0xFA3e`
+
+La línea debe tener una longitud de 3 caracteres: 3*8 = 24 píxeles. Es decir, 6 bytes. Para que el programa sea lo más corto posible (Bonus) utilizamos las instrucciones 21 y 22
+
+El código máquina para dibujar esta línea es: `21 FF FF 22 3E FA 22 40 FA 22 42 FA 18 FE`
+
+* **Línea horizontal inferior**: Dirección base: 0xC000 + 80 * 9 + 7*2 (Dos caracteres más abajo) = 0xC2DE
+
+* **Línea horizontal izquierda**: Dirección base: 
+
+Código máquina: `00 3C 18 3C 3C 3C 18 00 3C FF FF 18 0C 18 30 18 18 3C 7E 18 18 7E 3C 18 00 24 66 FF 66 24 00 00 21 FF FF 22 3E FA 22 40 FA 22 42 FA 22 DE C2 22 E0 C2 22 E2 C2 18 FE`
+
+* **Línea vertical izquierda**: Dirección base: 0xC000 + 80 * 8 + 6*2 + 1 = 0xC28D
+Líneas inferiores en direcciones 0xCA8D, 0xD28D, 0xDA8D, 0xE28D, 0xEA8D, 0xF28D, 0xFA8D
+
+* **Código máquina**: `3E 03 32 8D C2 32 8D CA 32 8D D2 32 8D DA 32 8D E2 32 8D EA 32 8D F2 32 8D FA 18 FE`
+
 ### Actividad 4: Dibujar un dado
+
 
