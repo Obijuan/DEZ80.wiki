@@ -985,4 +985,8 @@ ld (#E298),a
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-4-1.png)  
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-4-2.png)  
 
+## Vídeo 1.P11: Reto: Pinta por la pantalla
 
+* [Vídeo: DEZ80 1.P11]()
+
+[![Click to see the youtube video](http://img.youtube.com/vi/7zZU66VktTk/0.jpg)](https://www.youtube.com/watch?v=7zZU66VktTk&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=13)
