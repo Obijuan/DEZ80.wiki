@@ -924,7 +924,65 @@ JR #4015
   * Columna 2: RRARR
   * Columna 3: CCACC
 
-* Posición: A continuación de `BASIC 1.1`. Posición en caracteres: (12,8)
-* Posición en memoria: 0xC0000 + 8 * 80 + 12 * 2 = 0xC298
+* Posición: A continuación de `BASIC 1.1`. Posición en caracteres: (10,8)
+* Posición inicial en memoria: 0xC0000 + 8 * 80 + 10 * 2 + 1 = 0xC295
+* Resto de posiciones: 
+  * Linea 1: 0xC295
+  * Línea 2: 0xC295 + 0x800 = 0xCA95
+  * Línea 3: 0xC295 + 0x800*2 = 0xd295
+  * Línea 4: 0xC295 + 0x800*3 = 0xDA95
+  * Línea 5: 0xC295 + 0x800*4 = 0xE295
+
+| Col1   | valor | Col2   | valor | Col3   | valor |
+|--------|-------|--------|-------|--------|-------|
+| 0xC295 | 08    | 0xC296 | 11    | 0xC298 | 04    |
+| 0xCA95 | 80    | 0xCA96 | 11    | 0xCA98 | 04    |
+| 0xD295 | 08    | 0xD296 | 10    | 0xD298 | 40    |
+| 0xDA95 | 88    | 0xDA96 | 11    | 0xDA98 | 04    |
+| 0xE295 | 80    | 0xE296 | 11    | 0xE298 | 04    |
+
+
+* **Código máquina**: `3E 08 32 95 C2 3E 80 32 95 CA 3E 08 32 95 D2 3E 88 32 95 DA 3E 80 32 95 E2 3E 11 32 96 C2 3E 11 32 96 CA 3E 10 32 96 D2 3E 11 32 96 DA 3E 11 32 96 E2 3E 04 32 98 C2 3E 04 32 98 CA 3E 40 32 98 D2 3E 04 32 98 DA 3E 04 32 98 E2 18 FE`
+* **Programa desensamblado**:
+
+```asm
+ld a,#08
+ld (#C295),a
+ld a,#80
+ld (#CA95),a
+ld a,#08
+ld (#D295),a
+ld a,#88
+ld (#DA95),a
+ld a,#80
+ld (#E295),a
+
+ld a,#11
+ld (#C296),a
+ld a,#11
+ld (#CA96),a
+ld a,#10
+ld (#D296),a
+ld a,#11
+ld (#DA96),a
+ld a,#11
+ld (#E296),a
+
+ld a,#04
+ld (#C298),a
+ld a,#04
+ld (#CA98),a
+ld a,#40
+ld (#D298),a
+ld a,#04
+ld (#DA98),a
+ld a,#04
+ld (#E298),a
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-4-1.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-9-1.P10/act-4-2.png)  
 
 
