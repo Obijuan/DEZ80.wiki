@@ -57,10 +57,71 @@ Sólo se pueden usar estas instrucciones:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/b2U3RkWksvs/0.jpg)](https://www.youtube.com/watch?v=b2U3RkWksvs&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=3)
 
-`3E 88 32 00 C0 3E 44 32 00 C0 3E 22 32 00 C0 3E 11 32 00 C0 18 FE`
+Para hacer la animación del pixel tenemos que guardar en la dirección **C000** los bytes **0x88**, **0x44**, **0x22** y **0x11** que se corresponden con el pixel rojo en su recorrido hacia la derecha
 
-`3E 88 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 44 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 22 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 11 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 C3 00 40`
+La frecuencia de refresco del monitor es de 50Hz. Es decir, que se pinta un **fotograma nuevo** cada **20ms**. Esto significa que para que se vea bien el movimiento hay que pintar el pixel y esperar al menos 20ms para que se pinte. Luego se guarda el nuevo valor de la animación y se espera otros 20ms...
 
+El **algoritmo** sería algo como esto:
+
+* Pintar pixel (88)
+* wait 20ms (tiempo que tarda en pintarse el fotograma)
+* Pintar pixel (44)
+* wait 20ms
+* Pintar pixel (22)
+* wait 20ms
+* Pintar pixel (11)
+
+Como **restricción** del reto me dicen que cada fotograma tiene que estar al menos 0.1 segundos = 100ms = 100.000µs
+
+Es decir, que el algoritmo a implementar debe ser este:
+
+* Pixel 1
+* wait 100ms
+* Pixel 2
+* wait 100ms
+* Pixel 3
+* wait 100ms
+* Pixel 4
+* wait 100ms
+* Salta al principio
+
+La instrucción halt espera a que llegue una interrupción. Tarda aproximadamente 3ms (más o menos). Por ello para lograr un retraso de 100ms hay que ejecutar al menos **30 instrucciones halt**
+
+* **Código máquina**:  `3E 88 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 44 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 22 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 11 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 C3 00 40`
+
+* **Programa desensamblado**:
+
+```asm
+ld a,#88
+ld (#c000),A
+halt
+...
+halt
+
+ld a,#44
+ld (#c000),A
+halt
+...
+halt
+
+ld a,#22
+ld (#c000),A
+halt
+...
+halt
+
+ld a,#11
+ld (#c000),A
+halt
+...
+halt
+
+JP #4000
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P03/Reto-1.1-1.gif)
 
 TODO
 
