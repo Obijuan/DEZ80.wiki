@@ -1250,4 +1250,8 @@ JR #4073
 
 ### Actividad 4: Dibujar un dado
 
+* **Descripción**: Dibujar un dado de 8x7 (8 pixeles de ancho y 7 de alto) en el centro de la pantalla. El número del dado puede ser cualquiera. Yo eligo el 5
+* **Bonus**: Programa más corto
+
+
 
