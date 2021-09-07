@@ -1074,7 +1074,68 @@ En total son 40 pixeles --> 40/4 = 10 Bytes. Desde la dirección base hasta base
 * **Código máquina**: `21 0F 0F 22 70 C3 22 72 C3 22 74 C3 22 76 C3 22 78 C3 21 00 00 22 70 CB 22 72 CB 22 74 CB 22 76 CB 22 78 CB 21 FF FF 22 70 D3 22 72 D3 22 74 D3 22 76 D3 22 78 D3 21 F0 F0 22 70 DB 22 72 DB 22 74 DB 22 76 DB 22 78 DB 21 FF FF 22 70 E3 22 72 E3 22 74 E3 22 76 E3 22 78 E3 21 00 00 22 70 EB 22 72 EB 22 74 EB 22 76 EB 22 78 EB 21 0F 0F 22 70 F3 22 72 F3 22 74 F3 22 76 F3 22 78 F3 21 F0 F0 22 70 FB 22 72 FB 22 74 FB 22 76 FB 22 78 FB 18 FE`
 
 * **Programa desensamblado**:
+```
+ld HL,#0F0F
+ld (#C370),HL
+ld (#C372),HL
+ld (#C374),HL
+ld (#C376),HL
+ld (#C378),HL
 
+ld HL,#0000
+ld (#CB70),HL
+ld (#CB72),HL
+ld (#CB74),HL
+ld (#CB76),HL
+ld (#CB78),HL
+
+ld HL,#FFFF
+ld (#D370),HL
+ld (#D372),HL
+ld (#D374),HL
+ld (#D376),HL
+ld (#D378),HL
+
+ld HL,#F0F0
+ld (#DB70),HL
+ld (#DB72),HL
+ld (#DB74),HL
+ld (#DB76),HL
+ld (#DB78),HL
+
+ld HL,#FFFF
+ld (#E370),HL
+ld (#E372),HL
+ld (#E374),HL
+ld (#E376),HL
+ld (#E378),HL
+
+ld HL,#0000
+ld (#EB70),HL
+ld (#EB72),HL
+ld (#EB74),HL
+ld (#EB76),HL
+ld (#EB78),HL
+
+ld HL,#0F0F
+ld (#F370),HL
+ld (#F372),HL
+ld (#F374),HL
+ld (#F376),HL
+ld (#F378),HL
+
+ld HL,#F0F0
+ld (#FB70),HL
+ld (#FB72),HL
+ld (#FB74),HL
+ld (#FB76),HL
+ld (#FB78),HL
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-10-1.P11/act-2-1.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-10-1.P11/act-2-2.png)  
 
 ### Actividad 3: Rectángulo alrededor de la versión de Basic  
 
