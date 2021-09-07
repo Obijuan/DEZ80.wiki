@@ -18,6 +18,13 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/WMSseHbs178/0.jpg)](https://www.youtube.com/watch?v=WMSseHbs178&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=1)
 
+Introducción a todo lo que se va a ver en este segundo nivel
+
+## Vídeo 2.P02: Anima tus píxeles
+
+* [Vídeo 2.P02: Anima tus pixeles](https://www.youtube.com/watch?v=GNL2kGEu794&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=2)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/GNL2kGEu794/0.jpg)](https://www.youtube.com/watch?v=GNL2kGEu794&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=2)
 
 TODO
 
