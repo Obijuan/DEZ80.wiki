@@ -1253,5 +1253,18 @@ JR #4073
 * **Descripción**: Dibujar un dado de 8x7 (8 pixeles de ancho y 7 de alto) en el centro de la pantalla. El número del dado puede ser cualquiera. Yo eligo el 5
 * **Bonus**: Programa más corto
 
+La pantalla del amstrad tiene 40x25 caracteres. Cada caracter son de 8x8. Por tanto, la pantalla (en este modo) tiene 320 x 200 píxeles
+
+En coordenadas de carácter, el centro está en las posiciones x = 19, x=20, y=13. Utilizamores por tanto estas dos posiciones de caracter para pintar el pixel: (19,13) y (20,13)
+
+La dirección base del byte superior izquierdo está dado por: `Base = 0xC000 + (y-1)*80 + (x-1)*2'  = 0xC3E6
+
+El script en python es este:
+
+```python
+x,y = 20,13
+base = 0xC000 + (y-1)*80 + (x-1)*2
+print(hex(base))
+```
 
 
