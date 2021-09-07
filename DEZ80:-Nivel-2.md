@@ -126,5 +126,11 @@ JP #4000
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P03/Reto-1.1-1.gif)
 
+### Reto 1.2: Barra de progreso
+
+* **Descripción**: Animación de una barra de probreso de 4 pixeles (4x1). Se mueve de izquierda a derecha y tiene que sacar todos los colores
+* **Bonus**: Adicto al pixel: Si la barra de progreso mide más de 4 pixeles
+
 TODO
+
 
