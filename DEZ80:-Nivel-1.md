@@ -1143,22 +1143,106 @@ ld (#FB78),HL
 * **Descripción**: Rectángulo en 2 colores de 2 píxeles de ancho sin modificar el texto 1.1
 * **Bonus**: Programa más corto
 
-* **Línea horizontal superior**: La dirección base la calculamos así: 0xC000 + 80 * 7 + 7*2 = 0xC23E. Es la dirección de la primera fila del caracter encima del primer 1. Sobre esta dirección base hay que obtener la dirección de la líena 7 del carácter: 0xC23E + 0x800 * 7 = `0xFA3e`
+* **Línea horizontal superior**: La dirección base la calculamos así: 0xC000 + 80 * 7 + 7*2 = 0xC23E. Es la dirección de la primera fila del caracter encima del primer 1. Sobre esta dirección base hay que obtener la dirección de la líena 7 del carácter: 0xC23E + 0x800 * 7 = `0xFA3e`. Y la anterior es: 0xF23E
 
 La línea debe tener una longitud de 3 caracteres: 3*8 = 24 píxeles. Es decir, 6 bytes. Para que el programa sea lo más corto posible (Bonus) utilizamos las instrucciones 21 y 22
 
-El código máquina para dibujar esta línea es: `21 FF FF 22 3E FA 22 40 FA 22 42 FA 18 FE`
+El código máquina para dibujar las dos líneas superiores es: `21 FF FF 22 3E FA 22 40 FA 22 42 FA 22 3E F2 22 40 F2 22 42 F2 18 FE`
 
-* **Línea horizontal inferior**: Dirección base: 0xC000 + 80 * 9 + 7*2 (Dos caracteres más abajo) = 0xC2DE
+* **Línea horizontal inferior**: Dirección base: 0xC000 + 80 * 9 + 7*2 (Dos caracteres más abajo) = 0xC2DE. La siguiente línea es: 0xC2DE + 0x800 = 0xCADE
 
-* **Línea horizontal izquierda**: Dirección base: 
-
-Código máquina: `00 3C 18 3C 3C 3C 18 00 3C FF FF 18 0C 18 30 18 18 3C 7E 18 18 7E 3C 18 00 24 66 FF 66 24 00 00 21 FF FF 22 3E FA 22 40 FA 22 42 FA 22 DE C2 22 E0 C2 22 E2 C2 18 FE`
+Código máquina: `22 DE C2 22 E0 C2 22 E2 C2 22 DE CA 22 E0 CA 22 E2 CA`
 
 * **Línea vertical izquierda**: Dirección base: 0xC000 + 80 * 8 + 6*2 + 1 = 0xC28D
 Líneas inferiores en direcciones 0xCA8D, 0xD28D, 0xDA8D, 0xE28D, 0xEA8D, 0xF28D, 0xFA8D
 
-* **Código máquina**: `3E 03 32 8D C2 32 8D CA 32 8D D2 32 8D DA 32 8D E2 32 8D EA 32 8D F2 32 8D FA 18 FE`
+* **Esquina superior izquierda**: En el byte encima de la línea izquierda hay que escribir 2 líneas de 2 pixeles. Las direcciones son: 0xC000 + 80 * 7 + 6*2 + 1 + 0x800*6 = 0xF23D y 0xFA3D (0xF23D + 0x800)
+
+* **Esquina inferior izquierda**: La dirección base es la de la línea vertical izquierda más 0x800: 0xC28D + 80 = 0xC2DD. La otra es 0xC2DD + 0x800 = 0xCADD
+
+El código máquina es el siguiente. Primero Metemos los dos bytes de la esquina superior izquierda:
+
+`3E 03 32 3D F2 32 3D FA`
+
+Ahora añadimos la línea vertical:
+
+`32 8D C2 32 8D CA 32 8D D2 32 8D DA 32 8D E2 32 8D EA 32 8D F2 32 8D FA`
+
+Y la esquina inferior izquierda:
+
+`32 DD C2 32 DD CA`
+
+* **Código máquina línea vertical izquierda**:  `3E 03 32 3D F2 32 3D FA 32 8D C2 32 8D CA 32 8D D2 32 8D DA 32 8D E2 32 8D EA 32 8D F2 32 8D FA 32 DD C2 32 DD CA 18 FE`
+
+##### Línea vertical derecha
+
+* La esquina superior derecha tiene la dirección base de la esquina superior izquierda + 4 caracteres (7 bytes). Por tanto las direcciones son: 0xF23D y 0xFA3D a las que les sumamos 8 bytes:  0xFA44 y 0xF244
+
+`3E 0C 32 44 FA 32 44 F2`
+
+* La línea vertical derecha tiene como dirección base la misma que la izquierda + 7 bytes:  0xC28D + 7 = 0xC294. Las siguientes son esta más los 0x800:  CA94, D294, DA94, E294, EA94, F294, FA94
+
+`32 94 C2 32 94 CA 32 94 D2 32 94 DA 32 94 E2 32 94 EA 32 94 F2 32 94 FA`
+
+* La esquina inferior derecha tiene las direcciones base: 0xC2DD y 0xCADD a las que se le suman 7 bytes: C2E4 y CAE4
+
+`32 E4 C2 32 E4 CA`
+
+* Código máquina para dibujar la línea vertical derecha: `3E 0C 32 44 FA 32 44 F2 32 94 C2 32 94 CA 32 94 D2 32 94 DA 32 94 E2 32 94 EA 32 94 F2 32 94 FA 32 E4 C2 32 E4 CA`
+
+##### Solución final
+
+* **Código máquina final**: `3E 03 32 3D F2 32 3D FA 32 8D C2 32 8D CA 32 8D D2 32 8D DA 32 8D E2 32 8D EA 32 8D F2 32 8D FA 32 DD C2 32 DD CA 3E 0C 32 44 FA 32 44 F2 32 94 C2 32 94 CA 32 94 D2 32 94 DA 32 94 E2 32 94 EA 32 94 F2 32 94 FA 32 E4 C2 32 E4 CA 21 FF FF 22 3E FA 22 40 FA 22 42 FA 22 3E F2 22 40 F2 22 42 F2 22 DE C2 22 E0 C2 22 E2 C2 22 DE CA 22 E0 CA 22 E2 CA 18 FE`
+
+* **Programa desensamblado**: 
+
+```
+LD A,#03
+LD (#F23D),A
+LD (#FA3D),A
+LD (#C28D),A
+LD (#CA8D),A
+LD (#D28D),A
+LD (#DA8D),A
+LD (#E28D),A
+LD (#EA8D),A
+LD (#F28D),A
+LD (#FA8D),A
+LD (#C2DD),A
+LD (#CADD),A
+
+LD A,#0C
+LD (#FA44),A
+LD (#F244),A
+LD (#C294),A
+LD (#CA94),A
+LD (#D294),A
+LD (#DA94),A
+LD (#E294),A
+LD (#EA94),A
+LD (#F294),A
+LD (#FA94),A
+LD (#C2E4),A
+LD (#CAE4),A
+
+LD HL,#FFFF
+LD (#FA3E),HL
+LD (#FA40),HL
+LD (#FA42),HL
+LD (#F23E),HL
+LD (#F240),HL
+LD (#F242),HL
+
+LD (#C2DE),HL
+LD (#C2E0),HL
+LD (#C2E2),HL
+LD (#CADE),HL
+LD (#CAE0),HL
+LD (#CAE2),HL
+JR #4073
+```
+
+* **Resultado**:
 
 ### Actividad 4: Dibujar un dado
 
