@@ -8,5 +8,14 @@
 
 # Nivel 2: Práctica
 
+* [Playlist con todos los vídeos de Prácticas del Nivel 2](https://www.youtube.com/watch?v=WMSseHbs178&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv)
+
+## Vídeo 2.P01: Introducción al nivel 2
+
+* [Vídeo 2.P01: Introducción al nivel 2](https://www.youtube.com/watch?v=WMSseHbs178&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=1)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/WMSseHbs178/0.jpg)](https://www.youtube.com/watch?v=WMSseHbs178&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=1)
+
+
 TODO
 
