@@ -1323,4 +1323,10 @@ JR #402A
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-10-1.P11/act-4-1.png)  
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-10-1.P11/act-4-2.png)  
 
+## Vídeo 1.P12: Desafío: Pinta un sprite
+
+* [Vídeo: DEZ80 1.P12](https://www.youtube.com/watch?v=NcitQL1FhGc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=14)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/NcitQL1FhGc/0.jpg)](https://www.youtube.com/watch?v=NcitQL1FhGc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=14)
+
 
