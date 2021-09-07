@@ -40,7 +40,7 @@
     * [Actividad 2: Tres pixeles debajo de caracteres](#actividad-2-tres-pixeles-debajo-de-caracteres)  
     * [Actividad 3: Pintar cinco píxeles en columna](#actividad-3-pintar-cinco-p%C3%ADxeles-en-columna)  
     * [Actividad 4: Pintar tres columnas](#actividad-4-pintar-tres-columnas)  
-  * [Video-1.P11](#v%C3%ADdeo-1p11-reto-pinta-por-la-pantalla)
+  * [Video-1.P11: Domina la memoria de vídeo](#v%C3%ADdeo-1p11-reto-domina-la-memoria-de-v%C3%ADdeo)  
      
 
 # Introducción
