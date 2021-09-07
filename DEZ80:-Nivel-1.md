@@ -1140,5 +1140,8 @@ ld (#FB78),HL
 
 ### Actividad 3: Rectángulo alrededor de la versión de Basic  
 
+* **Descripción**: Rectángulo en 2 colores de 2 píxeles de ancho sin modificar el texto 1.1
+* **Bonus**: Programa más corto
+
 ### Actividad 4: Dibujar un dado
 
