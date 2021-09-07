@@ -1244,6 +1244,9 @@ JR #4073
 
 * **Resultado**:
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-10-1.P11/act-3-1.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-10-1.P11/act-3-2.png)  
+
 ### Actividad 4: Dibujar un dado
 
 
