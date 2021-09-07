@@ -992,3 +992,15 @@ ld (#E298),a
 
 [![Click to see the youtube video](http://img.youtube.com/vi/ZbGS3b7NI14/0.jpg)](https://www.youtube.com/watch?v=ZbGS3b7NI14&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=13)
 
+En este reto hay **4 actividades**
+
+* **Actividad 1**: Filas de colores  
+* **Actividad 2**: Subrayado de Ready con filas de colores
+* **Actividad 3**: Rectángulo alrededor de la versión de Basic  
+* **Actividad 4**: Dibujar un dado
+
+### Actividad 1: Filas de colores
+
+
+
+
