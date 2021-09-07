@@ -1330,4 +1330,38 @@ JR #402A
 
 [![Click to see the youtube video](http://img.youtube.com/vi/NcitQL1FhGc/0.jpg)](https://www.youtube.com/watch?v=NcitQL1FhGc&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=14)
 
+* **Desafío**: Pintar un sprite de 16x16 en el **centro de la pantalla** usando todos los colores
 
+* **Dirección base**:  Base = 0xC000 + (y-1)*80 + (x-1)*2' = `0xC3E4`
+
+Como el sprinte es de 16x16 píxeles, tendremos por cada línea 16/4 = 4 bytes. Hay que hacer 2 escriburas de 16 bits para cada fila. En total hay 16 filas. El script para calcular las direcciones es este:
+
+```python
+[hex(base + 0x800*i) for i in range(8)] 
+```
+
+| Linea | Dir  | Valor1 | Valor 2 |
+|-------|------|--------|---------|
+| 1     | C3E4 |
+| 2     | CBE4 |
+| 3     | D3E4 |
+| 4     | DBE4 |
+| 5     | E3E4 |
+| 6     | EBE4 |
+| 7     | F3E4 |
+| 8     | FBE4 |
+
+
+La dirección base de la parte inferior es C3E4 + 80 =  C434. Aplicando el script anterior obtenemos las direcciones: c434, cc34, d434, dc34,
+ e434, ec34, f434, fc34
+
+| Linea | Dir  | Valor1 | Valor 2 |
+|-------|------|--------|---------|
+| 9     | C434 |
+| 10    | CC34 |
+| 11    | D434 |
+| 12    | DC34 |
+| 13    | E434 |
+| 14    | EC34 |
+| 15    | F434 |
+| 16    | FC34 |
