@@ -57,5 +57,10 @@ Sólo se pueden usar estas instrucciones:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/b2U3RkWksvs/0.jpg)](https://www.youtube.com/watch?v=b2U3RkWksvs&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=3)
 
+`3E 88 32 00 C0 3E 44 32 00 C0 3E 22 32 00 C0 3E 11 32 00 C0 18 FE`
+
+`3E 88 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 44 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 22 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 11 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 C3 00 40`
+
+
 TODO
 
