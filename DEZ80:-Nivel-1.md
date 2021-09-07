@@ -1047,3 +1047,9 @@ ld (#F800),a
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-10-1.P11/act-1-1.png)  
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-10-1.P11/act-1-2.png)  
 
+### Actividad 2: Subrayado de Ready con filas de colores
+
+### Actividad 3: Rectángulo alrededor de la versión de Basic  
+
+### Actividad 4: Dibujar un dado
+
