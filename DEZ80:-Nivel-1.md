@@ -919,3 +919,12 @@ JR #4015
 
 ### Actividad 4: Pintar tres columnas
 
+* Los patrones de las columnas son estos (en veritcal):
+  * Columna 1: CACRA
+  * Columna 2: RRARR
+  * Columna 3: CCACC
+
+* Posición: A continuación de `BASIC 1.1`. Posición en caracteres: (12,8)
+* Posición en memoria: 0xC0000 + 8 * 80 + 12 * 2 = 0xC298
+
+
