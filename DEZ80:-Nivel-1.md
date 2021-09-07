@@ -988,6 +988,7 @@ ld (#E298),a
 
 ## Vídeo 1.P11: Reto: Pinta por la pantalla
 
-* [Vídeo: DEZ80 1.P11]()
+* [Vídeo: DEZ80 1.P11](https://www.youtube.com/watch?v=ZbGS3b7NI14&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=13)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/7zZU66VktTk/0.jpg)](https://www.youtube.com/watch?v=7zZU66VktTk&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=13)
+[![Click to see the youtube video](http://img.youtube.com/vi/ZbGS3b7NI14/0.jpg)](https://www.youtube.com/watch?v=ZbGS3b7NI14&list=PLmxqg54iaXricAK8YNxIbAAErhUaq5m7m&index=13)
+
