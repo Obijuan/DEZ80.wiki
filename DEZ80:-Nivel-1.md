@@ -1440,3 +1440,8 @@ JR #40B4
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-11-1.P12/desafio-1.png)  
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-11-1.P12/desafio-2.png)   
+
+El Sprite creado es un bit a 1 corriendo, inspirado en la constante bit 1 utilizada en los bloques de la [colección iceK](https://github.com/FPGAwars/iceK) de [Icestudio](https://github.com/FPGAwars/icestudio)  
+
+![](https://github.com/FPGAwars/iceK/raw/main/icons/1-legs.svg)
+
