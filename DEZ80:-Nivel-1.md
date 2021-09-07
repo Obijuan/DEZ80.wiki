@@ -1257,14 +1257,70 @@ La pantalla del amstrad tiene 40x25 caracteres. Cada caracter son de 8x8. Por ta
 
 En coordenadas de carácter, el centro está en las posiciones x = 19, x=20, y=13. Utilizamores por tanto estas dos posiciones de caracter para pintar el pixel: (19,13) y (20,13)
 
-La dirección base del byte superior izquierdo está dado por: `Base = 0xC000 + (y-1)*80 + (x-1)*2'  = 0xC3E6
+La dirección base del byte superior izquierdo está dado por: `Base = 0xC000 + (y-1)*80 + (x-1)*2' + 1  = 0xC3E5
 
 El script en python es este:
 
 ```python
-x,y = 20,13
-base = 0xC000 + (y-1)*80 + (x-1)*2
+x,y = 19,13
+base = 0xC000 + (y-1)*80 + (x-1)*2 + 1
 print(hex(base))
 ```
+
+Tabla con las direcciones a rellenar
+
+| Linea | Dir  | Valor |
+|-------|------|-------|
+| 1     | C3E5 | F0F0  |
+| 2     | CBE5 | F6F6  |
+| 3     | D3E5 | F0F0  |
+| 4     | DBE5 | F1F8  |
+| 5     | E3E5 | F0F0  |
+| 6     | EBE5 | F6F6  |
+| 7     | F3E5 | F0F0  |
+
+Las direcciones se pueden calcular con este script en python:
+
+```python
+[hex(base + 0x800*i) for i in range(7)]
+```
+
+El código máquina se calcula fácilmente así. Cada línea deposita un valor en su dirección correspondiente:
+
+```
+21 F0 F0 22 E5 C3
+21 F6 F6 22 E5 CB
+21 F0 F0 22 E5 D3
+21 F1 F8 22 E5 DB
+21 F0 F0 22 E5 E3 
+21 F6 F6 22 E5 EB 
+21 F0 F0 22 E5 F3
+```
+
+* **Código máquina**: `21 F0 F0 22 E5 C3 21 F6 F6 22 E5 CB 21 F0 F0 22 E5 D3 21 F1 F8 22 E5 DB 21 F0 F0 22 E5 E3 21 F6 F6 22 E5 EB 21 F0 F0 22 E5 F3 18 FE`
+
+* **Programa desensamblado**:
+
+```
+LD HL,#F0F0
+LD (#C3E5),HL
+LD HL,#F6F6
+LD (#CBE5),HL
+LD HL,#F0F0
+LD (#D3E5),HL
+LD HL,#F8F1
+LD (#DBE5),HL
+LD HL,#F0F0
+LD (#E3E5),HL
+LD HL,#F6F6
+LD (#EBE5),HL
+LD HL,#F0F0
+LD (#F3E5),HL
+JR #402A
+```
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-10-1.P11/act-4-1.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-10-1.P11/act-4-2.png)  
 
 
