@@ -1348,22 +1348,22 @@ Como el sprinte es de 16x16 píxeles, tendremos por cada línea 16/4 = 4 bytes. 
 | 4     | DBE4 | 00 00  | DBE6| 0F 00   |
 | 5     | E3E4 | 00 01  | E3E6| 0F 00   |
 | 6     | EBE4 | 00 03  | EBE6| 0B 00   |
-| 7     | F3E4 | 00     | F3E6|
-| 8     | FBE4 | 00     | FBE6|
-
-* **Código máquina**: 21 00 00 22 E4 C3 22 E6 C3 22 E4 CB 22 E6 CB 22 E4 D3 21 06 00 22 E6 D3 21 00 00 22 E4 DB 21 0F 00 22 E6 DB 21 00 01 22 E4 E3 21 0F 00 22 E6 E3 21 00 03 22 E4 EB 21 0B 00 22 E6 EB
+| 7     | F3E4 | 00 07  | F3E6| 03 00   |
+| 8     | FBE4 | 00 02  | FBE6| 03 00   |
 
 
 La dirección base de la parte inferior es C3E4 + 80 =  C434. Aplicando el script anterior obtenemos las direcciones: c434, cc34, d434, dc34,
  e434, ec34, f434, fc34
 
-| Linea | Dir  | Valor1 | Valor 2 |
-|-------|------|--------|---------|
-| 9     | C434 | 
-| 10    | CC34 | 
-| 11    | D434 |
-| 12    | DC34 |
-| 13    | E434 |
-| 14    | EC34 |
-| 15    | F434 |
-| 16    | FC34 |
+| Linea | Dir  | Valor1 | Dir  | Valor 2 |
+|-------|------|--------|------|---------|
+| 9     | C434 | 60 00  | C436 | 03 00   |
+| 10    | CC34 |        | CC36 |
+| 11    | D434 |        | D436 |
+| 12    | DC34 |        | DC36 |
+| 13    | E434 |        | E436 |
+| 14    | EC34 |        | EC36 |
+| 15    | F434 |        | F436 |
+| 16    | FC34 |        | FC36 |
+
+* **Código máquina**: 21 00 00 22 E4 C3 22 E6 C3 22 E4 CB 22 E6 CB 22 E4 D3 21 06 00 22 E6 D3 21 00 00 22 E4 DB 21 0F 00 22 E6 DB 21 00 01 22 E4 E3 21 0F 00 22 E6 E3 21 00 03 22 E4 EB 21 0B 00 22 E6 EB 21 00 07 22 E4 F3 21 03 00 22 E6 F3 21 00 02 22 E4 FB 21 03 00 22 E6 FB 21 60 00 22 34 C4 21 03 00 22 36 C4
