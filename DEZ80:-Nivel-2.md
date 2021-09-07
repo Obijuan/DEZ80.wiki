@@ -1,8 +1,8 @@
 # Índice
 
 * [Introducción](#introducci%C3%B3n) 
-* [Nivel 2: Práctica]() 
-* [Video 2.P01: Introducción al nivel 2](#v%C3%ADdeo-2p01-introducci%C3%B3n-al-nivel-2)  
+* [Nivel 2: Práctica](#nivel-2-pr%C3%A1ctica)  
+  * [Video 2.P01: Introducción al nivel 2](#v%C3%ADdeo-2p01-introducci%C3%B3n-al-nivel-2)  
 
 # Introducción
 
