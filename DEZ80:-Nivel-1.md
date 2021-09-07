@@ -1445,3 +1445,4 @@ El Sprite creado es un bit a 1 corriendo, inspirado en la constante bit 1 utiliz
 
 ![](https://github.com/FPGAwars/iceK/raw/main/icons/1-legs.svg)
 
+¡¡NIVEL COMPLETADO!! 😀️
