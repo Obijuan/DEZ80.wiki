@@ -1003,6 +1003,47 @@ En este reto hay **4 actividades**
 
 ### Actividad 1: Filas de colores
 
+* **Descripcíon**: Dibujar en el carácter de la esquina superior izquierda 8 filas de 4 píxeles (4x8), de diferentes colores
 
+* El patrón de líneas a dibujar es el siguiente: CFRARFCA
 
+* Valores a almacenar en las diferentes direcciones
+
+|Linea| Dir  | Color | Valor |
+|-----|------|-------|-------|
+| 1   | C000 | Cyan  | 0F    |
+| 2   | C800 | Fondo | 00    |
+| 3   | D000 | Rojo  | FF    |
+| 4   | D800 | Amar  | F0    |
+| 5   | E000 | Rojo  | FF    |
+| 6   | E800 | Fondo | 00    |
+| 7   | F000 | Cyan  | 0F    |
+| 8   | F800 | Amar  | F0    |
+
+* **Código máquina**: `3E 0F 32 00 C0 3E 00 32 00 C8 3E FF 32 00 D0 3E F0 32 00 D8 3E FF 32 00 E0 3E 00 32 00 E8 3E 0F 32 00 F0 3E F0 32 00 F8 18 FE`
+
+* **Programa desensamblado**:
+
+```
+ld a,#0F
+ld (#C000),a
+ld a,#00
+ld (#C800),a
+ld a,#FF
+ld (#D000),a
+ld a,#F0
+ld (#D800),a
+ld a,#FF
+ld (#E000),a
+ld a,#00
+ld (#E800),a
+ld a,#0F
+ld (#F000),a
+ld a,#F0
+ld (#F800),a
+```
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-10-1.P11/act-1-1.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-01/Video-10-1.P11/act-1-2.png)  
 
