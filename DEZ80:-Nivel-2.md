@@ -27,5 +27,17 @@ Introducción a todo lo que se va a ver en este segundo nivel
 
 [![Click to see the youtube video](http://img.youtube.com/vi/GNL2kGEu794/0.jpg)](https://www.youtube.com/watch?v=GNL2kGEu794&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=2)
 
+Este vídeo consta de **3 actividades** (Retos)
+
+### Reto 1.1: Animar un pixel
+
+* **Descripción**: Animar un pixel que se mueva por las 4 primeras posiciones. Repetición infinita. Mínimo 0.1 segundos por fotograma
+
+### Reto 1.2: Barra de progreso
+
+### Reto 1.3: Animar un sprite
+
+
+
 TODO
 
