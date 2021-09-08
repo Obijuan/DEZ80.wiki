@@ -336,6 +336,9 @@ HALT
 
 ### Reto 1.3: Animar un sprite
 
+* **Descripción**: Animar un sprite de tamaño 4x4 como mínimo. 
+* **Bonus**: Fotogramaster: Animación con más de 4 fotogramas
+* **Bonus**: Cambiazos: Sólo escribir en la memoria de vídeo los bytes que cambien en cada fotograma
 
 TODO
 
