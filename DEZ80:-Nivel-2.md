@@ -7,6 +7,7 @@
   * [Video 2.P03: EJEMPLO. Reto 1.1: Animación de un pixel](#v%C3%ADdeo-2p03-ejemplo-reto-11-animaci%C3%B3n-de-un-pixel)  
     * [Reto 1.1: Animar un pixel](#reto-11-animar-un-pixel)  
     * [Reto 1.2: Barra de progreso](#reto-12-barra-de-progreso)  
+    * [Reto 1.3: Animar un sprite](#reto-13-animar-un-sprite)  
 
 # Introducción
 
