@@ -333,6 +333,9 @@ HALT
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P03/Reto-1.2-2.gif)
 
+### Reto 1.3: Animar un sprite
+
+
 TODO
 
 
