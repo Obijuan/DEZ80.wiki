@@ -441,7 +441,64 @@ JP #4000
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P03/Reto-1.3-1.gif)
 
-TODO
+* **Tamaño del programa**: 226 Bytes
+
+#### Bonus: Cambiazo
+
+* Primero se pinta la parte estática del fotograma y en cada fotograma sólo la dinámica
+* En el sprite generado, la parte estática son 2 bytes y la dinámica 3
+
+* **Código máquina**: `3E 96 32 00 D8 3E 9F 32 00 E0 3E F0 32 00 C0 3E 06 32 00 C8 3E 06 32 00 D0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 00 32 00 C0 3E F0 32 00 C8 3E 06 32 00 D0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 00 32 00 C0 3E F0 32 00 C8 3E 06 32 00 D0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 00 32 00 C0 3E 00 32 00 C8 3E F0 32 00 D0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 00 32 00 C0 3E F0 32 00 C8 3E 06 32 00 D0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 C3 00 40`
+
+* **Programa desensamblado**:
+
+```
+LD A,#96
+LD (#D800),A
+LD A,#9F
+LD (#E000),A
+
+LD A,#F0
+LD (#C000),A
+LD A,#06
+LD (#C800),A
+LD A,#06
+LD (#D000),A
+HALT
+...
+
+LD A,#00
+LD (#C000),A
+LD A,#F0
+LD (#C800),A
+LD A,#06
+LD (#D000),A
+HALT
+...
+
+LD A,#00
+LD (#C000),A
+LD A,#00
+LD (#C800),A
+LD A,#F0
+LD (#D000),A
+HALT
+...
+
+LD A,#00
+LD (#C000),A
+LD A,#F0
+LD (#C800),A
+LD A,#06
+LD (#D000),A
+HALT
+...
+
+JP #4000
+```
+
+* **Resultado**: Mismo que sinlos bonus
+* **Tamaño**: 
 
 
 
