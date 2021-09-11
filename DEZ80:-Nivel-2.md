@@ -340,6 +340,107 @@ HALT
 * **Bonus**: Fotogramaster: Animación con más de 4 fotogramas
 * **Bonus**: Cambiazos: Sólo escribir en la memoria de vídeo los bytes que cambien en cada fotograma
 
+El sprite es un pulsador de 4x5 pixeles, que se guarda en las direcciones C000, C800 D000, D800 y E000. Estos son los fotogramas:
+
+**Fotograma 1**:
+
+| Dir  | Colores | Valor |
+|----- |---------|-------|
+| C000 | AAAA    | F0    |
+| C800 | FCCF    | 06    |
+| D000 | FCCF    | 06    |
+| D800 | ACCA    | 96    |
+| E000 | RCCR    | 9F    |
+
+* **Código máquina**: `3E F0 32 00 C0 3E 06 32 00 C8 3E 06 32 00 D0 00 3E 96 32 00 D8 3E 9F 32 00 E0 C3 00 40`
+
+
+**Fotograma 2 y 4**:
+
+| Dir  | Colores | Valor |
+|------|---------|-------|
+| C000 |  0000   | 00    |
+| C800 |  AAAA   | F0    |
+| D000 |  FCCF   | 06    |
+| D800 |  ACCA   | 96    |
+| E000 |  RCCR   | 9F    |
+
+* **Código máquina**: `3E 00 32 00 C0 3E F0 32 00 C8 3E 06 32 00 D0 00 3E 96 32 00 D8 3E 9F 32 00 E0 C3 00 40`
+
+** Fotograma 3**: 
+
+| Dir  | Colores | Valor |
+|------|---------|-------|
+| C000 |  0000   | 00    |
+| C800 |  0000   | 00    |
+| D000 |  AAAA   | F0    |
+| D800 |  ACCA   | 96    |
+| E000 |  RCCR   | 9F    |
+
+* **Código máquina**: `3E 00 32 00 C0 3E 00 32 00 C8 3E F0 32 00 D0 00 3E 96 32 00 D8 3E 9F 32 00 E0 C3 00 40`
+
+* El **código máquina** completo es: `3E F0 32 00 C0 3E 06 32 00 C8 3E 06 32 00 D0 00 3E 96 32 00 D8 3E 9F 32 00 E0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 00 32 00 C0 3E F0 32 00 C8 3E 06 32 00 D0 00 3E 96 32 00 D8 3E 9F 32 00 E0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 00 32 00 C0 3E 00 32 00 C8 3E F0 32 00 D0 00 3E 96 32 00 D8 3E 9F 32 00 E0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 3E 00 32 00 C0 3E F0 32 00 C8 3E 06 32 00 D0 00 3E 96 32 00 D8 3E 9F 32 00 E0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 C3 00 40`
+
+* **Programa desensamblado**: 
+
+```
+LD A,#F0
+LD (#C000),A
+LD A,#06
+LD (#C800),A
+LD A,#06
+LD (#D000),A
+LD A,#96
+LD (#D800),A
+LD A,#9F
+LD (#E000),A
+HALT
+...
+LD A,#00
+LD (#C000),A
+LD A,#F0
+LD (#C800),A
+LD A,#06
+LD (#D000),A
+LD A,#96
+LD (#D800),A
+LD A,#9F
+LD (#E000),A
+HALT
+...
+
+LD A,#00
+LD (#C000),A
+LD A,#00
+LD (#C800),A
+LD A,#F0
+LD (#D000),A
+LD A,#96
+LD (#D800),A
+LD A,#9F
+LD (#E000),A
+HALT
+...
+
+LD A,#00
+LD (#C000),A
+LD A,#F0
+LD (#C800),A
+LD A,#06
+LD (#D000),A
+LD A,#96
+LD (#D800),A
+LD A,#9F
+LD (#E000),A
+HALT
+...
+JP #4000
+```
+
+* **Resultado**: 
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P03/Reto-1.3-1.gif)
+
 TODO
 
 
