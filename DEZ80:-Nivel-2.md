@@ -511,3 +511,9 @@ JP #4000
 
 [![Click to see the youtube video](http://img.youtube.com/vi/voPcxmiqDqM/0.jpg)](https://www.youtube.com/watch?v=voPcxmiqDqM&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=5)
 
+### Reto 2.1: Disparo láser
+
+### Reto 2.2: Trampa
+
+### Reto 2.3: Pelota con gravedad
+
