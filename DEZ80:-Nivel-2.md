@@ -517,7 +517,20 @@ JP #4000
 * **Descripción**: Movimiento de 4 en 4 píxeles. Al menos 5 fotogramas. 0.3 segundos por fotograma
 * **Bonus**: Super16Bits: Usar las instrucciones 21 y 22 para pintar en pantalla
 
+Hay 5 fotogramas, que se mueven de 4 en 4 píxeles. Por tanto la bala se tendrá que escribir en las posiciones: **C000**, **C001**, **C002**, **C003** y **C004**. Cada fotograma debe permanecer en pantalla **0.3 segundos**. Por tanto habrá que utilizar unas 100 instrucciones halt
+
+Para pintar el fotograma hay que borrar primero el anterior y luego pintar el nuevo.
+
+* **Código máquina**: `3E 00 32 04 C0 3E FF 32 00 C0 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 `
+
+* Borrar lo que hubiese en la posición C004 (la anterior): `3E 00 32 04 C0`
+* Pintar la bala en la nueva posicion: `3E FF 32 00 C0`
+* Esperar 300µs: `76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 `
+
 ### Reto 2.2: Trampa
+
+TODO
 
 ### Reto 2.3: Pelota con gravedad
 
+TODO
