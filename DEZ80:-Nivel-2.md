@@ -10,6 +10,7 @@
     * [Reto 1.3: Animar un sprite](#reto-13-animar-un-sprite)  
       * [Bonus Cambiazo](#bonus-cambiazo)  
   * [Video 2.P04: Reto: Ponlos en movimiento](#v%C3%ADdeo-2p04-reto-ponlos-en-movimiento)  
+    * [Reto 2.1: Disparo láser](#reto-21-disparo-l%C3%A1ser)  
 
 # Introducción
 
