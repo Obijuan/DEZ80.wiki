@@ -514,6 +514,9 @@ JP #4000
 
 ### Reto 2.1: Disparo láser
 
+* **Descripción**: Movimiento de 4 en 4 píxeles. Al menos 5 fotogramas. 0.3 segundos por fotograma
+* **Bonus**: Super16Bits: Usar las instrucciones 21 y 22 para pintar en pantalla
+
 ### Reto 2.2: Trampa
 
 ### Reto 2.3: Pelota con gravedad
