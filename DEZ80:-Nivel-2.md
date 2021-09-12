@@ -612,6 +612,11 @@ JP #4000
 
 ### Reto 2.2: Trampa
 
+* **Descripción**: La parte izquierda de la trama (estática) es de 4x2 y la parte derecha (dinámica) de 16x2. Se usan 3 fotogramas de subida y 3 de bajada
+* **Bonus**: Potenciador:  Hacer la trampa más grande (más ancha o más larga)
+* **Bonus**: Optimizador:  Cada fotograma sólo puede ocupar 32 bytes. El tamaño total debe ser menor de 32 * fotogramas
+ 
+
 TODO
 
 ### Reto 2.3: Pelota con gravedad
