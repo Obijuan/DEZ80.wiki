@@ -504,5 +504,9 @@ JP #4000
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P03/Reto-1.3-2.gif)  
 
 
+## Vídeo 2.P04: Reto: Ponlos en movimiento
 
+* [Vídeo 2.P04: Reto: Ponlos en movimiento](https://www.youtube.com/watch?v=voPcxmiqDqM&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=5)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/voPcxmiqDqM/0.jpg)](https://www.youtube.com/watch?v=voPcxmiqDqM&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=5)
 
