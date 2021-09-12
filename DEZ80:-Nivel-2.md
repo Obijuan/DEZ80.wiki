@@ -564,6 +564,10 @@ JP #4000
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P04/Reto-2-1-1.gif)  
 
+#### Bounus: Super16Bits
+
+TODO
+
 ### Reto 2.2: Trampa
 
 TODO
