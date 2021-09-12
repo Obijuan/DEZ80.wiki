@@ -615,7 +615,14 @@ JP #4000
 * **Descripción**: La parte izquierda de la trama (estática) es de 4x2 y la parte derecha (dinámica) de 16x2. Se usan 3 fotogramas de subida y 3 de bajada
 * **Bonus**: Potenciador:  Hacer la trampa más grande (más ancha o más larga)
 * **Bonus**: Optimizador:  Cada fotograma sólo puede ocupar 32 bytes. El tamaño total debe ser menor de 32 * fotogramas
- 
+
+
+
+| Fotograma  | Dir  | +00 | +01 | +02 | +03 | +04 |
+|------------|------|-----|-----|-----|-----|-----|
+|  1         | C000 | FD  |
+|  1         | C800 | FB  |
+
 
 TODO
 
