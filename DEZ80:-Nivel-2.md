@@ -8,6 +8,7 @@
     * [Reto 1.1: Animar un pixel](#reto-11-animar-un-pixel)  
     * [Reto 1.2: Barra de progreso](#reto-12-barra-de-progreso)  
     * [Reto 1.3: Animar un sprite](#reto-13-animar-un-sprite)  
+      * [Bonus Cambiazo](#bonus-cambiazo)  
 
 # Introducción
 
