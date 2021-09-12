@@ -9,6 +9,7 @@
     * [Reto 1.2: Barra de progreso](#reto-12-barra-de-progreso)  
     * [Reto 1.3: Animar un sprite](#reto-13-animar-un-sprite)  
       * [Bonus Cambiazo](#bonus-cambiazo)  
+  * [Video 2.P04: Reto: Ponlos en movimiento](#v%C3%ADdeo-2p04-reto-ponlos-en-movimiento)  
 
 # Introducción
 
