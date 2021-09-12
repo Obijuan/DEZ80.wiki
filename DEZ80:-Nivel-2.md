@@ -12,6 +12,7 @@
   * [Video 2.P04: Reto: Ponlos en movimiento](#v%C3%ADdeo-2p04-reto-ponlos-en-movimiento)  
     * [Reto 2.1: Disparo láser](#reto-21-disparo-l%C3%A1ser)  
       * [Bonus: Super16Bits](#bounus-super16bits)  
+    * [Reto 2.2: Trampa](#reto-22-trampa)  
 
 # Introducción
 
