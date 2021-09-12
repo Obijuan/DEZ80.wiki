@@ -50,6 +50,8 @@ Sólo se pueden usar estas instrucciones:
 | HALT        |  76            | 1 byte | Parar el procesador hasta que llegue interrupción |
 | JP ##%%     |  C3 %% ##      | 3 bytes| Saltar a la dirección ## %% |
 
+El resto de instrucciones del Z80 se puede consultar en esta tabla: [https://clrhome.org/table/#](https://clrhome.org/table/#)
+
 * **Reto 1.1**: Animar un pixel
 * **Reto 1.2**: Barra de progreso
 * **Reto 1.3**: Animar un sprite
