@@ -13,6 +13,7 @@
     * [Reto 2.1: Disparo láser](#reto-21-disparo-l%C3%A1ser)  
       * [Bonus: Super16Bits](#bounus-super16bits)  
     * [Reto 2.2: Trampa](#reto-22-trampa)  
+      * [Bonus: Optimizador](#bonus-optimizador)  
 
 # Introducción
 
