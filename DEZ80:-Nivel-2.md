@@ -616,6 +616,8 @@ JP #4000
 * **Bonus**: Potenciador:  Hacer la trampa más grande (más ancha o más larga)
 * **Bonus**: Optimizador:  Cada fotograma sólo puede ocupar 32 bytes. El tamaño total debe ser menor de 32 * fotogramas
 
+Cada fotograma tiene 5 bytes por file. La primera columna contiene los bytes estáticos, que no cambian
+
 | Fotograma  | Dir  | +00 | +01 | +02 | +03 | +04 |
 |------------|------|-----|-----|-----|-----|-----|
 |  1         | C000 | FD  | 00  | 00  | 00  | F3  |
@@ -631,6 +633,33 @@ JP #4000
 |  6         | C000 | FD  | 00  | 00  | F3  | F0  |
 |  6         | C800 | FB  | 00  | 00  | F7  | F0  |
 
+* **Código máquina**: Parte estática: 3E FD 32 00 C0 3E FB 32 00 C8
+
+* **Dibujar fotograma 1**: 
+21 00 00 22 01 C0 21 00 F3 22 03 C0 
+21 00 00 22 01 C8 21 00 F7 22 03 C8
+
+* **Dibujar fotograma 2**:
+21 00 00 22 01 C0 21 F3 F0 22 03 C0 
+21 00 00 22 01 C8 21 F7 F0 22 03 C8
+
+* **Dibujar fotograma 3**:
+21 00 F3 22 01 C0 21 F0 F0 22 03 C0 
+21 00 F7 22 01 C8 21 F0 F0 22 03 C8
+
+* **Dibujar fotograma 4**:
+21 F3 F0 22 01 C0 21 F0 F0 22 03 C0 
+21 F7 F0 22 01 C8 21 F0 F0 22 03 C8
+
+* **Dibujar fotograma 5**:
+21 00 F3 22 01 C0 21 F0 F0 22 03 C0 
+21 00 F7 22 01 C8 21 F0 F0 22 03 C8
+
+* **Dibujar fotograma 5**:
+21 00 00 22 01 C0 21 F3 F0 22 03 C0 
+21 00 00 22 01 C8 21 F7 F0 22 03 C8
+
+* **Código máquina**: `3E FD 32 00 C0 3E FB 32 00 C8 21 00 00 22 01 C0 21 00 F3 22 03 C0 21 00 00 22 01 C8 21 00 F7 22 03 C8 21 00 00 22 01 C0 21 F3 F0 22 03 C0 21 00 00 22 01 C8 21 F7 F0 22 03 C8 21 00 F3 22 01 C0 21 F0 F0 22 03 C0 21 00 F7 22 01 C8 21 F0 F0 22 03 C8 21 F3 F0 22 01 C0 21 F0 F0 22 03 C0 21 F7 F0 22 01 C8 21 F0 F0 22 03 C8 21 00 F3 22 01 C0 21 F0 F0 22 03 C0 21 00 F7 22 01 C8 21 F0 F0 22 03 C8 21 00 00 22 01 C0 21 F3 F0 22 03 C0 21 00 00 22 01 C8 21 F7 F0 22 03 C8 C3 00 40`
 
 TODO
 
