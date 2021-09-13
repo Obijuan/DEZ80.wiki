@@ -616,12 +616,20 @@ JP #4000
 * **Bonus**: Potenciador:  Hacer la trampa más grande (más ancha o más larga)
 * **Bonus**: Optimizador:  Cada fotograma sólo puede ocupar 32 bytes. El tamaño total debe ser menor de 32 * fotogramas
 
-
-
 | Fotograma  | Dir  | +00 | +01 | +02 | +03 | +04 |
 |------------|------|-----|-----|-----|-----|-----|
-|  1         | C000 | FD  |
-|  1         | C800 | FB  |
+|  1         | C000 | FD  | 00  | 00  | 00  | F3  |
+|  1         | C800 | FB  | 00  | 00  | 00  | F7  |
+|  2         | C000 | FD  | 00  | 00  | F3  | F0  |
+|  2         | C800 | FB  | 00  | 00  | F7  | F0  |
+|  3         | C000 | FD  | 00  | F3  | F0  | F0  |
+|  3         | C800 | FB  | 00  | F7  | F0  | F0  |
+|  4         | C000 | FD  | F3  | F0  | F0  | F0  |
+|  4         | C800 | FB  | F7  | F0  | F0  | F0  |
+|  5         | C000 | FD  | 00  | F3  | F0  | F0  |
+|  5         | C800 | FB  | 00  | F7  | F0  | F0  |
+|  6         | C000 | FD  | 00  | 00  | F3  | F0  |
+|  6         | C800 | FB  | 00  | 00  | F7  | F0  |
 
 
 TODO
