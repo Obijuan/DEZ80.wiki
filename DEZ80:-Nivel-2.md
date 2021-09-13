@@ -14,6 +14,7 @@
       * [Bonus: Super16Bits](#bounus-super16bits)  
     * [Reto 2.2: Trampa](#reto-22-trampa)  
       * [Bonus: Optimizador](#bonus-optimizador)  
+* [Resumen de instrucciones](#resumen-de-instrucciones)  
 
 # Introducción
 
