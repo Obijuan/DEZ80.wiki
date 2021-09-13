@@ -720,6 +720,13 @@ HALT
 
 ### Bonus: Optimizador
 
+```
+LD A,#100
+HALT
+DEC A
+JR nz,#FC
+```
+
 TODO
 
 ### Reto 2.3: Pelota con gravedad
