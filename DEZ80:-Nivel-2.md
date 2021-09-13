@@ -724,3 +724,23 @@ TODO
 ### Reto 2.3: Pelota con gravedad
 
 TODO
+
+# Resumen de instrucciones
+
+[Tabla de instrucciones](https://clrhome.org/table/#)
+
+| Instrucción | Código máquina | Tamaño | Descripción |
+|-------------|----------------|--------|-------------|
+| LD A, ##    |  3E ##         | 2 bytes| Cargar un valor en el registro A |
+| LD (##%%),A |  32 %% ##      | 3 bytes| Almacenar A en la posición de memoria indicada |
+| LD HL, ##%% |  21 %% ##      | 3 bytes| Cargar un valor en el registro HL |
+| LD (##%%),HL|  22 %% ##      | 3 bytes| Almacenar HL en las posiciones #### y #### + 1 |
+| LD (HL),**  |  36 **         | 2 bytes| Almacenar un valor en la dirección indicada por HL |
+| INC HL      |  23            | 1 byte | Incrementar el registro HL |
+| DEC A       |  3D            | 1 byte | Decrementar el acumulador A |
+| JR ##       |  18 FE         | 2 bytes| Bucle infinito |
+| JR nz,**    |  20 **         | 2 bytes| Saltar si no cero |
+| HALT        |  76            | 1 byte | Parar el procesador hasta que llegue interrupción |
+| JP ##%%     |  C3 %% ##      | 3 bytes| Saltar a la dirección ## %% |
+
+
