@@ -739,9 +739,19 @@ TODO
 | LD (HL),**  |  36 **         | 2 bytes| Almacenar un valor en la dirección indicada por HL |
 | INC HL      |  23            | 1 byte | Incrementar el registro HL |
 | DEC A       |  3D            | 1 byte | Decrementar el acumulador A |
+| DEC B       |  05            | 1 byte | Decrementar el registro B |
 | JR ##       |  18 FE         | 2 bytes| Bucle infinito |
 | JR nz,**    |  20 **         | 2 bytes| Saltar si no cero |
+| JR nc,**    |  30 **         | 2 bytes| Saltar si acarreo |
+| JR z, **    |  28 **         | 2 bytes| Saltar si cero |
+| JR c, **    |  38 **         | 2 bytes| Saltar si acarreo |
 | HALT        |  76            | 1 byte | Parar el procesador hasta que llegue interrupción |
 | JP ##%%     |  C3 %% ##      | 3 bytes| Saltar a la dirección ## %% |
+| JP nz, ##%% |  C2 %% ##      | 3 bytes| Saltar a la dirección ## %% si no cero |
+| JP nc, ##%% |  D2 %% ##      | 3 bytes| Saltar a la dirección  ## %% si no acarreo |
+| JP z, ##%%  |  CA %% ##      | 3 bytes| Saltar a la dirección ## %% si cero |
+| JP c, ##%%  |  DA %% ##      | 3 bytes| Saltar a la dirección ## %% si hay acarreo |
+| JP p, ##%%  |  F2 %% ##      | 3 bytes| Saltar a la dirección ## %% si resultado positivo |
+| JP m, ##%%  |  FA %% ##      | 3 bytes| Saltar a la dirección ## %% si resultado negativo |
 
 
