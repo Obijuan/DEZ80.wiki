@@ -858,6 +858,7 @@ TODO
 | LD (##%%),A |  32 %% ##      | 3 bytes| Almacenar A en la posición de memoria indicada |
 | LD HL, ##%% |  21 %% ##      | 3 bytes| Cargar un valor en el registro HL |
 | LD (##%%),HL|  22 %% ##      | 3 bytes| Almacenar HL en las posiciones #### y #### + 1 |
+| LD H,**     |  26 **         | 2 bytes| Almacener un valor en H
 | LD (HL),**  |  36 **         | 2 bytes| Almacenar un valor en la dirección indicada por HL |
 | INC HL      |  23            | 1 byte | Incrementar el registro HL |
 | DEC A       |  3D            | 1 byte | Decrementar el acumulador A |
