@@ -873,10 +873,12 @@ LD (HL),66
 
 Para dibujar la bola encima de la A hay que usar la dirección C002. Sólo hay que cambiar la primera instrucción:
 
-* Experimento 2: Bola encima de la A: `21 02 C0 36 66 26 C8 36 F9 26 D0 36 F9 26 D8 36 66 18 FE`
+* Experimento 2: Bola encima de la A: `21 02 00 26 C0 36 66 26 C8 36 F9 26 D0 36 F9 26 D8 36 66 18 FE `
 
 ```
-LD HL,#C002
+LD HL,#0002
+
+LD H,#C0
 LD (HL),66
 
 LD H,#C8
@@ -887,11 +889,51 @@ LD (HL),F9
 
 LD H,#D8
 LD (HL),66
+
+LD H,#E0
+LD (HL),00
+LD H,#E8
+LD (HL),00
+LD H,#F0
+LD (HL),00
+LD H,#F8
+LD (HL),00
 ```
 
 * **Resultado**: 
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P04/Reto-3-2-1.png)
+
+Para hacer la animación completa hay que que pintar fotogramas de 4x8 píxeles. En esta tabla se muestran todos:
+
+| Línea | Fot-1 | Fot-2 | Fot-3 | Fot-4 | Fot-5 | Fot-6 | Fot-7 | Fot-8 |
+|-------|-------|-------|-------|-------|-------|-------|-------|-------|
+| 1     | 66    | 00    | 00    | 00    | 00    | =Fot-4| =Fot-3| =Fot2 |
+| 2     | F9    | 66    | 00    | 00    | 00    |       |       |       |
+| 3     | F9    | F9    | 66    | 00    | 00    |       |       |       |
+| 4     | 66    | F9    | F9    | 66    | 00    |       |       |       |
+| 5     | 00    | 66    | F9    | F9    | 66    |       |       |       |
+| 6     | 00    | 00    | 66    | F9    | F9    |       |       |       |
+| 7     | 00    | 00    | 00    | 66    | F9    |       |       |       |
+| 8     | 00    | 00    | 00    | 00    | 66    |       |       |       |
+
+* **Fotograma 1**: 
+
+```
+21 02 00
+26 C0 36 66 
+26 C8 36 F9
+26 D0 36 F9
+26 D8 36 66
+26 E0 36 00
+26 E8 36 00
+26 F0 36 00
+26 F8 36 00
+```
+
+* **Cod. Fot1**: `21 02 00 26 C0 36 66 26 C8 36 F9 26 D0 36 F9 26 D8 36 66 26 E0 36 00 26 E8 36 00 26 F0 36 00 26 F8 36 00 18 FE`
+
+
 
 TODO
 
