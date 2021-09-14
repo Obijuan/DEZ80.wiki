@@ -1207,6 +1207,7 @@ Voy a probar con estos valores de tiempos: 80, 40, 20, 10, 08
 | Instrucción | Código máquina | Tamaño | Descripción |
 |-------------|----------------|--------|-------------|
 | LD A, ##    |  3E ##         | 2 bytes| Cargar un valor en el registro A |
+| LD B, ##    |  06 ##         | 2 bytes| Cargar un valor en el registro B |
 | LD (##%%),A |  32 %% ##      | 3 bytes| Almacenar A en la posición de memoria indicada |
 | LD HL, ##%% |  21 %% ##      | 3 bytes| Cargar un valor en el registro HL |
 | LD (##%%),HL|  22 %% ##      | 3 bytes| Almacenar HL en las posiciones #### y #### + 1 |
