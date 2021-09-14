@@ -889,6 +889,8 @@ LD H,#D8
 LD (HL),66
 ```
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P04/Reto-3-2-1.png)
+
 TODO
 
 # Resumen de instrucciones
