@@ -15,6 +15,7 @@
     * [Reto 2.2: Trampa](#reto-22-trampa)  
       * [Bonus: Optimizador](#bonus-optimizador)  
     * [Reto 2.3: Pelota con gravedad](#reto-23-pelota-con-gravedad)  
+      * [Bonus: Gravedad](#bonus-gravedad)  
 * [Resumen de instrucciones](#resumen-de-instrucciones)  
 
 # Introducción
