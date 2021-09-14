@@ -841,6 +841,11 @@ JP #4000
 
 ### Reto 2.3: Pelota con gravedad
 
+* **Descripción**: Animación de una pelota de 4x4 píxeles. Se mueve 4 píxeles hacia abajo y rebota volviendo a su posición original. Debe botar encima de la letra "A". La instrucción 21 sólo se puede usar 1 vez en todo el programa. Hay que usar las instrucciones 36 y 26.
+
+* **Bonus**: Acelerado: La pelota debe variar su velocidad: más rápido cerca del suelo y más lento en la parte superior
+
+
 TODO
 
 # Resumen de instrucciones
