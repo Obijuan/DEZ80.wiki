@@ -845,6 +845,49 @@ JP #4000
 
 * **Bonus**: Acelerado: La pelota debe variar su velocidad: más rápido cerca del suelo y más lento en la parte superior
 
+El sprite de la pelota es el siguiente:
+
+| Linea | Valor |
+|-------|-------|
+| 1     | 66    |
+| 2     | F9    |
+| 3     | F9    |
+| 4     | 66    |
+
+En el primer experimento lo dibujamos en la dirección C000:
+
+* Experimento 1: `21 00 C0 36 66 26 C8 36 F9 26 D0 36 F9 26 D8 36 66 18 FE`
+```
+LD HL,#C000
+LD (HL),66
+
+LD H,#C8
+LD (HL),F9
+
+LD H,#D0
+LD (HL),F9
+
+LD H,#D8
+LD (HL),66
+```
+
+Para dibujar la bola encima de la A hay que usar la dirección C002. Sólo hay que cambiar la primera instrucción:
+
+* Experimento 2: Bola encima de la A: `21 02 C0 36 66 26 C8 36 F9 26 D0 36 F9 26 D8 36 66 18 FE`
+
+```
+LD HL,#C002
+LD (HL),66
+
+LD H,#C8
+LD (HL),F9
+
+LD H,#D0
+LD (HL),F9
+
+LD H,#D8
+LD (HL),66
+```
 
 TODO
 
