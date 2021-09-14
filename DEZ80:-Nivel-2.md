@@ -16,6 +16,7 @@
       * [Bonus: Optimizador](#bonus-optimizador)  
     * [Reto 2.3: Pelota con gravedad](#reto-23-pelota-con-gravedad)  
       * [Bonus: Gravedad](#bonus-gravedad)  
+  * [Video 2.P05: Práctica: Repeticiones](#v%C3%ADdeo-2p05-pr%C3%A1ctica-repeticiones)
 * [Resumen de instrucciones](#resumen-de-instrucciones)  
 
 # Introducción
