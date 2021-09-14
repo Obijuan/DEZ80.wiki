@@ -1174,7 +1174,9 @@ JP #4000
 
 * **Resultado**:
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P04/Reto-2-3-1.gif)  
 
+#### Bonus: Gravedad
 
 * TODO
 
