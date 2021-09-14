@@ -1200,6 +1200,26 @@ Voy a probar con estos valores de tiempos: 80, 40, 20, 10, 08
 
 [![Click to see the youtube video](http://img.youtube.com/vi/aS2qj_EaxH8/0.jpg)](https://www.youtube.com/watch?v=aS2qj_EaxH8&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=6)
 
+En el vídeo se muestra un ejemplo de repetición: Hacer un parpadeo de una barra de 4 píxeles. Se hace que parpadee 20 veces y que termine. Se pide como ejercicio que se haga el programa pero ocupando **menos de 32 bytes**, utilizando repeticiones
+
+TODO
+
+## Vídeo 2.P06: Reto: Dibuja y anima a lo grande
+
+TODO
+
+## Video 2.P07: Práctica: Posiciones variables
+
+TODO
+
+## Video 2.P08: Reto: Domina las repeticiones
+
+TODO
+
+## Video 2.P09: Desafío: Crea tu animación
+
+TODO
+
 # Resumen de instrucciones
 
 [Tabla de instrucciones](https://clrhome.org/table/#)
