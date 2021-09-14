@@ -1193,6 +1193,11 @@ Voy a probar con estos valores de tiempos: 80, 40, 20, 10, 08
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P04/Reto-2-3-3.gif)
 
+## Vídeo 2.P05: Práctica: Repeticiones
+
+* [Vídeo 2.P05: Práctica: Repeticiones](https://www.youtube.com/watch?v=aS2qj_EaxH8&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=6)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/aS2qj_EaxH8/0.jpg)](https://www.youtube.com/watch?v=aS2qj_EaxH8&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=6)
 
 # Resumen de instrucciones
 
