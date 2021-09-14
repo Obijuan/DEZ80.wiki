@@ -1214,7 +1214,12 @@ Voy a probar con estos valores de tiempos: 80, 40, 20, 10, 08
 | LD (HL),**  |  36 **         | 2 bytes| Almacenar un valor en la dirección indicada por HL |
 | INC HL      |  23            | 1 byte | Incrementar el registro HL |
 | DEC A       |  3D            | 1 byte | Decrementar el acumulador A |
+| DEC H       |  25            | 1 byte | Decrementar el registro H |
+| DEC L       |  2D            | 1 byte | Decrementar el registro L |
+| DEC D       |  15            | 1 byte | Decrementar el registro D |
+| DEC E       |  1D            | 1 byte | Decrementar el registro E |
 | DEC B       |  05            | 1 byte | Decrementar el registro B |
+| DEC C       |  0D            | 1 byte | Decrementar el registro C |
 | JR ##       |  18 FE         | 2 bytes| Bucle infinito |
 | JR nz,**    |  20 **         | 2 bytes| Saltar si no cero |
 | JR nc,**    |  30 **         | 2 bytes| Saltar si acarreo |
