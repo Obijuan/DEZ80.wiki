@@ -1289,7 +1289,7 @@ JR FE
 Modificamos el código anterior para que se escriba en H el valor C0. Sólo con cambiar el valor de L se conseguirá pintar baldosas por la derecha. Usamos el acumulador para contar 80 caracteres (0x50). Habrá que hacer 80 repeticiones para pintar el suelo
 
 * Código máquina: `21 A0 00 3E 50 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 18 FE`
-* Tamaño: 26 bytes
+* Tamaño: 26 bytes (**Bonus Minimalista30 conseguido**)
 
 ```
 LD HL,#00A0
