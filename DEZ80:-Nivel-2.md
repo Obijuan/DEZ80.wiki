@@ -1420,6 +1420,42 @@ Hacemos ahora el programa completo. Primero se pinta el cielo, luego la parte ce
 
 * **Bonus**: Animador: Animar el personaje que dispara. Poner un enemigo que se muere
 
+Al terminar de dibujar el escenario, pasamos a dibujar el personaje:
+
+| Linea | Dir | Valores |
+|-------|-----|---------|
+|  1    | C0  | 70 80   |
+|  2    | C8  | D5 00   |
+|  3    | D0  | 77 08   |
+|  4    | D8  | 05 7F   |
+|  5    | E0  | 06 04   |
+|  6    | E8  | 70 80   |
+|  7    | F0  | 40 80   |
+|  8    | F8  | 60 60   |
+
+* **Código máquina**: `21 70 80 22 50 C0 21 D5 00 22 50 C8 21 77 08 22 50 D0 21 05 7F 22 50 D8 21 06 04 22 50 E0 21 70 80 22 50 E8 21 40 80 22 50 F0 21 60 60 22 50 F8`
+
+* **Programa desensamblado**:
+
+```
+LD HL, #8070
+LD (#C050),HL
+LD HL, #00D5
+LD (#C850),HL
+LD HL, #
+LD (#D050),HL
+LD HL, #
+LD (#D850),HL
+LD HL, #8070
+LD (#E050),HL
+LD HL, #
+LD (#E8050),HL
+LD HL, #
+LD (#F050),HL
+LD HL, #
+LD (#F850),HL
+```
+
 TODO
 
 ## Video 2.P07: Práctica: Posiciones variables
