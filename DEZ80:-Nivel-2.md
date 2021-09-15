@@ -1580,6 +1580,7 @@ JP #4000
 
 * **Resultado**: 
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P06/Reto-3.3-3.gif)
 
 
 ## Video 2.P07: Práctica: Posiciones variables
