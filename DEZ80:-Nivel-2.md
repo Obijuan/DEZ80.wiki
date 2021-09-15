@@ -1243,6 +1243,26 @@ JR FE
 
 [![Click to see the youtube video](http://img.youtube.com/vi/OQQFH5k5Mus/0.jpg)](https://www.youtube.com/watch?v=OQQFH5k5Mus&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=7)
 
+### Reto 3.1: Suelo de 4x4
+
+* **Descripción**: Dibujar un suelo de 4x4 píxeles que sea "Tileable"
+
+De momento voy a usar el mismo suelo que propone Fran
+
+
+
+### Reto 3.2: Suelo de 4x320
+
+TODO
+
+### Reto 3.3: Suelo y cielo
+
+TODO
+
+### Reto 3.4: Disparo + explosión
+
+TODO
+
 TODO
 
 ## Video 2.P07: Práctica: Posiciones variables
