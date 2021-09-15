@@ -18,7 +18,8 @@
       * [Bonus: Gravedad](#bonus-gravedad)  
   * [Video 2.P05: Práctica: Repeticiones](#v%C3%ADdeo-2p05-pr%C3%A1ctica-repeticiones)
   * [Video 2.P06: Dibuja y anima a lo grande](#v%C3%ADdeo-2p06-reto-dibuja-y-anima-a-lo-grande)  
-    * [Reto 3.1: Suelo de 4x4](https://github.com/Obijuan/DEZ80/wiki/DEZ80:-Nivel-2#reto-31-suelo-de-4x4)  
+    * [Reto 3.1: Suelo de 4x4](#reto-31-suelo-de-4x4)  
+    * [Reto 3.2: Suelo de 4x320](#reto-32-suelo-de-4x320)  
 * [Resumen de instrucciones](#resumen-de-instrucciones)  
 
 # Introducción
