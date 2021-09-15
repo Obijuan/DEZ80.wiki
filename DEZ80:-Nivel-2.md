@@ -1318,6 +1318,47 @@ JR FE
 
 ### Reto 3.3: Suelo y cielo
 
+* **Descripción**: Dibujar un cielo a partir de un tile de 16x4 pixeles. Se debe utilizar el código de los retos anteriores 
+* **Bonus**:Pixelador: Hacer que el cielo tenga más de 4 pixeles de ancho
+
+| Linea | Dir | Valor |
+|-------|-----|-------|
+|  1    | C0  | F0    |
+|  2    | C8  | 5A    |
+|  3    | D0  | A5    |
+|  4    | D8  | 1E    |
+|  5    | E0  | 0F    |
+|  6    | E8  | 0A    |
+|  7    | F0  | 05    |
+|  8    | F8  | 08    |
+
+El cielo lo empezamos a dibujar después de terminar con el suelo, pero el proceso de dibujo es el mismo:
+
+* **Código máquina**:  `21 00 00 26 C0 36 F0 26 C8 36 5A 26 D0 36 A5 26 D8 36 1E 26 E0 36 0F 26 E8 36 0A 26 F0 36 05 26 F8 36 08 18 FE`
+
+* **Programa desensamblado**:
+
+```
+LD HL,#0000
+
+LD H,#C0
+LD (HL),#F0
+LD H,#C8
+LD (HL),#5A
+LD H,#D0
+LD (HL),#A5
+LD H,#D8
+LD (HL),#1E
+LD H,#E0
+LD (HL),#0F
+LD H,#E8
+LD (HL),#0A
+LD H,#F0
+LD (HL),#05
+LD H,#F8
+LD (HL),#08
+```
+
 TODO
 
 ### Reto 3.4: Disparo + explosión
