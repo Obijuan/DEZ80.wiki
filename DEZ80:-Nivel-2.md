@@ -21,6 +21,7 @@
     * [Reto 3.1: Suelo de 4x4](#reto-31-suelo-de-4x4)  
     * [Reto 3.2: Suelo de 4x320](#reto-32-suelo-de-4x320)  
     * [Reto 3.3: Suelo y Cielo](#reto-33-suelo-y-cielo)  
+    * [Reto 3.4: Disparo + explosión](#reto-34-disparo--explosi%C3%B3n)  
 * [Resumen de instrucciones](#resumen-de-instrucciones)  
 
 # Introducción
