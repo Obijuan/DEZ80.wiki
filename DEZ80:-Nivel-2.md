@@ -1245,10 +1245,36 @@ JR FE
 
 ### Reto 3.1: Suelo de 4x4
 
-* **Descripción**: Dibujar un suelo de 4x4 píxeles que sea "Tileable"
+* **Descripción**: Dibujar un suelo de 4x4 píxeles que sea "Tileable". Utilizar la instrucción 36 (LD (HL),**) 
 
 De momento voy a usar el mismo suelo que propone Fran
 
+| Linea | Dir  | Valor |
+|-------|------|-------|
+|  1    | C000 | FF    |
+|  2    | C800 | A5    |
+|  3    | D000 | 5A    |
+|  4    | D800 | FF    |
+
+* **Código máquina**: ``
+
+* **Código desensamblado**: `21 00 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 18 FE`
+
+```
+LD HL,#C000
+LD (HL),#FF
+LD H,#C8
+LD (HL),#A5
+LD H,#D0
+LD (HL),#5A
+LD H,#D8
+LD (HL),#FF
+JR FE
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P06/Reto-3.1-1.png)
 
 
 ### Reto 3.2: Suelo de 4x320
