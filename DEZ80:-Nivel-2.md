@@ -1239,9 +1239,9 @@ JR FE
 
 ## Vídeo 2.P06: Reto: Dibuja y anima a lo grande
 
-* [Vídeo 2.P06: Reto: Dibuja y anima a lo grande](https://www.youtube.com/watch?v=aS2qj_EaxH8&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=6)
+* [Vídeo 2.P06: Reto: Dibuja y anima a lo grande](https://www.youtube.com/watch?v=OQQFH5k5Mus&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=7)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/aS2qj_EaxH8/0.jpg)](https://www.youtube.com/watch?v=aS2qj_EaxH8&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=6)
+[![Click to see the youtube video](http://img.youtube.com/vi/OQQFH5k5Mus/0.jpg)](https://www.youtube.com/watch?v=OQQFH5k5Mus&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=7)
 
 TODO
 
