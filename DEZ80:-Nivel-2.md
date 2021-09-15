@@ -1590,6 +1590,22 @@ JP #4000
 
 [![Click to see the youtube video](http://img.youtube.com/vi/lDVwrG28hMw/0.jpg)](https://www.youtube.com/watch?v=lDVwrG28hMw&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=7)
 
+* Ejemplo: Movimiento de la barra del Arkanoid. Dirección: C730. Animar el movimiento para que vaya a la derecha y luego a la izquierda
+
+
+```
+LD HL, #C730
+LD (HL), #77
+INC HL
+LD (HL), #0F
+INC HL
+LD (HL), #0F
+INC HL
+LD (HL), #EE
+JR FE
+
+```
+
 TODO
 
 ## Video 2.P08: Reto: Domina las repeticiones
