@@ -1239,6 +1239,10 @@ JR FE
 
 ## Vídeo 2.P06: Reto: Dibuja y anima a lo grande
 
+* [Vídeo 2.P06: Reto: Dibuja y anima a lo grande](https://www.youtube.com/watch?v=aS2qj_EaxH8&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=6)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/aS2qj_EaxH8/0.jpg)](https://www.youtube.com/watch?v=aS2qj_EaxH8&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=6)
+
 TODO
 
 ## Video 2.P07: Práctica: Posiciones variables
