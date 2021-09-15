@@ -1202,7 +1202,39 @@ Voy a probar con estos valores de tiempos: 80, 40, 20, 10, 08
 
 En el vídeo se muestra un ejemplo de repetición: Hacer un parpadeo de una barra de 4 píxeles. Se hace que parpadee 20 veces y que termine. Se pide como ejercicio que se haga el programa pero ocupando **menos de 32 bytes**, utilizando repeticiones
 
-TODO
+Hay dos bucles anidados. Uno para contar las 20 repeticiones del LED (0x14), y otro interno para generar las pausas con Halt. El valor inicial para estas pausas será de 64 (0x40)
+
+* Código máquina: `3E 14 21 FF FF 22 00 C0 06 40 76 05 20 FC 21 00 00 22 00 C0 06 40 76 05 20 FC 3D 20 E5 18 FE`   
+
+* Código desensamblado:
+
+```
+LD A, #14
+LD HL, #FFFF
+LD (#C000),HL
+
+LD B,#40
+HALT
+DEC B
+JR nz,FC
+
+LD HL,#0000
+LD (#C000),HL
+
+LD B,#40
+HALT
+DEC B
+JR nz,FC
+
+DEC A
+JR nz,-29
+JR FE
+```
+
+* **Tamaño del programa**:  31 bytes
+* **Resultado**: 
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P05/blink-01.gif)
 
 ## Vídeo 2.P06: Reto: Dibuja y anima a lo grande
 
