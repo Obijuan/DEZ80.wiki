@@ -22,6 +22,7 @@
     * [Reto 3.2: Suelo de 4x320](#reto-32-suelo-de-4x320)  
     * [Reto 3.3: Suelo y Cielo](#reto-33-suelo-y-cielo)  
     * [Reto 3.4: Disparo + explosión](#reto-34-disparo--explosi%C3%B3n)  
+  * [Video 2.P07: Práctica: Posiciones variables](#video-2p07-pr%C3%A1ctica-posiciones-variables)  
 * [Resumen de instrucciones](#resumen-de-instrucciones)  
 
 # Introducción
