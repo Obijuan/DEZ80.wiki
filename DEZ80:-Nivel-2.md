@@ -1232,7 +1232,7 @@ JR FE
 ```
 
 * **Tamaño del programa**:  31 bytes
-* **Resultado**: 
+* **Resultado**: Al cabo de 20 repeticiones se termina (aunque el gif animado luego vuelve a empezar)
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P05/blink-01.gif)
 
