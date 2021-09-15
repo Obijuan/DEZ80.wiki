@@ -1416,7 +1416,9 @@ Hacemos ahora el programa completo. Primero se pinta el cielo, luego la parte ce
 
 ### Reto 3.4: Disparo + explosión
 
-TODO
+* **Descripción**: Dibujar el personaje de 8x8 que dispara una bala que se mueve hasta el final de la pantalla y al final hay una animación de explosión
+
+* **Bonus**: Animador: Animar el personaje que dispara. Poner un enemigo que se muere
 
 TODO
 
