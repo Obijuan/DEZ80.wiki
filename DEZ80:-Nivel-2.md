@@ -1334,12 +1334,13 @@ JR FE
 
 El cielo lo empezamos a dibujar después de terminar con el suelo, pero el proceso de dibujo es el mismo:
 
-* **Código máquina**:  `21 00 00 26 C0 36 F0 26 C8 36 5A 26 D0 36 A5 26 D8 36 1E 26 E0 36 0F 26 E8 36 0A 26 F0 36 05 26 F8 36 08 18 FE`
+* **Código máquina**:  `21 00 00 3E 50 26 C0 36 F0 26 C8 36 5A 26 D0 36 A5 26 D8 36 1E 26 E0 36 0F 26 E8 36 0A 26 F0 36 05 26 F8 36 08 23 3D 20 DC 18 FE`
 
 * **Programa desensamblado**:
 
 ```
 LD HL,#0000
+LD A,#50
 
 LD H,#C0
 LD (HL),#F0
@@ -1357,9 +1358,60 @@ LD H,#F0
 LD (HL),#05
 LD H,#F8
 LD (HL),#08
+
+INC HL
+DEC A
+JR nz,DC
 ```
 
-TODO
+* **Resultado** (parcial):  
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P06/Reto-3.3-1.png)
+
+Ahora hacemos lo mismo pero borrando la parte central. Se puede hacer pintando 00s a tope o bien con bucles anidados...
+
+* **Código máquina: `21 50 00 3E 50 26 C0 36 00 26 C8 36 00 26 D0 36 00 26 D8 36 00 26 E0 36 00 26 E8 36 00 26 F0 36 00 26 F8 36 00 23 3D 20 DC 18 FE`
+
+* **Programa desensamblado**:
+
+```
+LD HL,#0050
+LD A,#50
+
+LD H,#C0
+LD (HL),#00
+LD H,#C8
+LD (HL),#00
+LD H,#D0
+LD (HL),#00
+LD H,#D8
+LD (HL),#00
+LD H,#E0
+LD (HL),#00
+LD H,#E8
+LD (HL),#00
+LD H,#F0
+LD (HL),#00
+LD H,#F8
+LD (HL),#00
+
+INC HL
+DEC A
+JR nz,DC
+
+```
+
+* **Resultado**: 
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P06/Reto-3.3-2.png)
+
+Hacemos ahora el programa completo. Primero se pinta el cielo, luego la parte central y por último el suelo
+
+* **Cielo**:   `21 00 00 3E 50 26 C0 36 F0 26 C8 36 5A 26 D0 36 A5 26 D8 36 1E 26 E0 36 0F 26 E8 36 0A 26 F0 36 05 26 F8 36 08 23 3D 20 DC`
+* **Cielo 2**:          `3E 50 26 C0 36 00 26 C8 36 00 26 D0 36 00 26 D8 36 00 26 E0 36 00 26 E8 36 00 26 F0 36 00 26 F8 36 00 23 3D 20 DC`
+* **Suelo**:   `21 A0 00 3E 50 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 18 FE` 
+
+* **Código máquina final**: `21 00 00 3E 50 26 C0 36 F0 26 C8 36 5A 26 D0 36 A5 26 D8 36 1E 26 E0 36 0F 26 E8 36 0A 26 F0 36 05 26 F8 36 08 23 3D 20 DC 3E 50 26 C0 36 00 26 C8 36 00 26 D0 36 00 26 D8 36 00 26 E0 36 00 26 E8 36 00 26 F0 36 00 26 F8 36 00 23 3D 20 DC 21 A0 00 3E 50 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 18 FE`
 
 ### Reto 3.4: Disparo + explosión
 
