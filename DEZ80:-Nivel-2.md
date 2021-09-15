@@ -1258,10 +1258,10 @@ De momento voy a usar el mismo suelo que propone Fran
 |  3    | D000 | 5A    |
 |  4    | D800 | FF    |
 
-* **Código máquina**: ``
+* **Código máquina**: `21 00 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 18 FE`
 
-* **Código desensamblado**: `21 00 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 18 FE`
 
+* **Código desensamblado**: 
 ```
 LD HL,#C000
 LD (HL),#FF
@@ -1281,7 +1281,39 @@ JR FE
 
 ### Reto 3.2: Suelo de 4x320
 
-TODO
+* **Descripción**: Dibujar un suelo de 4x320 pixeles utilizando la baldosa del reto 3.1. Se debe colocar mediante la repetición de esa baldosa. El código debe ser único
+
+* **Bonus**: Minimalista30. El código debe ocupar menos de 30 bytes
+* **Bonus**: Profundidades. Que el suelo ocupe más de 4 píxeles de alto
+
+Modificamos el código anterior para que se escriba en H el valor C0. Sólo con cambiar el valor de L se conseguirá pintar baldosas por la derecha. Usamos el acumulador para contar 80 caracteres (0x50). Habrá que hacer 80 repeticiones para pintar el suelo
+
+* Código máquina: `21 A0 00 3E 50 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 18 FE`
+* Tamaño: 26 bytes
+
+```
+LD HL,#00A0
+LD A,#50
+
+LD H,#C0
+LD (HL),#FF
+LD H,#C8
+LD (HL),#A5
+LD H,#D0
+LD (HL),#5A
+LD H,#D8
+LD (HL),#FF
+
+INC HL
+DEC A
+JR nz, EC
+JR FE
+```
+
+* **Resultado**: 
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P06/Reto-3.2-1.png)
+
 
 ### Reto 3.3: Suelo y cielo
 
