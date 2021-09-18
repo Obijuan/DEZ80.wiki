@@ -1593,18 +1593,65 @@ JP #4000
 * Ejemplo: Movimiento de la barra del Arkanoid. Dirección: C730. Animar el movimiento para que vaya a la derecha y luego a la izquierda
 
 
-```
-LD HL, #C730
-LD (HL), #77
-INC HL
-LD (HL), #0F
-INC HL
-LD (HL), #0F
-INC HL
-LD (HL), #EE
-JR FE
+* Dibujo del arcanoid completo en la posición C730. Hay que dibujarlo por columnas (de 4 bits). La primera columna y la última contendrá todo ceros para borrar el anterior arkanoid que puede haber
+
+`21 30 C7 26 C7 36 00 26 CF 36 00 26 D7 36 00 26 DF 36 00 23 26 C7 36 77 26 CF 36 FF 26 D7 36 FF 26 DF 36 77 23 26 C7 36 0F 26 CF 36 0F 26 D7 36 0F 26 DF 36 0F 23 26 C7 36 0F 26 CF 36 0F 26 D7 36 0F 26 DF 36 0F 23 26 C7 36 EE 26 CF 36 FF 26 D7 36 FF 26 DF 36 EE 23 26 C7 36 00 26 CF 36 00 26 D7 36 00 26 DF 36 00`
 
 ```
+LD HL, #C730
+LD H,#C7
+LD (HL), #00
+LD H,#CF
+LD (HL), #00
+LD H,#D7
+LD (HL), #00
+LD H,#DF
+LD (HL), #00
+
+INC HL
+LD H,#C7
+LD (HL), #77
+LD H,#CF
+LD (HL), #FF
+LD H,#D7
+LD (HL), #FF
+LD H,#DF
+LD (HL), #77
+
+INC HL
+LD H,#C7
+LD (HL), #77
+LD H,#CF
+LD (HL), #FF
+LD H,#D7
+LD (HL), #FF
+LD H,#DF
+LD (HL), #77
+
+INC HL
+LD H,#C7
+LD (HL), #EE
+LD H,#CF
+LD (HL), #FF
+LD H,#D7
+LD (HL), #FF
+LD H,#DF
+LD (HL), #EE
+
+INC HL
+LD H,#C7
+LD (HL), #00
+LD H,#CF
+LD (HL), #00
+LD H,#D7
+LD (HL), #00
+LD H,#DF
+LD (HL), #00
+
+JR FE
+```
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P07/arkanoid-1.png)
 
 TODO
 
