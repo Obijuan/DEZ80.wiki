@@ -1676,6 +1676,10 @@ JP NZ,#4005 (JR NZ,8C)
 
 ## Video 2.P08: Reto: Domina las repeticiones
 
+* [Vídeo 2.P08: Reto: Domina las repeticiones](https://www.youtube.com/watch?v=lDVwrG28hMw&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=7)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/lDVwrG28hMw/0.jpg)](https://www.youtube.com/watch?v=lDVwrG28hMw&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=7)
+
 TODO
 
 ## Video 2.P09: Desafío: Crea tu animación
