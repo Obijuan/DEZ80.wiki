@@ -1653,6 +1653,23 @@ JR FE
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P07/arkanoid-1.png)
 
+Ahora lo metemos en un bucle, incrementando HL. Usamos un contador inicializado a 34 (0x22)
+
+```
+LD A, #4C
+;-- Pintar arkanoid (codigo anterior)
+DEC L
+LD B, #08
+HALT
+DEC B
+JR NZ, FC
+
+DEC A
+INC HL
+JP NZ,#4005 (JR NZ,8C)
+```
+* Código máquina: `3E 4C 21 30 C7 26 C7 36 00 26 CF 36 00 26 D7 36 00 26 DF 36 00 23 26 C7 36 77 26 CF 36 FF 26 D7 36 FF 26 DF 36 77 23 26 C7 36 0F 26 CF 36 0F 26 D7 36 0F 26 DF 36 0F 23 26 C7 36 0F 26 CF 36 0F 26 D7 36 0F 26 DF 36 0F 23 26 C7 36 EE 26 CF 36 FF 26 D7 36 FF 26 DF 36 EE 23 26 C7 36 00 26 CF 36 00 26 D7 36 00 26 DF 36 00 2D 2D 2D 2D 2D 06 08 76 05 20 FC 3D 23 20 8C`
+
 TODO
 
 ## Video 2.P08: Reto: Domina las repeticiones
