@@ -1681,7 +1681,24 @@ JP NZ,#4005 (JR NZ,8C)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Kzk05bywuKc/0.jpg)](https://www.youtube.com/watch?v=Kzk05bywuKc&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=9)
 
+### Reto 4.1: Repetición periódica
+
+* Descripción: se tienen 2 tiles (0 y 1). Hay que repetirlas con el patrón 00000000010000000001... 9 veces el tipo 0 y una el tipo 1
+* Bonus: Múltiple: Mínimo 3 tipos de tiles. Mínio dos de ellos se tienen que repetir 4 veces
+
 TODO
+
+### Reto 4.2: Enemigos
+
+* Descripción: 21 enemigos de 3 tipos. Patrón: 123123123... Tiles de 8x8
+* Bonus: De3En3: Patrón: 111222333
+
+### Reto 4.3: Enemigos animados
+
+* Descripción: Animación de los enemigos.  De 4 en 4 píxeles. 0.5seg por fotograma
+* Bonus: BillyJean
+* Bonus: SuperAnimador
+
 
 ## Video 2.P09: Desafío: Crea tu animación
 
