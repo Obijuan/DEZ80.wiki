@@ -1688,7 +1688,7 @@ JP NZ,#4005 (JR NZ,8C)
 
 Primero dibujamos 9 tiles del tipo 0:
 
-* **Código máquina**: `21 A0 00 3E 09 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 18 FE`
+* **Código máquina**: `21 A0 00 3E 09 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC`
 * **Programa desensamblado**: 
 
 ```
@@ -1709,6 +1709,33 @@ DEC A
 JR nz, EC
 JR FE
 ```
+
+Y ahora dibujamos la tile 1, que es toda roja: `26 C0 36 FF 26 C8 36 FF 26 D0 36 FF 26 D8 36 FF 18 FE`
+
+```
+LD H,#C0
+LD (HL),#FF
+LD H,#C8
+LD (HL),#FF
+LD H,#D0
+LD (HL),#FF
+LD H,#D8
+LD (HL),#FF
+```
+
+* El primer patrón completo es la unión de los anteriores: `21 A0 00 3E 09 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 26 C0 36 FF 26 C8 36 FF 26 D0 36 FF 26 D8 36 FF 18 FE`
+
+Ahora hay que meterlo en otro bucle:
+
+```
+LD B,8
+Codigo anterior
+INC HL
+DEC B
+JR nz,D5
+```
+
+* Código máquina: `06 08 21 A0 00 3E 09 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 26 C0 36 FF 26 C8 36 FF 26 D0 36 FF 26 D8 36 FF 23 05 20 D4 18 FE`
 
 TODO
 
