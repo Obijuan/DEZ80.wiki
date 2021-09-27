@@ -1737,7 +1737,10 @@ JR nz,D5
 
 * Código máquina: `06 08 21 A0 00 3E 09 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 26 C0 36 FF 26 C8 36 FF 26 D0 36 FF 26 D8 36 FF 23 05 20 D4 18 FE`
 
-TODO
+* Resultado:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P08/reto-4-1-1.png)
+
 
 ### Reto 4.2: Enemigos
 
