@@ -1686,6 +1686,30 @@ JP NZ,#4005 (JR NZ,8C)
 * Descripción: se tienen 2 tiles (0 y 1). Hay que repetirlas con el patrón 00000000010000000001... 9 veces el tipo 0 y una el tipo 1
 * Bonus: Múltiple: Mínimo 3 tipos de tiles. Mínio dos de ellos se tienen que repetir 4 veces
 
+Primero dibujamos 9 tiles del tipo 0:
+
+* **Código máquina**: `21 A0 00 3E 09 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 18 FE`
+* **Programa desensamblado**: 
+
+```
+LD HL,#00A0
+LD A,#9
+
+LD H,#C0
+LD (HL),#FF
+LD H,#C8
+LD (HL),#A5
+LD H,#D0
+LD (HL),#5A
+LD H,#D8
+LD (HL),#FF
+
+INC HL
+DEC A
+JR nz, EC
+JR FE
+```
+
 TODO
 
 ### Reto 4.2: Enemigos
