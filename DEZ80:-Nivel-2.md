@@ -23,7 +23,8 @@
     * [Reto 3.3: Suelo y Cielo](#reto-33-suelo-y-cielo)  
     * [Reto 3.4: Disparo + explosión](#reto-34-disparo--explosi%C3%B3n)  
   * [Video 2.P07: Práctica: Posiciones variables](#video-2p07-pr%C3%A1ctica-posiciones-variables)  
-  * [Video 2.P08: Reto: Domina las repeticiones](#video-2p08-reto-domina-las-repeticiones)  
+  * [Video 2.P08: Reto: Domina las repeticiones](#video-2p08-reto-domina-las-repeticiones) 
+    * [Repetición periódica](#reto-41-repetici%C3%B3n-peri%C3%B3dica)   
 * [Resumen de instrucciones](#resumen-de-instrucciones)  
 
 # Introducción
