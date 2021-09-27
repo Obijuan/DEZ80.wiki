@@ -1748,6 +1748,114 @@ JR nz,D5
 * Descripción: 21 enemigos de 3 tipos. Patrón: 123123123... Tiles de 8x8
 * Bonus: De3En3: Patrón: 111222333
 
+Lo siguiente es dibujar el cielo y la parte central...
+
+* **Código máquina**: `21 00 00 3E 50 26 C0 36 F0 26 C8 36 5A 26 D0 36 A5 26 D8 36 1E 26 E0 36 0F 26 E8 36 0A 26 F0 36 05 26 F8 36 08 23 3D 20 DC 3E 50 26 C0 36 00 26 C8 36 00 26 D0 36 00 26 D8 36 00 26 E0 36 00 26 E8 36 00 26 F0 36 00 26 F8 36 00 23 3D 20 DC 06 08 21 A0 00 3E 09 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 26 C0 36 FF 26 C8 36 FF 26 D0 36 FF 26 D8 36 FF 23 05 20 D4 18 FE`
+
+```
+LD HL,#0000
+LD A,#50
+
+LD H,#C0
+LD (HL),#F0
+LD H,#C8
+LD (HL),#5A
+LD H,#D0
+LD (HL),#A5
+LD H,#D8
+LD (HL),#1E
+LD H,#E0
+LD (HL),#0F
+LD H,#E8
+LD (HL),#0A
+LD H,#F0
+LD (HL),#05
+LD H,#F8
+LD (HL),#08
+
+INC HL
+DEC A
+JR nz,DC
+
+LD HL,#0050
+LD A,#50
+
+LD H,#C0
+LD (HL),#00
+LD H,#C8
+LD (HL),#00
+LD H,#D0
+LD (HL),#00
+LD H,#D8
+LD (HL),#00
+LD H,#E0
+LD (HL),#00
+LD H,#E8
+LD (HL),#00
+LD H,#F0
+LD (HL),#00
+LD H,#F8
+LD (HL),#00
+
+INC HL
+DEC A
+JR nz,DC
+
+LD B,8
+LD HL,#00A0
+LD A,#9
+
+LD H,#C0
+LD (HL),#FF
+LD H,#C8
+LD (HL),#A5
+LD H,#D0
+LD (HL),#5A
+LD H,#D8
+LD (HL),#FF
+
+INC HL
+DEC A
+JR nz, EC
+JR FE
+
+
+INC HL
+DEC B
+JR nz,D5
+```
+
+* Ahora toca dibujar el personaje:
+
+`21 70 80 22 50 C0 21 D5 00 22 50 C8 21 77 08 22 50 D0 21 05 7F 22 50 D8 21 06 04 22 50 E0 21 70 80 22 50 E8 21 40 80 22 50 F0 21 60 60 22 50 F8`
+
+* **Programa desensamblado**:
+
+```
+LD HL, #8070
+LD (#C050),HL
+LD HL, #00D5
+LD (#C850),HL
+LD HL, #
+LD (#D050),HL
+LD HL, #
+LD (#D850),HL
+LD HL, #8070
+LD (#E050),HL
+LD HL, #
+LD (#E8050),HL
+LD HL, #
+LD (#F050),HL
+LD HL, #
+LD (#F850),HL
+```
+
+El código copleto hasta ahora es: `* **Código máquina**: `21 00 00 3E 50 26 C0 36 F0 26 C8 36 5A 26 D0 36 A5 26 D8 36 1E 26 E0 36 0F 26 E8 36 0A 26 F0 36 05 26 F8 36 08 23 3D 20 DC 3E 50 26 C0 36 00 26 C8 36 00 26 D0 36 00 26 D8 36 00 26 E0 36 00 26 E8 36 00 26 F0 36 00 26 F8 36 00 23 3D 20 DC 06 08 21 A0 00 3E 09 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 26 C0 36 FF 26 C8 36 FF 26 D0 36 FF 26 D8 36 FF 23 05 20 D4 21 70 80 22 50 C0 21 D5 00 22 50 C8 21 77 08 22 50 D0 21 05 7F 22 50 D8 21 06 04 22 50 E0 21 70 80 22 50 E8 21 40 80 22 50 F0 21 60 60 22 50 F8 18 FE``
+
+* Dibujo del tile 1:
+
+TODO
+
 ### Reto 4.3: Enemigos animados
 
 * Descripción: Animación de los enemigos.  De 4 en 4 píxeles. 0.5seg por fotograma
