@@ -26,6 +26,7 @@
   * [Video 2.P08: Reto: Domina las repeticiones](#video-2p08-reto-domina-las-repeticiones) 
     * [Reto 4.1: Repetición periódica](#reto-41-repetici%C3%B3n-peri%C3%B3dica)   
     * [Reto 4.2: Enemigos](#reto-42-enemigos)  
+    * [Reto 4.3: Enemigos animados](#reto-43-enemigos-animados)  
 * [Resumen de instrucciones](#resumen-de-instrucciones)  
 
 # Introducción
