@@ -2034,6 +2034,10 @@ JP #4000
 
 ## Video 2.P09: Desafío: Crea tu animación
 
+* [Vídeo 2.P01: Introducción al nivel 2](https://www.youtube.com/watch?v=WMSseHbs178&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=1)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/WMSseHbs178/0.jpg)](https://www.youtube.com/watch?v=WMSseHbs178&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=1)
+
 TODO
 
 # Resumen de instrucciones
