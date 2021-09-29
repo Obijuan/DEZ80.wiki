@@ -27,6 +27,7 @@
     * [Reto 4.1: Repetición periódica](#reto-41-repetici%C3%B3n-peri%C3%B3dica)   
     * [Reto 4.2: Enemigos](#reto-42-enemigos)  
     * [Reto 4.3: Enemigos animados](#reto-43-enemigos-animados)  
+  * [Video 2.P09: Crea tu animación](#video-2p09-desaf%C3%ADo-crea-tu-animaci%C3%B3n)  
 * [Resumen de instrucciones](#resumen-de-instrucciones)  
 
 # Introducción
