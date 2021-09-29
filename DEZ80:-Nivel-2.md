@@ -1973,7 +1973,7 @@ Pintar universo
 LD D, #6F (Posicion inicial)
 LD C,#0F (contador de animacion)
 
-yyyy:
+Siguiente_fotograma:
 LD L,D
 LD A,7
 xxxxx:
@@ -1991,6 +1991,10 @@ JP #4000
 
 * Pintar universo: `21 00 00 3E 50 26 C0 36 F0 26 C8 36 5A 26 D0 36 A5 26 D8 36 1E 26 E0 36 0F 26 E8 36 0A 26 F0 36 05 26 F8 36 08 23 3D 20 DC 3E 50 26 C0 36 00 26 C8 36 00 26 D0 36 00 26 D8 36 00 26 E0 36 00 26 E8 36 00 26 F0 36 00 26 F8 36 00 23 3D 20 DC 06 08 21 A0 00 3E 09 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 26 C0 36 FF 26 C8 36 FF 26 D0 36 FF 26 D8 36 FF 23 05 20 D4 21 70 80 22 50 C0 21 D5 00 22 50 C8 21 77 08 22 50 D0 21 05 7F 22 50 D8 21 06 04 22 50 E0 21 70 80 22 50 E8 21 40 80 22 50 F0 21 60 60 22 50 F8`
 
+* Inicialización: `16 6F 0E 0F`
+
+* Siguiente fotograma: Dir: 
+
 ## Video 2.P09: Desafío: Crea tu animación
 
 TODO
@@ -2004,6 +2008,7 @@ TODO
 | LD A, ##    |  3E ##         | 2 bytes| Cargar un valor en el registro A |
 | LD B, ##    |  06 ##         | 2 bytes| Cargar un valor en el registro B |
 | LD D, ##    |  16 ##         | 2 bytes| Cargar un valor en el registro D |
+| LD C, ##    |  0E            | 2 bytes | Cargar un valor en el registro C |
 | LD L,D      |  6A            | 1 byte | L=D |
 | LD (##%%),A |  32 %% ##      | 3 bytes| Almacenar A en la posición de memoria indicada |
 | LD HL, ##%% |  21 %% ##      | 3 bytes| Cargar un valor en el registro HL |
