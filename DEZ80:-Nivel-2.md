@@ -2039,6 +2039,10 @@ JP #4000
 
 [![Click to see the youtube video](http://img.youtube.com/vi/_kDBATfSpoQ/0.jpg)](https://www.youtube.com/watch?v=_kDBATfSpoQ&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=10)
 
+Estos son los sprites:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P09/sprites.png)
+
 * Algoritmo:
   * Dibujar universo
   * Animación de la bala
