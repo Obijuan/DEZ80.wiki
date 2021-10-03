@@ -2039,6 +2039,69 @@ JP #4000
 
 [![Click to see the youtube video](http://img.youtube.com/vi/_kDBATfSpoQ/0.jpg)](https://www.youtube.com/watch?v=_kDBATfSpoQ&list=PLmxqg54iaXrif0Fno6OmbKqfawUeytUFv&index=10)
 
+* Algoritmo:
+  * Dibujar universo
+  * Animación de la bala
+    * Pinta bala
+    * Pausa
+    * Borrar bala
+    * Incrementar posicion (HL)
+    * Repetir las veces necesarias hasta que la bala alcance al enemigo
+  * Animación de la explosión
+    * Pintar fotograma 1
+    * wait
+    * ...
+    * Pintar fotograma 6
+    * wait
+    * Incrementar posicion (HL)
+    * Repetir tantas veces como enemigos
+  * Pintar personaje emocionado
+    * wait
+    * Pintar personaje inicial
+    * Terminar
+
+Implementación de las diferentes partes:
+
+* Pintar universo: `21 00 00 3E 50 26 C0 36 F0 26 C8 36 5A 26 D0 36 A5 26 D8 36 1E 26 E0 36 0F 26 E8 36 0A 26 F0 36 05 26 F8 36 08 23 3D 20 DC 3E 50 26 C0 36 00 26 C8 36 00 26 D0 36 00 26 D8 36 00 26 E0 36 00 26 E8 36 00 26 F0 36 00 26 F8 36 00 23 3D 20 DC 06 08 21 A0 00 3E 09 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 26 C0 36 FF 26 C8 36 FF 26 D0 36 FF 26 D8 36 FF 23 05 20 D4 21 70 80 22 50 C0 21 D5 00 22 50 C8 21 77 08 22 50 D0 21 05 7F 22 50 D8 21 06 04 22 50 E0 21 70 80 22 50 E8 21 40 80 22 50 F0 21 60 60 22 50 F8 21 6F 00 3E 07 26 C0 36 23 26 C8 36 01 26 D0 36 00 26 D8 36 FF 26 E0 36 10 26 E8 36 00 26 F0 36 00 26 F8 36 01 23 26 C0 36 0C 26 C8 36 48 26 D0 36 49 26 D8 36 F0 26 E0 36 E8 26 E8 36 C0 26 F0 36 0C 26 F8 36 02 23 26 C0 36 23 26 C8 36 34 26 D0 36 71 26 D8 36 73 26 E0 36 70 26 E8 36 61 26 F0 36 30 26 F8 36 06 23 26 C0 36 AE 26 C8 36 E1 26 D0 36 F4 26 D8 36 F6 26 E0 36 F0 26 E8 36 BC 26 F0 36 E0 26 F8 36 03 23 26 C0 36 80 26 C8 36 50 26 D0 36 F5 26 D8 36 77 26 E0 36 F5 26 E8 36 74 26 F0 36 FF 26 F8 36 EF 23 26 C0 36 80 26 C8 36 EC 26 D0 36 D4 26 D8 36 EE 26 E0 36 FB 26 E8 36 F9 26 F0 36 FF 26 F8 36 3F 23 3D C2 B3 40`
+ 
+* Animación de la Bala: ``
+ * Pintar bala: `0E 1D 21 52 D8 3E FF 77 06 20 76 05 20 FC 3E 00 77 23 0D 20 F0`
+
+```
+LD C,#1F
+LD HL,#D852
+
+;-- Pintar bala
+LD A,#FF
+LD (HL),A
+
+;-- Pausa
+LD B,#20
+HALT
+DEC B
+JR nz,#FC
+
+;-- Borrar bala
+LD A,#00
+LD (HL),A
+
+;-- Repetir
+INC HL
+DEC C
+JR nz,#F0
+```
+
+* Animación de la explosión
+
+* Fotogramas:
+
+| Linea | F1 | F2 | F3 | F4 | F5 | F6 |
+|-------|----|----|----|----|----|----|
+| 1     |
+| 2     | 
+
+* Programa hasta ahora: `21 00 00 3E 50 26 C0 36 F0 26 C8 36 5A 26 D0 36 A5 26 D8 36 1E 26 E0 36 0F 26 E8 36 0A 26 F0 36 05 26 F8 36 08 23 3D 20 DC 3E 50 26 C0 36 00 26 C8 36 00 26 D0 36 00 26 D8 36 00 26 E0 36 00 26 E8 36 00 26 F0 36 00 26 F8 36 00 23 3D 20 DC 06 08 21 A0 00 3E 09 26 C0 36 FF 26 C8 36 A5 26 D0 36 5A 26 D8 36 FF 23 3D 20 EC 26 C0 36 FF 26 C8 36 FF 26 D0 36 FF 26 D8 36 FF 23 05 20 D4 21 70 80 22 50 C0 21 D5 00 22 50 C8 21 77 08 22 50 D0 21 05 7F 22 50 D8 21 06 04 22 50 E0 21 70 80 22 50 E8 21 40 80 22 50 F0 21 60 60 22 50 F8 21 6F 00 3E 07 26 C0 36 23 26 C8 36 01 26 D0 36 00 26 D8 36 FF 26 E0 36 10 26 E8 36 00 26 F0 36 00 26 F8 36 01 23 26 C0 36 0C 26 C8 36 48 26 D0 36 49 26 D8 36 F0 26 E0 36 E8 26 E8 36 C0 26 F0 36 0C 26 F8 36 02 23 26 C0 36 23 26 C8 36 34 26 D0 36 71 26 D8 36 73 26 E0 36 70 26 E8 36 61 26 F0 36 30 26 F8 36 06 23 26 C0 36 AE 26 C8 36 E1 26 D0 36 F4 26 D8 36 F6 26 E0 36 F0 26 E8 36 BC 26 F0 36 E0 26 F8 36 03 23 26 C0 36 80 26 C8 36 50 26 D0 36 F5 26 D8 36 77 26 E0 36 F5 26 E8 36 74 26 F0 36 FF 26 F8 36 EF 23 26 C0 36 80 26 C8 36 EC 26 D0 36 D4 26 D8 36 EE 26 E0 36 FB 26 E8 36 F9 26 F0 36 FF 26 F8 36 3F 23 3D C2 B3 40 0E 1D 21 52 D8 3E FF 77 06 20 76 05 20 FC 3E 00 77 23 0D 20 F0`
+
 TODO
 
 # Resumen de instrucciones
@@ -2057,6 +2120,7 @@ TODO
 | LD (##%%),HL|  22 %% ##      | 3 bytes| Almacenar HL en las posiciones #### y #### + 1 |
 | LD H,**     |  26 **         | 2 bytes| Almacener un valor en H
 | LD (HL),**  |  36 **         | 2 bytes| Almacenar un valor en la dirección indicada por HL |
+| LD (HL),A   |  77            | 1 byte | Almacenar A en la direccion indicada por HL |
 | INC HL      |  23            | 1 byte | Incrementar el registro HL |
 | DEC A       |  3D            | 1 byte | Decrementar el acumulador A |
 | DEC H       |  25            | 1 byte | Decrementar el registro H |
