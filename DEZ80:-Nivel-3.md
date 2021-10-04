@@ -38,4 +38,6 @@ Introducción a todo lo que se va a ver en este segundo nivel
 
 [![Click to see the youtube video](http://img.youtube.com/vi/fSJuOnUr1AQ/0.jpg)](https://www.youtube.com/watch?v=fSJuOnUr1AQ&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=3)
 
+### Reto 1.1: Pintar píxeles en ensamblador
+
 
