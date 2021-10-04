@@ -63,6 +63,41 @@ jr $
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/reto-1-1-1.png)
 
+### Ejemplo: Relleno de la memoria de video
 
+Se rellena la memoria de vídeo con el valor 0xFF, que hace que se pongan todos los píxeles rojos
+
+```asm
+;; Rellenar toda la memoria de video
+
+org #4000
+run #4000
+
+ld hl, #C000  ;; Primera direccion de la memoria de video
+
+ld b,#45
+repetir2:
+
+ld a,#F0  ;; Contador: posiciones a rellenar
+repetir:
+
+  ;--- Pintar 4 pixeles ojos
+  ld (hl), #FF
+
+  inc hl ;-- Apuntar a la siguiente posicion
+  dec a  ;-- Decrementar contador
+
+  jr nz, repetir
+
+dec b
+jr nz, repetir2
+  
+;; Terminar (Bucle infinito)
+jr $
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/ejemplo-memory-fill.png)  
 
 
