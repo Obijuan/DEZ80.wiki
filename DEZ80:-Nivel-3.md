@@ -8,6 +8,7 @@
     * [Reto 1.1: Pintar píxeles en ensamblador](#reto-11-pintar-p%C3%ADxeles-en-ensamblador)  
     * [Ejemplo: Relleno de la memoria de vídeo](#ejemplo-relleno-de-la-memoria-de-video)  
     * [Reto 1.2: Vagoneta de 8x8](#reto-12-vagoneta-de-8x8)  
+    * [Reto 1.3: Rail](#reto-13-rail)  
 
 # Introducción
 
