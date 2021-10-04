@@ -4,7 +4,7 @@
 
 # Introducción
 
-* [Contenido del nivel 2](http://dez80.byterealms.com/nivel_2.html)  
+* [Contenido del nivel 3](http://dez80.byterealms.com/nivel_3.html)  
 
 # Nivel 3: Práctica
 
