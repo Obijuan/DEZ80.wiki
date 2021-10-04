@@ -18,3 +18,10 @@
 [![Click to see the youtube video](http://img.youtube.com/vi/Ev6wbQSZvGU/0.jpg)](https://www.youtube.com/watch?v=Ev6wbQSZvGU&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=1)
 
 Introducción a todo lo que se va a ver en este segundo nivel
+
+## Vídeo 3.P02: RETO: Ensambla con WinApe
+
+* [Vídeo 3.P02: RETO: Ensambla con WinApe](https://www.youtube.com/watch?v=Y1r3Njx-h5k&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=2)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/Y1r3Njx-h5k/0.jpg)](https://www.youtube.com/watch?v=Y1r3Njx-h5k&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=2)
+
