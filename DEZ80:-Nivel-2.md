@@ -2223,6 +2223,7 @@ JP #4000
 
 * **Resultado final**:
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-02/Video-2.P09/desafio.gif)  
 
 
 # Resumen de instrucciones
