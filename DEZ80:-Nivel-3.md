@@ -8,3 +8,12 @@
 
 # Nivel 3: Práctica
 
+* [Playlist con todos los vídeos de Prácticas del Nivel 3](https://www.youtube.com/playlist?list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc)
+
+## Vídeo 3.P01: Introducción al nivel 3
+
+* [Vídeo 3.P01: Introducción al nivel 3](https://www.youtube.com/watch?v=Ev6wbQSZvGU&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=1)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/Ev6wbQSZvGU/0.jpg)](https://www.youtube.com/watch?v=Ev6wbQSZvGU&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=1)
+
+Introducción a todo lo que se va a ver en este segundo nivel
