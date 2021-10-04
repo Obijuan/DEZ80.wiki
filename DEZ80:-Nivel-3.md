@@ -25,3 +25,14 @@ Introducción a todo lo que se va a ver en este segundo nivel
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Y1r3Njx-h5k/0.jpg)](https://www.youtube.com/watch?v=Y1r3Njx-h5k&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=2)
 
+* **Reto 1.1**: 4 primeros pixeles, en ensamblador
+* **Reto 1.2**: Vagoneta de 8x8 píxeles, en la línea 12 de caracteres. Se debe poder dibujar en cualquier parte de la fila
+* **Reto 1.3**: Crear rail. Tile de 4x4 píxeles. Bonus: Patrones
+
+## Vídeo 3.P03: EJEMPLO: Reto 1.1
+
+* [Vídeo 3.P03: EJEMPLO: Reto 1.1](https://www.youtube.com/watch?v=fSJuOnUr1AQ&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=3)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/fSJuOnUr1AQ/0.jpg)](https://www.youtube.com/watch?v=fSJuOnUr1AQ&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=3)
+
+
