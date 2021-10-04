@@ -101,4 +101,6 @@ jr $
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/ejemplo-memory-fill.png)  
 
+### Reto 1.2: Vagoneta de 8x8
+
 
