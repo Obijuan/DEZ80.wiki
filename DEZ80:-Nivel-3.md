@@ -182,3 +182,8 @@ jr $
 
 ### Reto 1.3: Rail
 
+* Esta es la baldosa (tile) para el rail
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/reto-1-3-1-sprites.png)
+
+
