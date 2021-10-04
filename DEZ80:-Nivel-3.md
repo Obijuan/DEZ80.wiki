@@ -5,6 +5,7 @@
   * [Video 3.P01: Introducción al nivel 3](#v%C3%ADdeo-3p01-introducci%C3%B3n-al-nivel-3)  
   * [Video 3.P02: Reto: Ensambla con WinApe](#v%C3%ADdeo-3p02-reto-ensambla-con-winape)  
   * [Video 3.P03: EJEMPLO: Reto 1.1](#v%C3%ADdeo-3p03-ejemplo-reto-11)  
+    * [Reto 1.1: Pintar píxeles en ensamblador](#reto-11-pintar-p%C3%ADxeles-en-ensamblador)  
 
 # Introducción
 
