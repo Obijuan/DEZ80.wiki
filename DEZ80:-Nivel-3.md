@@ -2,8 +2,8 @@
 
 * [Introducción](#introducci%C3%B3n) 
 * [Nivel 3: Práctica](#nivel-3-pr%C3%A1ctica)  
-* [Video-3.P01: Introducción al nivel 3](#v%C3%ADdeo-3p01-introducci%C3%B3n-al-nivel-3)  
-* [](https://github.com/Obijuan/DEZ80/wiki/DEZ80:-Nivel-3#v%C3%ADdeo-3p02-reto-ensambla-con-winape)
+  * [Video 3.P01: Introducción al nivel 3](#v%C3%ADdeo-3p01-introducci%C3%B3n-al-nivel-3)  
+  * [Video 3.P02: Reto: Ensambla con WinApe](#v%C3%ADdeo-3p02-reto-ensambla-con-winape)  
 
 # Introducción
 
