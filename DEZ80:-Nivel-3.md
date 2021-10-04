@@ -41,6 +41,6 @@ Introducción a todo lo que se va a ver en este segundo nivel
 
 ### Reto 1.1: Pintar píxeles en ensamblador
 
-* Pintar 4 píxeles rojos, en ensamblador
+* Pintar 4 píxeles rojos, en ensamblador. En la fila 1, posición 1
 
 
