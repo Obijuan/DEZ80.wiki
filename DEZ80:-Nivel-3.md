@@ -104,4 +104,6 @@ jr $
 
 ### Reto 1.2: Vagoneta de 8x8
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/reto-1-2-1-sprite.png)  
+
 
