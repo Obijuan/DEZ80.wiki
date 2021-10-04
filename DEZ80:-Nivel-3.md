@@ -43,4 +43,20 @@ Introducción a todo lo que se va a ver en este segundo nivel
 
 * Pintar 4 píxeles rojos, en ensamblador. En la fila 1, posición 1
 
+```asm
+; Reto 1.1: Pintar 4 pixeles rojos
+
+org #4000
+run #4000
+
+;; Al almacenar #FF en la memoria de video se 
+;; pintan 4 pixeles rojos
+;; La memoria de video comienza en #C000
+
+ld a, #FF
+ld (#C000), a
+
+;; Terminar (Bucle infinito)
+jr $
+```
 
