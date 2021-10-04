@@ -2,6 +2,7 @@
 
 * [Introducción](#introducci%C3%B3n) 
 * [Video-3.P01: Introducción al nivel 3](htt#v%C3%ADdeo-3p01-introducci%C3%B3n-al-nivel-3)  
+* [](https://github.com/Obijuan/DEZ80/wiki/DEZ80:-Nivel-3#v%C3%ADdeo-3p02-reto-ensambla-con-winape)
 
 # Introducción
 
