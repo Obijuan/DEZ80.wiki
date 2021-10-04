@@ -6,6 +6,7 @@
   * [Video 3.P02: Reto: Ensambla con WinApe](#v%C3%ADdeo-3p02-reto-ensambla-con-winape)  
   * [Video 3.P03: EJEMPLO: Reto 1.1](#v%C3%ADdeo-3p03-ejemplo-reto-11)  
     * [Reto 1.1: Pintar píxeles en ensamblador](#reto-11-pintar-p%C3%ADxeles-en-ensamblador)  
+    * [Ejemplo: Relleno de la memoria de vídeo](#ejemplo-relleno-de-la-memoria-de-video)  
 
 # Introducción
 
