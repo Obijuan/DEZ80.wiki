@@ -274,5 +274,10 @@ jr $
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/reto-1-3-2-rail.png)
 
+#### Bonus: Patrones
+
+* Dibujar el suelo con un patrón de tiles...
+
+
 
 
