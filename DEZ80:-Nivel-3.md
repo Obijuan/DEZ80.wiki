@@ -387,4 +387,11 @@ jr $
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/reto-1-3-3-bonus.png)
 
+## Vídeo 3.P04: PRACTICA: Animación de movimiento
+
+* [Vídeo 3.P04: PRACTICA: Animación de movimiento](https://www.youtube.com/watch?v=d4Fs2VPbINI&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=4)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/d4Fs2VPbINI/0.jpg)](https://www.youtube.com/watch?v=d4Fs2VPbINI&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=4)
+
+
 
