@@ -802,4 +802,10 @@ ret
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P06/dado.png)  
 
+## Video 3.P07: PRACTICA: Pulsaciones de teclado
+
+* [Vídeo 3.P07: PRÁCTICA: Pulsaciones de teclado](https://www.youtube.com/watch?v=oIPA9kGypsg&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=7)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/oIPA9kGypsg/0.jpg)](https://www.youtube.com/watch?v=oIPA9kGypsg&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=7)
+
 
