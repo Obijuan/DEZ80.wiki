@@ -862,3 +862,9 @@ dibujar_vagoneta:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P07/animacion-teclas.gif)
 
+## Video 3.P08: PRACTICA: Usando variables
+
+* [Vídeo 3.P08: PRÁCTICA: Usando variables](https://www.youtube.com/watch?v=0rb1wrKd4co&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=8)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/0rb1wrKd4co/0.jpg)](https://www.youtube.com/watch?v=0rb1wrKd4co&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=8)
+
