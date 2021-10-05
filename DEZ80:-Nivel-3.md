@@ -13,6 +13,7 @@
   * [Video 3.P04: PRACTICA: Animación de movimiento](#v%C3%ADdeo-3p04-practica-animaci%C3%B3n-de-movimiento)  
   * [Video 3.P05: RETO: Usa el teclado](#v%C3%ADdeo-3p05-reto-usa-el-teclado)  
   * [Video 3.P06: PRÁCTICA: Saltos condicionales (II)](#video-3p06-practica-saltos-condicionales-ii)  
+  * [Video 3.P07: PRACTICA: Pulsaciones de teclado](#video-3p07-practica-pulsaciones-de-teclado)  
 
 # Introducción
 
