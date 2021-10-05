@@ -469,6 +469,7 @@ jr $
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Ow1IEqSuyBM/0.jpg)](https://www.youtube.com/watch?v=Ow1IEqSuyBM)
 
-* **Reto 2.1**: Vagoneta se mueve si A=1. Se mueve hasta el centro y termina. Bonus: BuenaFrenada
-* **Reto 2.2**: 
-* **Reto 2.3**: 
+* **Reto 2.1**: Vagoneta se mueve si A=1. Se mueve hasta el centro y termina. **Bonus**: BuenaFrenada
+* **Reto 2.2**: Vagoneta parada. Al apretar ESPACIO se mueve a la derecha y se para. **Bonus**: SuperVeloz
+* **Reto 2.3**: R para resetear. Rutinas de dibujado. **Bonus**: TeclasVariables
+
