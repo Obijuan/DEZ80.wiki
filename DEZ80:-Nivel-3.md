@@ -468,3 +468,7 @@ jr $
 * [Vídeo 3.P05: RETO: Usa el teclado](https://www.youtube.com/watch?v=Ow1IEqSuyBM)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Ow1IEqSuyBM/0.jpg)](https://www.youtube.com/watch?v=Ow1IEqSuyBM)
+
+* **Reto 2.1**: Vagoneta se mueve si A=1. Se mueve hasta el centro y termina. Bonus: BuenaFrenada
+* **Reto 2.2**: 
+* **Reto 2.3**: 
