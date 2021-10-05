@@ -467,4 +467,4 @@ jr $
 
 * [Vídeo 3.P05: RETO: Usa el teclado](https://www.youtube.com/watch?v=Ow1IEqSuyBM&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=5)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/d4Fs2VPbINI/0.jpg)](https://www.youtube.com/watch?v=Ow1IEqSuyBM&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=5)
+[![Click to see the youtube video](http://img.youtube.com/vi/Ow1IEqSuyBM/0.jpg)](https://www.youtube.com/watch?v=Ow1IEqSuyBM&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=5)
