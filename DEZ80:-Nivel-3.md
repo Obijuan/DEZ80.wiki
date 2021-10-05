@@ -813,4 +813,52 @@ ret
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P07/teclado-codigos.png)  
 
+Al apretar la tecla de espacio se dibujan 4 píxeles rojos. Al soltarla se borran
+
+```asm
+org #4000
+
+run inicio
+
+inicio:
+
+   ;;  Comprobar si se pulsa espacio
+   ld a, 47
+   call #BB1E
+   jr nz, pulsada  ;  Si Z no activo (tecla pulsada), saltar a pulsada
+
+     ;; No pulsada
+     ;; Borrar la vagoneta
+     ld hl, #C000
+     call borrar_8x8   ;;  Dibuja un cuadrado 8x8 color fondo
+     jr continuar      ;;-- Continuar la ejecucion
+
+pulsada:
+   ;; Dibujar vagoneta
+   ld hl, #C000
+   call dibujar_vagoneta
+
+continuar:
+
+  jr inicio
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;  Borrar los pixeles
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+borrar_8x8:
+  ld (hl), 00
+  ret
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; Dibujar los pixeles
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+dibujar_vagoneta:
+  ld (hl), #FF
+  ret
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P07/animacion-teclas.gif)
 
