@@ -11,6 +11,7 @@
     * [Reto 1.3: Rail](#reto-13-rail)  
       * [Bonus patrones](#bonus-patrones)  
   * [Video 3.P04: PRACTICA: Animación de movimiento](#v%C3%ADdeo-3p04-practica-animaci%C3%B3n-de-movimiento)  
+  * [Video 3.P05: RETO: Usa el teclado](#v%C3%ADdeo-3p05-reto-usa-el-teclado)  
 
 # Introducción
 
