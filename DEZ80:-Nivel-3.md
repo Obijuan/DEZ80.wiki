@@ -462,4 +462,8 @@ jr $
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P04/animacion-pelota.gif)  
 
+## Vídeo 3.P05: RETO: Usa el teclado
 
+* [Vídeo 3.P05: RETO: Usa el teclado](https://www.youtube.com/watch?v=Ow1IEqSuyBM&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=5)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/d4Fs2VPbINI/0.jpg)](https://www.youtube.com/watch?v=Ow1IEqSuyBM&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=5)
