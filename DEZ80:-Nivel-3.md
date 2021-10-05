@@ -66,7 +66,7 @@ jr $
 ```
 * **Resultado**:
 
-![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/reto-1-1-1.png)
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P03/reto-1-1-1.png)
 
 ### Ejemplo: Relleno de la memoria de video
 
@@ -103,13 +103,13 @@ jr $
 
 * **Resultado**:
 
-![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/ejemplo-memory-fill.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P03/ejemplo-memory-fill.png)  
 
 ### Reto 1.2: Vagoneta de 8x8
 
 * Este es el sprite a hacer:
 
-![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/reto-1-2-1-sprite.png)  
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P03/reto-1-2-1-sprite.png)  
 
 
 ```asm
@@ -180,13 +180,13 @@ jr $
 
 * **Resultado**:
 
-![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/reto-1-2-2-vagoneta.png)
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P03/reto-1-2-2-vagoneta.png)
 
 ### Reto 1.3: Rail
 
 * Esta es la baldosa (tile) para el rail
 
-![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/reto-1-3-1-sprites.png)
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P03/reto-1-3-1-sprites.png)
 
 ```asm
 ;; Reto 1.3: Suelo de tiles  
@@ -274,7 +274,7 @@ jr $
 
 * **Resultado**: 
 
-![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/reto-1-3-2-rail.png)
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P03/reto-1-3-2-rail.png)
 
 #### Bonus: Patrones
 
@@ -386,7 +386,7 @@ jr nz, patron
 jr $
 ```
 
-![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/reto-1-3-3-bonus.png)
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P03/reto-1-3-3-bonus.png)
 
 ## Vídeo 3.P04: PRACTICA: Animación de movimiento
 
