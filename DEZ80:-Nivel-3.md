@@ -394,5 +394,9 @@ jr $
 
 [![Click to see the youtube video](http://img.youtube.com/vi/d4Fs2VPbINI/0.jpg)](https://www.youtube.com/watch?v=d4Fs2VPbINI&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=4)
 
+* Sprite de la bola:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P04/sprite-bola.png)
+
 
 
