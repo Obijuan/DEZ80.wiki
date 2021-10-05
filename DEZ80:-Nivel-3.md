@@ -809,4 +809,8 @@ ret
 
 [![Click to see the youtube video](http://img.youtube.com/vi/oIPA9kGypsg/0.jpg)](https://www.youtube.com/watch?v=oIPA9kGypsg&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=7)
 
+* **Códigos de las teclas**
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P07/teclado-codigos.png)  
+
 
