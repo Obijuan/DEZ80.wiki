@@ -474,7 +474,7 @@ jr $
 * **Reto 2.2**: Vagoneta parada. Al apretar ESPACIO se mueve a la derecha y se para. **Bonus**: SuperVeloz
 * **Reto 2.3**: R para resetear. Rutinas de dibujado. **Bonus**: TeclasVariables
 
-## Vídeo 3.P06: PRÁCTICA: Saltos condicionales (II)
+## Video 3.P06: PRACTICA: Saltos condicionales (II)
 
 * [Vídeo 3.P06: PRÁCTICA: Saltos condicionales (II)](https://www.youtube.com/watch?v=Go7JDJLgnuo&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=7)
 
