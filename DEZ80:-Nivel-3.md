@@ -916,15 +916,86 @@ jr $
 
 * La animación comienza cuando se aprieta la tecla de Espacio
 
-* Programa final: Todo
+* Programa final: [reto-2.2.asm](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-2-2.asm)
+
+Para eliminar las caminonetas que quedan de la última ejecución, y no tener que estar dando al reset, he creado la rutina **borrar_vagonetas**
+
+* Rutina: **borrar_vagonetas**:
+
+```asm
+;;=====================================
+;; Borrar vagonetas. Pintar una linea de 8x8 pixeles de fondo
+;; sobre el rail para eliminar vagonetas anteriores
+;;
+;; MODIFICA:
+;;   hl,A
+;;=====================================
+borrar_vagonetas:
+  ld hl, #C410
+
+  ;;-- En la linea hay 40 caracteres
+  ld a, 40
+  borrar_next:
+
+    ;;-- Borrar la posicion actual
+    call borrar_sprite_8x8:
+
+    ;;-- Incrementar hl en 2 para apuntar al siguiente sprinte
+    inc hl
+    inc hl
+
+    dec a
+    jr nz, borrar_next
+
+  ret
+```
 
 * Programa principal: **main**:
 
 ```asm
+main:
+
+  ;; Borrar vagonetas: Eliminar vagonetas de la ejecucion anterior
+  call borrar_vagonetas
+
+  ;; Dibujar el suelo
+  call dibujar_suelo
+
+  ;; Dibujar vagoneta en posicion inicial
+  ld hl, #C410
+  call dibujar_vagoneta
+
+   ;;-- Guardar posicion actual de la vagoneta
+   push hl
+
+  comprobar_teclado:
+
+    ;;  Comprobar si se pulsa espacio
+     ld a, 47
+     call #BB1E
+     jr nz, espacio_pulsado  ;  Si Z no activo (tecla pulsada), saltar a pulsada
+
+  ;;-- Tecla no pulsada. Repetir
+  jr comprobar_teclado
+
+  ;;-- Espacio pulsado! Animar vagoneta
+  espacio_pulsado:
+
+   ;;-- Recuperar posicion inicial de la vagoneta
+   pop hl
+
+    ;;--  Animar vagoneta!
+    call animar_vagoneta
+
+parar:
+
+;; Terminar (bucle infinito)
+jr $
 ```
 
+* **Resultado**: Ahora la vagoneta sólo se mueve al apretar la tecla espacio
 
-TODO
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-2-2-1.gif)
 
 ### Reto 2.3: Vagoneta (II)
 
