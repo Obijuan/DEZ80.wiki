@@ -998,6 +998,12 @@ jr $
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-2-2-1.gif)
 
+#### Bonus: SuperVeloz
+
+* En vez de empezar con el espacio, se comienza con las teclas 1-5. La 1 es la velocidad lenta y la 5 la rápida
+
+TODO
+
 ### Reto 2.3: Vagoneta (II)
 
 TODO
