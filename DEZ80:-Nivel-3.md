@@ -764,12 +764,117 @@ dibujar_tile_suelo:
 * Cuando la vagoneta alcance una determinada posición, deberá ir frenando hasta alcanzar la posición final
 
 * Algoritmo:
-  * Rutina de animación normal hasta la posicion 0x50-x (en vez de hasta 0x50)
+  * Rutina de animación normal hasta la posicion 0x28-x (en vez de hasta 0x28)
   * Otra rutina de animación con frenada,en la que en cada pasada del bucle se incrementa el retardo (Se realiza x veces)
 
-* Rutina: animacion_vagoneta2:
+* **Programa completo**: [reto-2-1-BuenaFrenada.asm](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-2-1-BuenaFrenada.asm)
+
+* Rutina: **wait**:
+```asm
+;;-------------------------------------------------------------
+;; Rutina de pausa
+;;
+;; ENTRADAS:
+;;   B: Unidades a pausar (1 unidad = 3.3ms aprox)
+;;
+;; MODIFICA
+;;  -
+;;-------------------------------------------------------------
+wait:
+
+  halt
+  dec b
+  jr nz, wait
+
+  ret
+```
+
+* Rutina: **animacion_vagoneta2**: Anima la vagoneta desde el extremo izquierdo hasta la posición 29 (0x1D)
 
 ```asm
+;;-------------------------------------------------------------
+;; Animar la vagoneta
+;;
+;; ENTRADAS:
+;;   HL: Posicion inicial (donde esta la vagoneta)
+;;
+;; MODIFICA
+;;  B, A
+;;-------------------------------------------------------------
+animar_vagoneta2:
+
+  ;;-- Contador de repeticiones
+  ld a, #1D
+
+  ;;-- Bucle de animacion
+  next_pos:
+
+    ;;-- Borrar la vagoneta
+    call borrar_sprite_8x8
+
+    ;;-- Incrementar la posicion
+    inc hl
+
+    ;;-- Dibujar la vagoneta en la nueva posicion
+    call dibujar_vagoneta
+
+    ;;-- Esperar
+    ld b, #8
+    call wait
+
+    ;;-- Una posicion menos
+    dec a
+    jr nz, next_pos
+
+    ;;-- Vagoneta ha finalizado el recorrido
+  ret
+```
+
+* Rutina: **animar_vagoneta_freno**:
+
+```asm
+;;------------------------------------------------------------------
+;; Animar la vagoneta con frenada
+;;
+;; ENTRADAS:
+;;  HL: Posicion actual
+;;
+;; MODIFICA
+;;  A,B
+;;--------------------------------------------------------------------
+animar_vagoneta_freno:
+
+  ld a, #B  ;;-- Posiciones a avanzar con frenada
+  ld c,#8   ;;-- Retardo inicial
+
+  ;;-- Bucle de animacion
+  next_pos_freno:
+    
+  ;;-- Borrar la vagoneta
+    call borrar_sprite_8x8
+
+    ;;-- Incrementar la posicion
+    inc hl
+
+    ;;-- Dibujar la vagoneta en la nueva posicion
+    call dibujar_vagoneta
+
+    ;;-- Ahora el retardo es variable
+    ;;-- Se va incrementando
+    ld b,c
+    call wait
+
+    inc c
+    inc c
+    inc c
+    inc c
+    inc c
+
+    ;;-- Una posicion menos
+    dec a
+    jr nz, next_pos_freno
+
+  ret
 ```
 
 
