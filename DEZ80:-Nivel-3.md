@@ -1003,7 +1003,104 @@ jr $
 
 * En vez de empezar con el espacio, se comienza con las teclas 1-5. La 1 es la velocidad lenta y la 5 la rápida
 
-TODO
+He modificado la rutina **animar_vagoneta** para que adminta como parámetro el registro C, que contiene la pausa a realizar en el bucle de animación, controlando así la velocidad
+
+* El programa completo está aquí:  [reto-2-2-superveloz.asm](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-2-2-superveloz.asm)
+
+* Programa principal:
+
+```asm
+main:
+
+  ;; Borrar vagonetas: Eliminar vagonetas de la ejecucion anterior
+  call borrar_vagonetas
+
+  ;; Dibujar el suelo
+  call dibujar_suelo
+
+  ;; Dibujar vagoneta en posicion inicial
+  ld hl, #C410
+  call dibujar_vagoneta
+
+   ;;-- Guardar posicion actual de la vagoneta
+   push hl
+
+  comprobar_teclado:
+
+    ;;  Comprobar si se pulsa tecla 1
+     ld a, 64
+     call #BB1E
+     jr nz, tecla_1_pulsada  ;; Tecla 1 : Velocidad lenta
+
+    ;;-- Tecla 2?
+    ld a, 65
+    call #BB1E
+    jr nz, tecla_2_pulsada
+
+    ;;-- Tecla 3??
+    ld a,57
+    call #BB1E
+    jr nz, tecla_3_pulsada
+
+    ;;-- Tecla 4??
+    ld a,56
+    call #BB1E
+    jr nz, tecla_4_pulsada   
+
+    ;;-- Tecla 4??
+    ld a,49
+    call #BB1E
+    jr nz, tecla_4_pulsada
+   
+    ;;-- Tecla 5??
+    ld a,48
+    call #BB1E
+    jr nz, tecla_5_pulsada 
+
+
+  ;;-- Tecla no pulsada. Repetir
+  jr comprobar_teclado
+
+  ;;-- Tecla 1: Velocidad lenta
+tecla_1_pulsada:
+  ld c,#40    ;;-- Establecer pausa
+  jr animar   
+
+tecla_2_pulsada:
+  ld c, #30
+  jr animar
+
+tecla_3_pulsada:
+  ld c, #20
+  jr animar
+
+tecla_4_pulsada:
+  ld c, #10
+  jr animar
+
+tecla_5_pulsada:
+  ld c, #6
+
+animar:   
+   ;;-- Recuperar posicion inicial de la vagoneta
+   pop hl
+
+    ;;--  Animar vagoneta!
+    call animar_vagoneta
+
+parar:
+
+;; Terminar (bucle infinito)
+jr $
+```
+
+* Resultado final, cuando se aprieta la **tecla 1** (lento):
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-2-2-2.gif)
+
+* Resultado final, cuando se aplieta la **tecla 5** (rápido):
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-2-2-3.gif)
 
 ### Reto 2.3: Vagoneta (II)
 
