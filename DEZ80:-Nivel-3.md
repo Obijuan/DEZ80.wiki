@@ -1630,6 +1630,14 @@ dibujar_vagoneta:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/sn3n5V9rp4k/0.jpg)](https://www.youtube.com/watch?v=sn3n5V9rp4k&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=9)
 
+* Reto 3.1: Barril 4x8 al final
+* Reto 3.2
+* Reto 3.3
+* Reto 3.4
+
+### Reto 3.1: Barril 4x8
+
+
 TODO
 
 
