@@ -15,6 +15,7 @@
     * [Reto 2.1: Vagoneta (I)](#reto-21-vagoneta-i)  
       * [Bonus: BuenaFrenada](#bonus-buenafrenada)  
     * [Reto 2.2: Vagoneta y Teclas](#reto-22-vagoneta-y-teclas)  
+    * [Reto 2.3: Vagoneta (II)](#reto-23-vagoneta-ii)  
   * [Video 3.P06: PRÁCTICA: Saltos condicionales (II)](#video-3p06-practica-saltos-condicionales-ii)  
   * [Video 3.P07: PRACTICA: Pulsaciones de teclado](#video-3p07-practica-pulsaciones-de-teclado)  
   * [Video 3.P08: PRACTICA: Usando variables](#video-3p08-practica-usando-variables)  
