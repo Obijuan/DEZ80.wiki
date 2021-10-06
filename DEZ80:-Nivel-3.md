@@ -1638,6 +1638,15 @@ dibujar_vagoneta:
 
 ### Reto 3.1: Barril 4x8
 
+* Sprite del Barril:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P09/sprite-barril.png)
+
+* **Rutina**: dibujar_barril
+
+```asm
+
+```
 
 TODO
 
