@@ -761,6 +761,18 @@ dibujar_tile_suelo:
 
 #### Bonus: BuenaFrenada
 
+* Cuando la vagoneta alcance una determinada posición, deberá ir frenando hasta alcanzar la posición final
+
+* Algoritmo:
+  * Rutina de animación normal hasta la posicion 0x50-x (en vez de hasta 0x50)
+  * Otra rutina de animación con frenada,en la que en cada pasada del bucle se incrementa el retardo (Se realiza x veces)
+
+* Rutina: animacion_vagoneta2:
+
+```asm
+```
+
+
 TODO
 
 ### Reto 2.2: Vagoneta y teclas
