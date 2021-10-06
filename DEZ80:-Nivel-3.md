@@ -1631,7 +1631,7 @@ dibujar_vagoneta:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/sn3n5V9rp4k/0.jpg)](https://www.youtube.com/watch?v=sn3n5V9rp4k&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=9)
 
-* Reto 3.1: Barril 4x8 al final
+* Reto 3.1: Barril 4x8 al final. Bonus: Posición variable
 * Reto 3.2
 * Reto 3.3
 * Reto 3.4
@@ -1645,8 +1645,126 @@ dibujar_vagoneta:
 * **Rutina**: dibujar_barril
 
 ```asm
+;;========================================
+;; Dibujar barril
+;;
+;; ENTRADA:
+;;   HL: Posicion del barril en memoria de video
+;;
+;; MODIFICA:
+;;
+;;========================================
+dibujar_barril:
 
+   ;;-- Fila 1
+  ld (hl), #99
+
+  ;;-- Fila 2
+  ld h,#CC
+  ld (hl),#6F
+  
+  ;;-- Fila 3
+  ld h, #D4
+  ld (hl), #9F  
+
+  ;;-- Fila 4
+  ld h, #DC
+  ld (hl), #FF  
+
+  ;;-- Fila 5
+  ld h, #E4
+  ld (hl), #6F
+
+  ;;-- Fila 6
+  ld h, #EC
+  ld (hl), #9F  
+
+  ;;-- Fila 7
+  ld h, #F4 
+  ld (hl), #F6
+  
+  ;;-- Fila 8
+  ld h, #FC
+  ld (hl), #60
+
+  ;;-- Establecer la posicion de partida en HL
+  ld h, #C4   
+  ret
 ```
+
+* **Programa principal**:
+
+```asm
+;;==============================
+;; VARIABLES
+;;==============================
+tecla_start:
+  db 47   ;;-- 47:Spacio
+
+tecla_reset:
+  db 50  ;;-- 50: Tecla R
+
+vagoneta_home:
+  dw #C410
+
+barril_home:
+  dw #C43A
+
+main:
+
+  ;; Borrar vagonetas: Eliminar vagonetas de la ejecucion anterior
+  call borrar_vagonetas
+
+  ;; Dibujar el suelo
+  call dibujar_suelo
+
+  ;; Dibujar vagoneta en posicion inicial
+  ld hl, (vagoneta_home)
+  call dibujar_vagoneta
+
+  ;; Dibujar el barril
+  ld hl, (barril_home)
+  call dibujar_barril
+
+  comprobar_teclado:
+
+    ;;  Comprobar si se pulsa espacio
+     ld a, (tecla_start)
+     call #BB1E
+     jr nz, espacio_pulsado  ;  Si Z no activo (tecla pulsada), saltar a pulsada
+
+  ;;-- Tecla no pulsada. Repetir
+  jr comprobar_teclado
+
+  ;;-- Espacio pulsado! Animar vagoneta
+  espacio_pulsado:
+
+   ;;-- Recuperar posicion inicial de la vagoneta
+   ld hl, (vagoneta_home)
+
+    ;;--  Animar vagoneta!
+    call animar_vagoneta
+
+parar:
+
+  ;; Comprobar el teclado
+  ld a, (tecla_reset)
+  call #BB1E
+  jr nz, tecla_r_pulsada
+
+  ;;-- Esperar a que se pulse tecla R
+  jr parar
+
+  tecla_r_pulsada:
+    jr main
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P09/reto-3-1-1.gif)  
+
+
+
 
 TODO
 
