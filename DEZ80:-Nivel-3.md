@@ -758,6 +758,10 @@ dibujar_tile_suelo:
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-2-1-2.gif)
 
 
+#### Bonus: BuenaFrenada
+
+TODO
+
 ### Reto 2.2: Vagoneta y teclas
 
 TODO
