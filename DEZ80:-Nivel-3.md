@@ -1623,3 +1623,12 @@ dibujar_vagoneta:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/0rb1wrKd4co/0.jpg)](https://www.youtube.com/watch?v=0rb1wrKd4co&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=8)
 
+## Video 3.P09: RETO: Primer minijuego
+
+* [Vídeo 3.P09: RETO: Primer minijuego](https://www.youtube.com/watch?v=sn3n5V9rp4k&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=9)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/sn3n5V9rp4k/0.jpg)](https://www.youtube.com/watch?v=sn3n5V9rp4k&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=9)
+
+TODO
+
+
