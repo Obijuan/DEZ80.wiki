@@ -1164,6 +1164,8 @@ parar:
 
 #### Bonus: TeclasVariables
 
+* Las teclas para mover la vagoneta y reiniciarla se deben poder redefinir en unas variables, de forma que cambiando su valor se eligen otras teclas
+
 TODO
 
 ## Video 3.P06: PRACTICA: Saltos condicionales (II)
