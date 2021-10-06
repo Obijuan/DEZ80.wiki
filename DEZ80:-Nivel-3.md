@@ -22,6 +22,7 @@
   * [Video 3.P07: PRACTICA: Pulsaciones de teclado](#video-3p07-practica-pulsaciones-de-teclado)  
   * [Video 3.P08: PRACTICA: Usando variables](#video-3p08-practica-usando-variables)  
   * [Video 3.P09: RETO: Primer minijuego](#video-3p09-reto-primer-minijuego)  
+    * [Reto 3.1: Barril 4x8](#reto-31-barril-4x8)  
 
 # Introducción
 
