@@ -1098,7 +1098,7 @@ jr $
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-2-2-2.gif)
 
-* Resultado final, cuando se aplieta la **tecla 5** (rápido):
+* Resultado final, cuando se aprieta la **tecla 5** (rápido):
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-2-2-3.gif)
 
@@ -1106,7 +1106,60 @@ jr $
 
 Igual que reto 2.2, pero ahora cuando la vagoneta llega al final y se para, se vuelve a comenzar si se pulsa la **tecla R** (de reset)
 
-TODO
+* **Programa principal**:
+
+```asm
+main:
+
+  ;; Borrar vagonetas: Eliminar vagonetas de la ejecucion anterior
+  call borrar_vagonetas
+
+  ;; Dibujar el suelo
+  call dibujar_suelo
+
+  ;; Dibujar vagoneta en posicion inicial
+  ld hl, #C410
+  call dibujar_vagoneta
+
+   ;;-- Guardar posicion actual de la vagoneta
+   push hl
+
+  comprobar_teclado:
+
+    ;;  Comprobar si se pulsa espacio
+     ld a, 47
+     call #BB1E
+     jr nz, espacio_pulsado  ;  Si Z no activo (tecla pulsada), saltar a pulsada
+
+  ;;-- Tecla no pulsada. Repetir
+  jr comprobar_teclado
+
+  ;;-- Espacio pulsado! Animar vagoneta
+  espacio_pulsado:
+
+   ;;-- Recuperar posicion inicial de la vagoneta
+   pop hl
+
+    ;;--  Animar vagoneta!
+    call animar_vagoneta
+
+parar:
+
+  ;; Comprobar el teclado
+  ld a, 50
+  call #BB1E
+  jr nz, tecla_r_pulsada
+
+  ;;-- Esperar a que se pulse tecla R
+  jr parar
+
+  tecla_r_pulsada:
+    jr main
+``` 
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-2-3-1.gif)
 
 ## Video 3.P06: PRACTICA: Saltos condicionales (II)
 
