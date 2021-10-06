@@ -1166,7 +1166,69 @@ parar:
 
 * Las teclas para mover la vagoneta y reiniciarla se deben poder redefinir en unas variables, de forma que cambiando su valor se eligen otras teclas
 
-TODO
+* **Programa principal**:
+
+```asm
+org #4000
+run main
+
+
+;;==============================
+;; VARIABLES
+;;==============================
+tecla_start:
+  db 18   ;;-- 47:Spacio
+
+tecla_reset:
+  db 79  ;;-- 50: Tecla R
+
+main:
+
+  ;; Borrar vagonetas: Eliminar vagonetas de la ejecucion anterior
+  call borrar_vagonetas
+
+  ;; Dibujar el suelo
+  call dibujar_suelo
+
+  ;; Dibujar vagoneta en posicion inicial
+  ld hl, #C410
+  call dibujar_vagoneta
+
+   ;;-- Guardar posicion actual de la vagoneta
+   push hl
+
+  comprobar_teclado:
+
+    ;;  Comprobar si se pulsa espacio
+     ld a, (tecla_start)
+     call #BB1E
+     jr nz, espacio_pulsado  ;  Si Z no activo (tecla pulsada), saltar a pulsada
+
+  ;;-- Tecla no pulsada. Repetir
+  jr comprobar_teclado
+
+  ;;-- Espacio pulsado! Animar vagoneta
+  espacio_pulsado:
+
+   ;;-- Recuperar posicion inicial de la vagoneta
+   pop hl
+
+    ;;--  Animar vagoneta!
+    call animar_vagoneta
+
+parar:
+
+  ;; Comprobar el teclado
+  ld a, (tecla_reset)
+  call #BB1E
+  jr nz, tecla_r_pulsada
+
+  ;;-- Esperar a que se pulse tecla R
+  jr parar
+
+  tecla_r_pulsada:
+    jr main
+```
 
 ## Video 3.P06: PRACTICA: Saltos condicionales (II)
 
