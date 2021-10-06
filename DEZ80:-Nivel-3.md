@@ -877,8 +877,39 @@ animar_vagoneta_freno:
   ret
 ```
 
+* Programa principal: **main**:
 
-TODO
+```asm
+inicio:
+
+;; Dibujar el suelo
+call dibujar_suelo
+
+;; Dibujar vagoneta en posicion inicial
+ld hl, #C410
+call dibujar_vagoneta
+
+;; Asignar un valor a A
+ld a, 1  ;;  1=Se mueve. 0=Se queda parada
+
+
+;;-- Comprobar el valor de A
+dec a
+jr nz, parar   ; Si A-1 !=0, terminar (vagoneta parada)
+
+;;-- A vale 1. Animar vagoneta!
+call animar_vagoneta2
+call animar_vagoneta_freno
+
+parar:
+
+;; Terminar (bucle infinito)
+jr $
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-2-1-3.gif)
 
 ### Reto 2.2: Vagoneta y teclas
 
