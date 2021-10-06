@@ -1104,6 +1104,8 @@ jr $
 
 ### Reto 2.3: Vagoneta (II)
 
+Igual que reto 2.2, pero ahora cuando la vagoneta llega al final y se para, se vuelve a comenzar si se pulsa la **tecla R** (de reset)
+
 TODO
 
 ## Video 3.P06: PRACTICA: Saltos condicionales (II)
