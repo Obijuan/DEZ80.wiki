@@ -21,6 +21,7 @@
   * [Video 3.P06: PRÁCTICA: Saltos condicionales (II)](#video-3p06-practica-saltos-condicionales-ii)  
   * [Video 3.P07: PRACTICA: Pulsaciones de teclado](#video-3p07-practica-pulsaciones-de-teclado)  
   * [Video 3.P08: PRACTICA: Usando variables](#video-3p08-practica-usando-variables)  
+  * [Video 3.P09: RETO: Primer minijuego](#video-3p09-reto-primer-minijuego)  
 
 # Introducción
 
