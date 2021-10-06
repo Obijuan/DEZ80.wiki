@@ -914,6 +914,16 @@ jr $
 
 ### Reto 2.2: Vagoneta y teclas
 
+* La animación comienza cuando se aprieta la tecla de Espacio
+
+* Programa final: Todo
+
+* Programa principal: **main**:
+
+```asm
+```
+
+
 TODO
 
 ### Reto 2.3: Vagoneta (II)
