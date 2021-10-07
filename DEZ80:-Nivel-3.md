@@ -24,6 +24,7 @@
   * [Video 3.P09: RETO: Primer minijuego](#video-3p09-reto-primer-minijuego)  
     * [Reto 3.1: Barril 4x8](#reto-31-barril-4x8)  
       * [Bonus: PosicionVariable](#bonus-posicionvariable)  
+    * [Reto 3.2: Barriles hasta el final]()
 
 # Introducción
 
