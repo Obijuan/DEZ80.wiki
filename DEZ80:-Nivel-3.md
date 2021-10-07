@@ -1763,9 +1763,12 @@ parar:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P09/reto-3-1-1.gif)  
 
+#### Bonus: PosicionVariable
+
+* **Resultado**: Barril colocado en posición 0x30
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-3-1-posicionvariable-1.gif)
 
 
-
-TODO
 
 
