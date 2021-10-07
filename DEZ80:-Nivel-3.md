@@ -2036,6 +2036,144 @@ parar:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-3-4-1.png)
 
+Desde el programa principal se llama a la rutina **animacion_explosion**:
+
+* **Programa principal**
+
+```asm
+;;========
+;; MAIN
+;;========
+main:
+
+  ;; Borrar vagonetas: Eliminar vagonetas de la ejecucion anterior
+  call borrar_vagonetas
+
+  ;; Dibujar el suelo
+  call dibujar_suelo
+
+  ;; Dibujar vagoneta en posicion inicial
+  ld hl, (vagoneta_home)
+  call dibujar_vagoneta
+
+  ;;-- Dibujar los barriles
+  call dibujar_barriles
+
+  ;;-- Inicializar variables
+  ld a,#28
+  ld (pos_vagoneta), a  ;;-- Posicion inicial vagoneta
+  ld hl, (vagoneta_home)
+  ld (pos_vagoneta_video), hl ;;-- Posicion vagoneta en memoria video
+
+  ;;-- Espera incial
+  ld b, #80
+  call wait
+
+ 
+  ;;--  Animar vagoneta!
+
+  ;;-- Bucle de animacion
+  next_pos:
+
+    ;;-- Recuperar posicion de la vagoneta
+    ld hl, (pos_vagoneta_video)
+
+    ;;-- Borrar la vagoneta
+    call borrar_sprite_8x8
+
+    ;;-- Incrementar la posicion
+    inc hl
+
+    ;;-- Dibujar la vagoneta en la nueva posicion
+    call dibujar_vagoneta
+
+    ;;-- Guardar la posicion de la vagoneta
+    ld (pos_vagoneta_video), hl
+
+    ;;-- Esperar
+    ld b, #6
+    call wait
+
+    ;;-- Comprobar el teclado
+     ld a, (tecla_start)
+     call #BB1E
+     jr nz, espacio_pulsado  ;  Si Z no activo (tecla pulsada), saltar a pulsada
+
+    ;;-- Una posicion menos
+    ld a, (pos_vagoneta)
+    dec a
+    ld (pos_vagoneta),a
+    
+    jr nz, next_pos
+
+    ;;-- Recuperar posicion de la vagoneta
+    ld hl, (pos_vagoneta_video)
+
+    ;;-- Borrar la vagoneta
+    call borrar_sprite_8x8
+
+    inc hl
+
+    ;;-- Vagoneta ha finalizado el recorrido (HAS PERDIDO!!!!)
+    call animacion_explosion
+
+  ;;-- Espacio pulsado! Animar vagoneta
+  espacio_pulsado:
+
+parar:
+
+  ;; Comprobar el teclado
+  ld a, (tecla_reset)
+  call #BB1E
+  jr nz, tecla_r_pulsada
+
+  ;;-- Esperar a que se pulse tecla R
+  jr parar
+
+  tecla_r_pulsada:
+    jr main
+```
+
+En esta rutina se hace la animación de la explosión. Rutina: **animacion_explosion**:
+
+```asm
+;;========================================
+;; Animacion explosion
+;;
+;; ENTRADAS:
+;;   HL: posicion memoria video donde dibujar
+;;
+;; MODIFICA:
+;;
+;;========================================
+animacion_explosion:
+  
+  ;;-- Fotograma 1
+  call dibujar_explosion_1
+
+  ld b,#20
+  call wait
+
+  ;;-- Fotograma 2
+  call dibujar_explosion_2
+
+  ld b,#20
+  call wait
+
+  ;;-- Fotograma 3
+  call dibujar_explosion_3
+
+  ld b,#20
+  call wait
+
+  ;;-- Fotograma 4 (Blanco)
+  call borrar_sprite_8x8
+
+  ret
+```
+
+Esta rutina a su vez llama a las rutinas dibujar_explosion_1, 2 y 3 para dibujar los fotogramas de la explosión
+
 * **Resultado**:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-3-4-1.gif)  
