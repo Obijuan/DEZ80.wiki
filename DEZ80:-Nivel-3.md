@@ -2488,6 +2488,10 @@ mover_izquierda_ok:
 
 * Si la vagoneta está en la izquierda y la tecla O está pulsada, se debe reproducir alguna animación para indicar que no puede seguir
 
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P10/reto-4-3-2-impactante.gif)
+
 ### Reto 4.4: Colisión con barriles
 
 
