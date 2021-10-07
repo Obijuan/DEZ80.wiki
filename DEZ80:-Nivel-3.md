@@ -33,6 +33,7 @@
        * [Bonus: Paramétrico](#bonus-param%C3%A9trico)    
     * [Reto 4.3: Colisión lado izquierdo](#reto-43-colisi%C3%B3n-lado-izquierdo)  
       * [Bonus: Impactante](#bonus-impactante)  
+    * [Reto 4.4: Colisión con barriles](#reto-44-colisi%C3%B3n-con-barriles)
 
 # Introducción
 
