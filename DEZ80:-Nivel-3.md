@@ -2401,6 +2401,12 @@ leer_teclas_fin:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P10/reto-4-2-1.gif)
 
+#### Bonus: Paramétrico
+
+Unificar las dos rutinas de movimiento de la vagoneta en una única rutina que reciba como parámetro de entrada el incremento de la posición: +1 (ir a la derecha) y -1 (ir a la izquierda)
+
+
+
 ### Reto 4.3: Colisión lado izquierdo
 
 ### Reto 4.4: Colisión con barriles
