@@ -2186,3 +2186,19 @@ Esta rutina a su vez llama a las rutinas dibujar_explosion_1, 2 y 3 para dibujar
 
 [![Click to see the youtube video](http://img.youtube.com/vi/3SWH7QT0fv0/0.jpg)](https://www.youtube.com/watch?v=3SWH7QT0fv0&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=10)
 
+* Reto 4.1: Mover a la derecha. Rutina mover
+* Reto 4.2: Mover a la izquierda. Rutina Teclado
+* Reto 4.3: Colisión lado izquierdo
+* Reto 4.4: Colision con barriles
+
+### Reto 4.1: Mover a la derecha
+
+* Mientras P esté pulsada, la vagoneta se mueve a la derecha. Al soltar la tecla se para. Rutina de mover que se invoca al pulsar la tecla. Mover con la tecla P
+
+### Reto 4.2: Mover a la izquierda
+
+### Reto 4.3: Colisión lado izquierdo
+
+### Reto 4.4: Colisión con barriles
+
+
