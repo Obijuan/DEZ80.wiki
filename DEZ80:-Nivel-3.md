@@ -2195,6 +2195,10 @@ Esta rutina a su vez llama a las rutinas dibujar_explosion_1, 2 y 3 para dibujar
 
 * Mientras P esté pulsada, la vagoneta se mueve a la derecha. Al soltar la tecla se para. Rutina de mover que se invoca al pulsar la tecla. Mover con la tecla P
 
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P10/reto-4-1-1.gif)
+
 ### Reto 4.2: Mover a la izquierda
 
 ### Reto 4.3: Colisión lado izquierdo
