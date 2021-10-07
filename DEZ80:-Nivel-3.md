@@ -32,6 +32,7 @@
     * [Reto 4.2: Mover a la izquierda](#reto-42-mover-a-la-izquierda)
        * [Bonus: Paramétrico](#bonus-param%C3%A9trico)    
     * [Reto 4.3: Colisión lado izquierdo](#reto-43-colisi%C3%B3n-lado-izquierdo)  
+      * [Bonus: Impactante](#bonus-impactante)  
 
 # Introducción
 
