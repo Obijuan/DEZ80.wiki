@@ -1914,4 +1914,119 @@ main:
 
 ### Reto 3.3: Espacio para frenar
 
+* Este es el programa principal:
+
+```asm
+;;==============================
+;; VARIABLES
+;;==============================
+tecla_start:
+  db 47   ;;-- 47:Spacio
+
+tecla_reset:
+  db 50  ;;-- 50: Tecla R
+
+vagoneta_home:
+  dw #C410
+
+barril_home:
+  dw #C43A
+
+;;-- Posicion final de la vagoneta
+pos_vagoneta:
+  db #28
+
+;;-- Posicion de la vagoneta en la memoria de video
+pos_vagoneta_video:
+  dw 00
+
+;;========
+;; MAIN
+;;========
+main:
+
+  ;; Borrar vagonetas: Eliminar vagonetas de la ejecucion anterior
+  call borrar_vagonetas
+
+  ;; Dibujar el suelo
+  call dibujar_suelo
+
+  ;; Dibujar vagoneta en posicion inicial
+  ld hl, (vagoneta_home)
+  call dibujar_vagoneta
+
+  ;;-- Dibujar los barriles
+  call dibujar_barriles
+
+  ;;-- Inicializar variables
+  ld a,#28
+  ld (pos_vagoneta), a  ;;-- Posicion inicial vagoneta
+  ld hl, (vagoneta_home)
+  ld (pos_vagoneta_video), hl ;;-- Posicion vagoneta en memoria video
+
+  ;;-- Espera incial
+  ld b, #80
+  call wait
+
+ 
+  ;;--  Animar vagoneta!
+
+  ;;-- Bucle de animacion
+  next_pos:
+
+    ;;-- Recuperar posicion inicial de la vagoneta
+    ld hl, (pos_vagoneta_video)
+
+    ;;-- Borrar la vagoneta
+    call borrar_sprite_8x8
+
+    ;;-- Incrementar la posicion
+    inc hl
+
+    ;;-- Dibujar la vagoneta en la nueva posicion
+    call dibujar_vagoneta
+
+    ;;-- Guardar la posicion de la vagoneta
+    ld (pos_vagoneta_video), hl
+
+    ;;-- Esperar
+    ld b, #6
+    call wait
+
+    ;;-- Comprobar el teclado
+     ld a, (tecla_start)
+     call #BB1E
+     jr nz, espacio_pulsado  ;  Si Z no activo (tecla pulsada), saltar a pulsada
+
+    ;;-- Una posicion menos
+    ld a, (pos_vagoneta)
+    dec a
+    ld (pos_vagoneta),a
+    
+    jr nz, next_pos
+
+    ;;-- Vagoneta ha finalizado el recorrido (HAS PERDIDO!!!!)
+    
+
+  ;;-- Espacio pulsado! Animar vagoneta
+  espacio_pulsado:
+
+parar:
+
+  ;; Comprobar el teclado
+  ld a, (tecla_reset)
+  call #BB1E
+  jr nz, tecla_r_pulsada
+
+  ;;-- Esperar a que se pulse tecla R
+  jr parar
+
+  tecla_r_pulsada:
+    jr main
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-3-3-1.gif)
+
 
