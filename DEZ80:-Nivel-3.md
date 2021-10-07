@@ -26,6 +26,7 @@
       * [Bonus: PosicionVariable](#bonus-posicionvariable)  
     * [Reto 3.2: Barriles hasta el final](#reto-32-barriles-hasta-el-final)  
     * [Reto 3.3: Espacio para frenar](#reto-33-espacio-para-frenar)  
+    * [Reto 3.4: Explosión al chocar](#reto-34-explosi%C3%B3n-al-chocar)  
 
 # Introducción
 
@@ -2030,5 +2031,7 @@ parar:
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-3-3-1.gif)
 
 ### Reto 3.4: Explosión al chocar
+
+
 
 
