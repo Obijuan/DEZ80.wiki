@@ -2452,6 +2452,12 @@ mover_vagoneta:
 
 ### Reto 4.3: Colisión lado izquierdo
 
+* Cuando llega al lado izquierdo no se permite que se siga moviendo, aunque se apriete la tecla
+
+#### Bonus: Impactante
+
+* Si la vagoneta está en la izquierda y la tecla O está pulsada, se debe reproducir alguna animación para indicar que no puede seguir
+
 ### Reto 4.4: Colisión con barriles
 
 
