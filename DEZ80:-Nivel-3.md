@@ -2495,4 +2495,107 @@ mover_izquierda_ok:
 
 ### Reto 4.4: Colisión con barriles
 
+* Rutina principal:
 
+```asm
+;;===================
+;;  VARIABLES
+;;===================
+
+;; Posicion de la vagoneta (0 - 79)
+vagoneta_pos:
+  db 0
+
+barril1_pos:
+  db 0
+
+barril2_pos:
+  db 0
+
+tecla_start:
+  db 47   ;;-- 47:Spacio
+
+tecla_reset:
+  db 50  ;;-- 50: Tecla R
+
+tecla_derecha:
+  db  27 ;; Tecla P
+
+tecla_izquierda:
+  db 34  ;; Tecla O
+
+;;====================
+;; MAIN
+;;====================
+main:
+
+   ;;-- Inicializar variables
+   ld a, 40
+   ld (vagoneta_pos), a
+
+   ld a, 12
+   ld (barril1_pos),a
+ 
+   ld a,60
+   ld (barril2_pos),a
+
+   ;;-- Borrar el escenario anterior
+   call borrar_escenario
+
+   ;; Dibujar el suelo
+   call dibujar_suelo
+
+   ;; Dibujar vagoneta
+   call dibujar_vagoneta
+
+   ;;-- Dibujar barriles
+   call dibujar_barril1
+   call dibujar_barril2
+
+   ;;-- Bucle principal
+  bucle_main:
+    
+     ;;-- Comprobar las teclas pulsadas
+     call leer_teclas
+
+     ;;-- Comprobar colisiones
+     ;;  vagoneta_pos == barril1_pos?
+     ld a, (barril1_pos)
+     ld b, a
+     ld a, (vagoneta_pos)
+     cp b
+     jr z, colision
+
+     ;; vagoneta_pos == barril2_pos?
+     ld a, (barril2_pos)
+     ld b, a
+     ld a, (vagoneta_pos)
+     cp b
+     jr z, colision
+
+     jr bucle_main
+
+colision:
+     
+  ;;-- Inicializar HL con la posicion 0
+  ld hl, #C410
+
+  ;;-- Calcular la direccion de video sumando la posicion
+  ld a, (vagoneta_pos)
+  add l
+  ld l,a  ;;-- L = L + barril1_pos
+  call animacion_explosion
+    
+muerto:
+
+  ;;-- Comprobar tecla de reinicio
+  ld a, (tecla_reset)
+  call #BB1E
+  jr nz, main
+
+   jr muerto
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P10/reto-4-4-1.gif)
