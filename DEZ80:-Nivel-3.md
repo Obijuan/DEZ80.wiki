@@ -28,6 +28,7 @@
     * [Reto 3.3: Espacio para frenar](#reto-33-espacio-para-frenar)  
     * [Reto 3.4: Explosión al chocar](#reto-34-explosi%C3%B3n-al-chocar)  
   * [Video 3.P10: Toma el control](#video-3p10-reto-toma-el-control)  
+    * [Reto 4.1: Mover a la derecha](#reto-41-mover-a-la-derecha)  
 
 # Introducción
 
