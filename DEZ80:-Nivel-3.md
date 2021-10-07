@@ -2326,6 +2326,10 @@ main:
 
 ### Reto 4.2: Mover a la izquierda
 
+* Mover a la izquierda con la tecla O. Crear una rutina específica de teclado
+
+
+
 ### Reto 4.3: Colisión lado izquierdo
 
 ### Reto 4.4: Colisión con barriles
