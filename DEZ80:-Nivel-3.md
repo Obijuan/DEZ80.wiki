@@ -2607,3 +2607,12 @@ Se ha implementado directamente el Bonus **MasVariable**
 * [Vídeo 3.P11: DESAFIO: Tu primer juego](https://www.youtube.com/watch?v=aLr2VPTEE7Q&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=11)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/aLr2VPTEE7Q/0.jpg)](https://www.youtube.com/watch?v=aLr2VPTEE7Q&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=11)
+
+* Sprites del videojuego:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P11/sprites-videojuego.png)  
+
+### Dificultad 1
+
+### Dificultad 2
+
