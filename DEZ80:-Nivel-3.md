@@ -2328,7 +2328,78 @@ main:
 
 * Mover a la izquierda con la tecla O. Crear una rutina específica de teclado
 
+La rutina de mover a la izquierda es la misma que la de ir a la derecha, pero en vez de incrementar hl, se decrementa  
+La rutina del teclado es la siguiente:
 
+```asm
+;;========================================
+;;  Rutina de teclado. Comprobar que teclas se han pulsado  
+;; y llamar a las rutinas correspondientes
+;;========================================
+leer_teclas:
+
+     ;;-- Comprobar tecla ir a la derecha
+     ld a, (tecla_derecha)
+     call #BB1E
+     jr nz, mover_derecha
+
+     ;;-- Comprobar tecla ir a la izquierda
+     ld a, (tecla_izquierda)
+     call #BB1E
+     jr nz, mover_izquierda
+
+     ;;-- Comprobar tecla de reinicio
+     ld a, (tecla_reset)
+     call #BB1E
+     jr nz, reiniciar
+
+     ;;-- Terminar
+     jr leer_teclas_fin
+
+  ;;-- Reiniciar el juego
+  reiniciar:
+    or a  ;;-- Poner flag z a 0
+    jr leer_teclas_fin
+
+  ;;-- Mover a la izquierda
+  mover_izquierda:
+    call vagoneta_izquierda
+    jr flag_z_set
+
+  ;;-- Mover a la derecha
+  mover_derecha:
+     call vagoneta_derecha
+
+flag_z_set:
+  xor a ;;-- Poner flag z a 1
+
+  ;;-- Fin de la rutina
+leer_teclas_fin:
+
+  ret
+```
+
+* Este es el **bucle principal**:
+
+```asm
+;;-- Bucle principal
+  bucle_main:
+    
+     ;;-- Comprobar las teclas pulsadas
+     call leer_teclas
+     
+     ;;-- Saltar al comienzo si el flag z NO esta activado
+     ;;-- (Esto ocurre cuando se aprieta la tecla de reset)
+     jr nz,main
+    
+     ;;-- Continuar con el bucle principal
+     jr bucle_main
+```
+
+
+* **Resultado**: 
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P10/reto-4-2-1.gif)
 
 ### Reto 4.3: Colisión lado izquierdo
 
