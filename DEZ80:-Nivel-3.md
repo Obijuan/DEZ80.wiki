@@ -1633,9 +1633,9 @@ dibujar_vagoneta:
 [![Click to see the youtube video](http://img.youtube.com/vi/sn3n5V9rp4k/0.jpg)](https://www.youtube.com/watch?v=sn3n5V9rp4k&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=9)
 
 * Reto 3.1: Barril 4x8 al final. Bonus: Posición variable
-* Reto 3.2
-* Reto 3.3
-* Reto 3.4
+* Reto 3.2: Barriles hasta el final
+* Reto 3.3: Espacio para Frenar
+* Reto 3.4: Explosion al chocar
 
 ### Reto 3.1: Barril 4x8
 
@@ -1849,6 +1849,8 @@ parar:
 * **Resultado**: Barril colocado en posición 0x30
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-3-1-posicionvariable-1.gif)
+
+### Reto 3.2: Barriles hasta el final
 
 
 
