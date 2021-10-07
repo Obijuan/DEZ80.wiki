@@ -1766,6 +1766,86 @@ parar:
 
 #### Bonus: PosicionVariable
 
+* **Programa principal**:
+
+```asm
+;;==============================
+;; VARIABLES
+;;==============================
+tecla_start:
+  db 47   ;;-- 47:Spacio
+
+tecla_reset:
+  db 50  ;;-- 50: Tecla R
+
+vagoneta_home:
+  dw #C410
+
+;;-- Direccion de memoria donde colocar barril
+barril_home:
+  dw #0000
+
+;;-- Posicion del barril en la fila
+x_inicio:
+  db #30
+
+main:
+
+  ;; Calcular la posicion del barril
+  ;; barril_home = #C410 + x_inicio
+  ld hl,#C410
+  ld a, (x_inicio)
+  add l  ;; A = x_inicio + L
+  ld l,a  ;; L = x_inicio + L
+  ld (barril_home), hl
+
+  ;; Borrar vagonetas: Eliminar vagonetas de la ejecucion anterior
+  call borrar_vagonetas
+
+  ;; Dibujar el suelo
+  call dibujar_suelo
+
+  ;; Dibujar vagoneta en posicion inicial
+  ld hl, (vagoneta_home)
+  call dibujar_vagoneta
+
+  ;; Dibujar el barril
+  ld hl, (barril_home)
+  call dibujar_barril
+
+  comprobar_teclado:
+
+    ;;  Comprobar si se pulsa espacio
+     ld a, (tecla_start)
+     call #BB1E
+     jr nz, espacio_pulsado  ;  Si Z no activo (tecla pulsada), saltar a pulsada
+
+  ;;-- Tecla no pulsada. Repetir
+  jr comprobar_teclado
+
+  ;;-- Espacio pulsado! Animar vagoneta
+  espacio_pulsado:
+
+   ;;-- Recuperar posicion inicial de la vagoneta
+   ld hl, (vagoneta_home)
+
+    ;;--  Animar vagoneta!
+    call animar_vagoneta
+
+parar:
+
+  ;; Comprobar el teclado
+  ld a, (tecla_reset)
+  call #BB1E
+  jr nz, tecla_r_pulsada
+
+  ;;-- Esperar a que se pulse tecla R
+  jr parar
+
+  tecla_r_pulsada:
+    jr main
+```
+
 * **Resultado**: Barril colocado en posición 0x30
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-3-1-posicionvariable-1.gif)
