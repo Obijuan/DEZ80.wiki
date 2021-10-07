@@ -2179,5 +2179,9 @@ Esta rutina a su vez llama a las rutinas dibujar_explosion_1, 2 y 3 para dibujar
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-3-4-1.gif)  
 
 
+## Video 3.P10: RETO: Toma el control
 
+* [Vídeo 3.P10: RETO: Toma el control](https://www.youtube.com/watch?v=3SWH7QT0fv0&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=10)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/3SWH7QT0fv/0.jpg)](https://www.youtube.com/watch?v=3SWH7QT0fv0&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=10)
 
