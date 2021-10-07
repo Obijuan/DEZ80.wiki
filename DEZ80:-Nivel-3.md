@@ -2454,6 +2454,35 @@ mover_vagoneta:
 
 * Cuando llega al lado izquierdo no se permite que se siga moviendo, aunque se apriete la tecla
 
+* La rutina Leer_tecla se modifica para añdir una comparación en la posicion:
+
+```asm
+...
+  ;;-- Mover a la izquierda
+  mover_izquierda:
+
+    ;;-- Hay que comprobar en que posicion estamos
+    ld hl, (pos_vagoneta_video)
+    ld a,l
+    cp #10  ;;-- Vagoneta en la posicion inicial?
+    jr nz, mover_izquierda_ok
+
+    ;;-- Estamos colisionando con la parez izquierda!!
+    ;;-- No permitir movimiento
+    jr flag_z_set
+
+mover_izquierda_ok:
+
+    ld a,#FF  ;;  (a=-1)
+    call mover_vagoneta
+    jr flag_z_set
+...
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P10/reto-4-3-1.gif)
+
 #### Bonus: Impactante
 
 * Si la vagoneta está en la izquierda y la tecla O está pulsada, se debe reproducir alguna animación para indicar que no puede seguir
