@@ -2193,7 +2193,130 @@ Esta rutina a su vez llama a las rutinas dibujar_explosion_1, 2 y 3 para dibujar
 
 ### Reto 4.1: Mover a la derecha
 
-* Mientras P esté pulsada, la vagoneta se mueve a la derecha. Al soltar la tecla se para. Rutina de mover que se invoca al pulsar la tecla. Mover con la tecla P
+* Mientras P esté pulsada, la vagoneta se mueve a la derecha. Al soltar la tecla se para. Rutina de mover que se invoca al pulsar la tecla. Mover con la tecla P. **Bonus**: LetraVariable
+
+* Rutina para mover a la derecha: 
+
+```asm
+;;========================================
+;; Mover la vagoneta 4 pixeles a la derecha
+;;
+;; MODIFICA:
+;;   HL, B, A
+;;========================================
+vagoneta_derecha:
+
+    ;;-- Recuperar posicion de la vagoneta
+    ld hl, (pos_vagoneta_video)
+
+    ;;-- Borrar la vagoneta
+    call borrar_sprite_8x8
+
+    ;;-- Incrementar la posicion
+    inc hl
+
+    ;;-- Dibujar la vagoneta en la nueva posicion
+    call dibujar_vagoneta
+
+    ;;-- Guardar la posicion de la vagoneta
+    ld (pos_vagoneta_video), hl
+
+    ;;-- Esperar
+    ld b, #6
+    call wait
+
+    ;;-- Una posicion menos
+    ld a, (pos_vagoneta)
+    dec a
+    ld (pos_vagoneta),a
+
+  ret
+```
+
+El Bonus **LetraVariable** está también implementado. ESte es el programa principal:
+
+```asm
+;==============================
+;; VARIABLES
+;;==============================
+tecla_start:
+  db 47   ;;-- 47:Spacio
+
+tecla_reset:
+  db 50  ;;-- 50: Tecla R
+
+tecla_derecha:
+  db  27 ;; Tecla P
+
+vagoneta_home:
+  dw #C410
+
+barril_home:
+  dw #C43A
+
+;;-- Posicion final de la vagoneta
+pos_vagoneta:
+  db #28
+
+;;-- Posicion de la vagoneta en la memoria de video
+pos_vagoneta_video:
+  dw 00
+
+;;========
+;; MAIN
+;;========
+main:
+
+  ;; Borrar vagonetas: Eliminar vagonetas de la ejecucion anterior
+  call borrar_vagonetas
+
+  ;; Dibujar el suelo
+  call dibujar_suelo
+
+  ;; Dibujar vagoneta en posicion inicial
+  ld hl, (vagoneta_home)
+  call dibujar_vagoneta
+
+  ;;-- Dibujar los barriles
+  call dibujar_barriles
+
+  ;;-- Inicializar variables
+  ld a,#28
+  ld (pos_vagoneta), a  ;;-- Posicion inicial vagoneta
+  ld hl, (vagoneta_home)
+  ld (pos_vagoneta_video), hl ;;-- Posicion vagoneta en memoria video
+
+  ;;-- Espera incial
+  ld b, #80
+  call wait
+
+  ;;-- Bucle principal
+  bucle_main:
+    
+     ;;-- Comprobar tecla ir a la derecha
+     ld a, (tecla_derecha)
+     call #BB1E
+     jr nz, mover_derecha
+
+     ;;-- Comprobar tecla de reinicio
+     ld a, (tecla_reset)
+     call #BB1E
+     jr nz, reiniciar
+
+     jr bucle_main
+
+  ;;-- Reiniciar el juego
+  reiniciar:
+    ;;-- Saltar al comienzo
+    jr main
+
+  ;;-- Mover a la derecha
+  mover_derecha:
+     call vagoneta_derecha
+    
+     ;;-- Continuar con el bucle principal
+     jr bucle_main
+```
 
 * **Resultado**:
 
