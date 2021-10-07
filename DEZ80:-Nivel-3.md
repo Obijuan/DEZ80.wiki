@@ -2184,5 +2184,5 @@ Esta rutina a su vez llama a las rutinas dibujar_explosion_1, 2 y 3 para dibujar
 
 * [Vídeo 3.P10: RETO: Toma el control](https://www.youtube.com/watch?v=3SWH7QT0fv0&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=10)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/3SWH7QT0fv/0.jpg)](https://www.youtube.com/watch?v=3SWH7QT0fv0&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=10)
+[![Click to see the youtube video](http://img.youtube.com/vi/3SWH7QT0fv0/0.jpg)](https://www.youtube.com/watch?v=3SWH7QT0fv0&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=10)
 
