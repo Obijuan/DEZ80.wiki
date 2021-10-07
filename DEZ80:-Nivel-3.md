@@ -35,6 +35,7 @@
       * [Bonus: Impactante](#bonus-impactante)  
     * [Reto 4.4: Colisión con barriles](#reto-44-colisi%C3%B3n-con-barriles)
   * [Video 3.P11: DESAFIO: tu primer juego](#video-3p11-desafio-tu-primer-juego)  
+    * [Dificultad 1](#dificultad-1)  
 
 # Introducción
 
