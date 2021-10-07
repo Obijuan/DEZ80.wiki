@@ -2600,3 +2600,9 @@ Se ha implementado directamente el Bonus **MasVariable**
 * **Resultado**:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P10/reto-4-4-1.gif)
+
+## Video 3.P11: DESAFIO: Tu primer juego
+
+* [Vídeo 3.P11: DESAFIO: Tu primer juego](https://www.youtube.com/watch?v=aLr2VPTEE7Q&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=11)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/aLr2VPTEE7Q/0.jpg)](https://www.youtube.com/watch?v=aLr2VPTEE7Q&list=PLmxqg54iaXriqzq1nkKggLLYECQYHCJdc&index=11)
