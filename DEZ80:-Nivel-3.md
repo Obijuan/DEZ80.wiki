@@ -2595,6 +2595,7 @@ muerto:
 
    jr muerto
 ```
+Se ha implementado directamente el Bonus **MasVariable**
 
 * **Resultado**:
 
