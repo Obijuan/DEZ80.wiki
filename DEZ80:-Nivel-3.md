@@ -1853,6 +1853,62 @@ parar:
 
 ### Reto 3.2: Barriles hasta el final
 
+* Rutina: **dibujar_barriles**
 
+```asm
+;;========================================
+;; Dibujar barriles
+;; 
+;; MODIFICA:
+;;  HL, A
+;;========================================
+dibujar_barriles:
+
+   ;;-- Obtener posicion inicial en memoria de video
+   ld hl, (barril_home)
+
+   ;;-- Contador de barriles
+   ld a, #13
+
+   dibujar_sig_barril:
+
+     ;; Dibujar un barril
+     call dibujar_barril
+
+     ;; Apuntar a la siguiente posicion
+     inc hl
+     inc hl
+
+     ;;-- Un barril menos por dibujar
+     dec a
+     jr nz, dibujar_sig_barril
+
+  ret
+```
+
+En el programa principal simplemente se llama a dibujar barriles:
+
+```asm
+main:
+
+  ;; Borrar vagonetas: Eliminar vagonetas de la ejecucion anterior
+  call borrar_vagonetas
+
+  ;; Dibujar el suelo
+  call dibujar_suelo
+
+  ;; Dibujar vagoneta en posicion inicial
+  ld hl, (vagoneta_home)
+  call dibujar_vagoneta
+
+  ;;-- Dibujar los barriles
+  call dibujar_barriles
+...
+...
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-3-2-1.png)
 
 
