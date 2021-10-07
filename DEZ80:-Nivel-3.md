@@ -24,7 +24,8 @@
   * [Video 3.P09: RETO: Primer minijuego](#video-3p09-reto-primer-minijuego)  
     * [Reto 3.1: Barril 4x8](#reto-31-barril-4x8)  
       * [Bonus: PosicionVariable](#bonus-posicionvariable)  
-    * [Reto 3.2: Barriles hasta el final](https://github.com/Obijuan/DEZ80/wiki/DEZ80:-Nivel-3#reto-32-barriles-hasta-el-final)  
+    * [Reto 3.2: Barriles hasta el final](#reto-32-barriles-hasta-el-final)  
+    * [Reto 3.3: Espacio para frenar](#reto-33-espacio-para-frenar)  
 
 # Introducción
 
