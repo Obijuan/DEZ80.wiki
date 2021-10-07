@@ -2029,4 +2029,6 @@ parar:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P05/reto-3-3-1.gif)
 
+### Reto 3.4: Explosión al chocar
+
 
