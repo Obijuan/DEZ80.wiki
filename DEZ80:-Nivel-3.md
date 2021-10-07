@@ -2405,7 +2405,48 @@ leer_teclas_fin:
 
 Unificar las dos rutinas de movimiento de la vagoneta en una única rutina que reciba como parámetro de entrada el incremento de la posición: +1 (ir a la derecha) y -1 (ir a la izquierda)
 
+* Rutina **mover_vagoneta**
 
+```asm
+;;========================================
+;; Mover la vagoneta 4 pixeles a la izquierda o la derecha
+;;
+;; ENTRADA:
+;;   A: Incremento a aplicar:  1 (derecha). -1 (izquierda)
+;;
+;; MODIFICA:
+;;   HL, B, A
+;;========================================
+mover_vagoneta:
+
+    ;;-- Recuperar posicion de la vagoneta
+    ld hl, (pos_vagoneta_video)
+
+    ;;-- Borrar la vagoneta
+    call borrar_sprite_8x8
+
+    ;;-- Actualizar la posicion
+    ;; hl = hl + a
+    add l  ;;-- a = a + l
+    ld l,a  ;;-- l = l + a
+
+    ;;-- Dibujar la vagoneta en la nueva posicion
+    call dibujar_vagoneta
+
+    ;;-- Guardar la posicion de la vagoneta
+    ld (pos_vagoneta_video), hl
+
+    ;;-- Esperar
+    ld b, #6
+    call wait
+
+    ;;-- Una posicion menos
+    ld a, (pos_vagoneta)
+    dec a
+    ld (pos_vagoneta),a
+
+  ret
+```
 
 ### Reto 4.3: Colisión lado izquierdo
 
