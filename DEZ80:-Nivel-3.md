@@ -2615,5 +2615,9 @@ Se ha implementado directamente el Bonus **MasVariable**
 
 ### Dificultad 1
 
+* Falta por hacer:
+  * Contador de barriles destruidos
+  * Cuando este contador llegue a cero, dibujar el sprite de victoria! y quedarse esperando a que se pulse R
+
 ### Dificultad 2
 
