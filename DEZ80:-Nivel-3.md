@@ -2640,4 +2640,7 @@ Y en esta **animación** se muestra a **velocidad normal**, que es más difícil
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P11/desafio-2-2.gif)
 
+**Animación** a pantalla completa:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P11/desafio-2-3-big.gif)
 
