@@ -40,6 +40,15 @@ El fichero `main.c` lo eliminamos, porque no trabajaremos en C, sino en ensambla
 
 TODO
 
+_main::  El poner `::` indicamos que la etiqueta es global (accesible desde otros ficheros)
+Es equivalente a esto:
+
+```
+.global _main
+_main:
+```
+
+TODO
   - Introducción: Ejemplo básico de pintar 4 píxeles rojos en pantalla.
   - Análisis inicial de ficheros de compilación (mapa de símbolos, binarios y registros de ensamblado)
   - Cómo llamar a funciones de CPCtelera: uso de .globl
