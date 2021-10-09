@@ -3,8 +3,8 @@
 * [Introducción a la parte II](#introducci%C3%B3n-a-la-parte-ii)  
 * [Sesión 2.1](#sesi%C3%B3n-21)  
   * [Enlaces](#enlaces)  
-  * [Creación de un projecto ensamblador en CPCTelera](#creaci%C3%B3n-de-un-proyecto-ensamblador-en-cpctelera)
-
+  * [Creación de un proyecto ensamblador en CPCTelera](#creaci%C3%B3n-de-un-proyecto-ensamblador-en-cpctelera)
+  
 # Introducción a la Parte II
 
 * [Playlist](https://www.youtube.com/playlist?list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS)  con todos los vídeos del curso RA2017
@@ -104,6 +104,7 @@ Si abrimos el depurardor podemos ver en la dirección 0x4000 el código máquina
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-08.png)
 
+## Abriendo el proyecto en VSCODE
 
 TODO
   - Introducción: Ejemplo básico de pintar 4 píxeles rojos en pantalla.
