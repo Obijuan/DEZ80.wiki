@@ -31,10 +31,15 @@ Primero tenemos que tener instalado [CPCTelera](http://lronaldo.github.io/cpctel
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-01.png)
 
+Esta es la **estructura de directorios** creada para el proyecto:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-02.png)
+
+El fichero `main.c` lo eliminamos, porque no trabajaremos en C, sino en ensamblador. Creamos el fichero `main.s`
+
 
 TODO
 
-- 
   - Introducción: Ejemplo básico de pintar 4 píxeles rojos en pantalla.
   - Análisis inicial de ficheros de compilación (mapa de símbolos, binarios y registros de ensamblado)
   - Cómo llamar a funciones de CPCtelera: uso de .globl
