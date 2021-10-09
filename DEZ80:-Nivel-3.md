@@ -2624,7 +2624,7 @@ Aquí se muestra a **velocidad lenta**, para que sea fácil terminalo y comproba
 
 Y en esta **animación** se muestra a **velocidad normal**, que es más difícil de acabar
 
-![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P11/desafio-1-1.gif)
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P11/desafio-1-2.gif)
 
 ### Dificultad 2
 
