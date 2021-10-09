@@ -113,9 +113,11 @@ Para trabajar en nuestro proyecto desde VSCODE basta con **abrir la carpeta prac
 
 Desde un terminal podemos ejecutar los comandos para **ensamblar** y **ejecutar** Winape. O bien podemos utilizar las tareas ya creadas, accesibles desde el menú **Terminal/Run Task...**
 
+He instalado los plugins **Z80 assembly** para el resaltado de sintáxis en ensamblador y **Hex editor** para ver los ficheros binarios en código máquina
+
+## Dibujando un solid box con CPCtelera
+
 TODO
-  - Introducción: Ejemplo básico de pintar 4 píxeles rojos en pantalla.
-  - Análisis inicial de ficheros de compilación (mapa de símbolos, binarios y registros de ensamblado)
   - Cómo llamar a funciones de CPCtelera: uso de .globl
   - Detalles de funcionamiento de ensamblador y linker
   - Uso básico de CPCtelera para dibujar Solid Boxes
