@@ -18,6 +18,11 @@ El **punto de partida** es justo el **final del nivel 3** del curso **DEZ80**. A
 
 ## Enlaces
 
+* [Instrucciones del Z80](http://clrhome.org/table)
+* [Manual CPCtelera](http://lronaldo.github.io/cpctelera/files/readme-txt.html)
+* [CPCtelera](http://lronaldo.github.io/cpctelera/)  
+  * [Instrucciones de instalación](http://lronaldo.github.io/cpctelera/files/readme-txt.html#Installing_CPCtelera)
+ 
 ## Creación de un proyecto ensamblador en #CPCtelera
 
 Primero tenemos que tener instalado [CPCTelera](http://lronaldo.github.io/cpctelera/). En mi caso ya la instalé en el [Nivel 1](https://github.com/Obijuan/DEZ80/wiki/DEZ80:-Nivel-1#instalaci%C3%B3n-de-cpctelera)
@@ -42,8 +47,3 @@ TODO
   - Formas básicas de direccionamiento de memoria en Z80
   - Tabla de opcodes e instrucciones válidas en Ensamblador Z80
 
-- Instrucciones del Z80: http://clrhome.org/table
-  - Manual CPCtelera: http://lronaldo.github.io/cpctelera/f...
- - CPCtelera: http://lronaldo.github.io/cpctelera/
- - Instrucciones de instalación:
- http://lronaldo.github.io/cpctelera/f...
