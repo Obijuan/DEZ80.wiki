@@ -68,6 +68,10 @@ _main::
   jr .
 ``` 
 
+Para ensamblarlo ejecutamos el comando `make`
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-03.png)
+
 TODO
   - Introducción: Ejemplo básico de pintar 4 píxeles rojos en pantalla.
   - Análisis inicial de ficheros de compilación (mapa de símbolos, binarios y registros de ensamblado)
