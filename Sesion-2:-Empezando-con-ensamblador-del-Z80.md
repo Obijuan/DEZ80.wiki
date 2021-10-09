@@ -3,7 +3,9 @@
 
 # Introducción a la Parte II
 
-* [Playlist](https://www.youtube.com/playlist?list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS)  
+* [Playlist](https://www.youtube.com/playlist?list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS)  con todos los vídeos del curso RA2017
+
+El **punto de partida** es justo el **final del nivel 3** del curso **DEZ80**. Ahora estamos un poquito por **encima del bajo nivel**, utilizando una serie de **herramientas automatizadas**: Ensamblador y CPCTelera. Nos automatizan el trabajo y nos lo simplifican
 
 # Sesión 2.1
 
