@@ -106,6 +106,12 @@ Si abrimos el depurardor podemos ver en la dirección 0x4000 el código máquina
 
 ## Abriendo el proyecto en VSCODE
 
+Para trabajar en nuestro proyecto desde VSCODE basta con **abrir la carpeta practica**
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/vscode-01.png)
+
+Desde un terminal podemos ejecutar los comandos para **ensamblar** y **ejecutar** Winape. O bien podemos utilizar las tareas ya creadas, accesibles desde el menú **Terminal/Run Task...**
+
 TODO
   - Introducción: Ejemplo básico de pintar 4 píxeles rojos en pantalla.
   - Análisis inicial de ficheros de compilación (mapa de símbolos, binarios y registros de ensamblado)
