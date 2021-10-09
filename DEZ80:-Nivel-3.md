@@ -2628,8 +2628,8 @@ Y en esta **animación** se muestra a **velocidad normal**, que es más difícil
 
 ### Dificultad 2
 
-* Dibujar sprites de la puerta y la llave
-* Llevar barriles fuera de la pantalla, para las pruebas
+* Detectar colision con puerta
+* Detectar colision con llave
 * Gestion de colision con puerta:
   * Si no llave: no se debe permitir pasar
   * Si llave, Victoria!
