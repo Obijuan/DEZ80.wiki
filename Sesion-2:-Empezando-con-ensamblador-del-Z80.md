@@ -100,7 +100,9 @@ Para **ejecutar el programa** tecleamos el comando: `cpct_winape -a`. Se arranca
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-07.png)
 
+Si abrimos el depurardor podemos ver en la dirección 0x4000 el código máquina de nuestro programa: `3E FF 32 00 C0 18 FE`
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-08.png)
 
 
 TODO
