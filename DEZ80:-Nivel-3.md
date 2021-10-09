@@ -2615,9 +2615,16 @@ Se ha implementado directamente el Bonus **MasVariable**
 
 ### Dificultad 1
 
-* Falta por hacer:
-  * Contador de barriles destruidos
-  * Cuando este contador llegue a cero, dibujar el sprite de victoria! y quedarse esperando a que se pulse R
+* Programa completo: [desafio-1.asm](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P11/desafio-1.asm)
+* **Resultado**:
+
+Aquí se muestra a **velocidad lenta**, para que sea fácil terminalo y comprobar que funciona:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P11/desafio-1-1.gif)
+
+Y en esta **animación** se muestra a **velocidad normal**, que es más difícil de acabar
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P11/desafio-1-1.gif)
 
 ### Dificultad 2
 
