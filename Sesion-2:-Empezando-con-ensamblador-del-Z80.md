@@ -1,6 +1,6 @@
 # Introducción a la Parte II
 
-
+* [Playlist](https://www.youtube.com/playlist?list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS)  
 
 # Sesión 2.1
 
