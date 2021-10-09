@@ -3,7 +3,8 @@
 * [Introducción a la parte II](#introducci%C3%B3n-a-la-parte-ii)  
 * [Sesión 2.1](#sesi%C3%B3n-21)  
   * [Enlaces](#enlaces)  
-  * [Creación de un proyecto ensamblador en CPCTelera](#creaci%C3%B3n-de-un-proyecto-ensamblador-en-cpctelera)
+  * [Creación de un proyecto ensamblador en CPCTelera](#creaci%C3%B3n-de-un-proyecto-ensamblador-en-cpctelera)  
+  * [Abriendo el proyecto en VSCODE](#abriendo-el-proyecto-en-vscode)  
   
 # Introducción a la Parte II
 
