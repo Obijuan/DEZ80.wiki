@@ -44,23 +44,29 @@ El fichero `main.c` lo eliminamos, porque no trabajaremos en C, sino en ensambla
 .area _CODE
 ```
 
-A continuación definimos la etiqueta global `_main::`. El sufijo `::` sirve para indicar que la etiqueta es global. Es equivalente a utilizar la directiva `.global`
+A continuación definimos la etiqueta global `_main::`. El sufijo `::` sirve para indicar que **la etiqueta es global**. Es equivalente a utilizar la directiva `.global`
 
 ```
 .global _main
 _main:
 ```
 
+Para comprobar que todo funciona vamos a hacer el programa "Hola mundo" que muestre 4 píxeles rojos en la dirección `0xC000` de la memoria de vídeo
 
+```asm
+.area _DATA
 
-TODO
+.area _CODE
 
-_main::  El poner `::` indicamos que la etiqueta es global (accesible desde otros ficheros)
-Es equivalente a esto:
+;;===============================
+;;  Main program entry
+;;===============================
+_main::
+  ld a, #0xFF
+  ld (0xC000),a
 
-```
-
-```
+  jr .
+``` 
 
 TODO
   - Introducción: Ejemplo básico de pintar 4 píxeles rojos en pantalla.
