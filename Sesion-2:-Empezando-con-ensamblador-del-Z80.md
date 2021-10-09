@@ -36,7 +36,21 @@ Esta es la **estructura de directorios** creada para el proyecto:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-02.png)
 
-El fichero `main.c` lo eliminamos, porque no trabajaremos en C, sino en ensamblador. Creamos el fichero `main.s`
+El fichero `main.c` lo eliminamos, porque no trabajaremos en C, sino en ensamblador. Creamos el fichero `main.s`,  donde se deben definir las áreas `_DATA` y `_CODE` necesarias para que el ensamblador del SDCC coloque el código y los datos en memoria
+
+```asm
+.area _DATA
+
+.area _CODE
+```
+
+A continuación definimos la etiqueta global `_main::`. El sufijo `::` sirve para indicar que la etiqueta es global. Es equivalente a utilizar la directiva `.global`
+
+```
+.global _main
+_main:
+```
+
 
 
 TODO
@@ -45,8 +59,7 @@ _main::  El poner `::` indicamos que la etiqueta es global (accesible desde otro
 Es equivalente a esto:
 
 ```
-.global _main
-_main:
+
 ```
 
 TODO
