@@ -72,6 +72,37 @@ Para ensamblarlo ejecutamos el comando `make`
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-03.png)
 
+En el directorio del proyecto aparecen los ficheros `practica.cdt` y `practica.dsk`, que son los **contenedores** que simulan una **cinta** y un **disco de Amstrad**. Contienen el binario del proyecto
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-04.png)
+
+En el directorio **obj** están todos los **objetos de compilación** generados:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-05.png)
+
+Algunos ficheros interesantes son:
+
+* **practica.map**: Contiene el mapa de todos los **símbolos definidos** en el programa. Por ejemplo, ahí podemos ver la dirección asignada a la etiqueta `_main`, donde está nuestro programa:
+
+```
+  Value  Global                              Global Defined In Module
+  -----  --------------------------------   ------------------------
+  00004000  _main                              
+```
+
+Saber la dirección en donde están las diferentes funciones nos permitirá poner **Breakpoints** en WinApe
+
+* **practica.bin**: Es el binario final con el código máquina
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-06.png)
+
+Para **ejecutar el programa** tecleamos el comando: `cpct_winape -a`. Se arranca **Winape**, se carga automáticamente el **fichero .dsk** y **ejecuta el programa**. Nos aparecerá esta pantalla:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-07.png)
+
+
+
+
 TODO
   - Introducción: Ejemplo básico de pintar 4 píxeles rojos en pantalla.
   - Análisis inicial de ficheros de compilación (mapa de símbolos, binarios y registros de ensamblado)
