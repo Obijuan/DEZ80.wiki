@@ -2629,10 +2629,9 @@ Y en esta **animación** se muestra a **velocidad normal**, que es más difícil
 
 ### Dificultad 2
 
-* Detectar colision con puerta
-* Detectar colision con llave
-* Gestion de colision con puerta:
-  * Si no llave: no se debe permitir pasar
-  * Si llave, Victoria!
-* Gestión de colision con llave:
-  * Si llave, activar flag de llave_cogida
+* Programa completo: [desafio-2.asm](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P11/desafio-2.asm)
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/Nivel-03/Video-3.P11/desafio-2-2.gif)
+
+
