@@ -216,6 +216,14 @@ TODO
 
 min: 17:30
 
+* Movimiento del hero
+* Creación de una función para dibujar nuestro personaje: Ponemos una etiqueta y listo. La llamamos desde main
+* En la cabecera ponemos los registros que modifica la función
+* Necesitamos dos variables x,y para definir la posición de nuetros personaje
+* Habrá que convertir de las posiciones x,y a la direccińo de memoria de vídeo. En cpctelera se hace con: cpct_getScreenPtr-asm: https://lronaldo.github.io/cpctelera/files/video/cpct_getScreenPtr-asm.html
+
+
+
 TODO
   - Creación de rutinas/funciones básicas en ensamblador
   - Reserva de memoria para variables y datos en ensamblador
