@@ -309,6 +309,9 @@ Al ejecutarlo, este es el resultado:
 
 ### Leer el teclado
 
+min 26:10
+Borrar el hero
+
 ## TODO
 
  - Leer pulsaciones de teclas e interpretarlas
