@@ -48,7 +48,7 @@ El fichero `main.c` lo eliminamos, porque no trabajaremos en C, sino en ensambla
 
 A continuación definimos la etiqueta global `_main::`. El sufijo `::` sirve para indicar que **la etiqueta es global**. Es equivalente a utilizar la directiva `.global`
 
-```
+```asm
 .globl _main
 _main:
 ```
@@ -153,7 +153,7 @@ _main::
 
 Ahora lo ensamblamos y ejecutamos con winape. Para hacer el proceso más sencillo, utilizamos este **alias**:
 
-```
+```bash
 alias do="make && cpct_winape -a"
 ```
 
