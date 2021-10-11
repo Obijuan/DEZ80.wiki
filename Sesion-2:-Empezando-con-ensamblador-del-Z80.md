@@ -8,6 +8,7 @@
   * [Dibujando un solid box con CPCtelera](#dibujando-un-solid-box-con-cpctelera)  
   * [Función drawHero()](#funci%C3%B3n-drawhero)  
 * [Sesión 2.2](#sesi%C3%B3n-22)  
+  * [Leer el teclado](#leer-el-teclado)  
   
 # Introducción a la Parte II
 
