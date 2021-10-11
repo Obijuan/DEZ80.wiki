@@ -249,13 +249,50 @@ Para dibujar el persona necesitamo definir **dos variables**, que contengan las 
 * **x**: [0-79]
 * **y**: [0-199]
 
+Las variables las definidmos en el área _DATA, usando las directivas `.db`
+
+```asm
+.area _DATA
+
+;;===================================
+;; VARIABLES
+;;===================================
+hero_x: .db 39 ;;-- x position (in bytes [0-79])
+hero_y: .db 80 ;;-- y posicion (in pixels [0-199])
+
+;;-- CPCtelera symbols
+.globl cpct_drawSolidBox_asm
+
+.area _CODE
+
+;;===============================
+;; drawHero
+;;
+;; DESTROYs: AF, BC, DE, 
+;;===============================
+drawHero:
+  ;; Draw a Box
+  ld    de, #0xC320    ;; Location
+  ld     a, #0x0F      ;; Cyan
+  ld    bc, #0x0802    ;; Height, Width: 8x8 pixels
+  call  cpct_drawSolidBox_asm
+  ret
+
+;;===============================
+;;  Main program entry
+;;===============================
+_main::
+
+  call drawHero
+
+  jr .
+```
 
 TODO
 
 
 min: 17:30
 
-* Necesitamos dos variables x,y para definir la posición de nuetros personaje
 * Habrá que convertir de las posiciones x,y a la direccińo de memoria de vídeo. En cpctelera se hace con: cpct_getScreenPtr-asm: https://lronaldo.github.io/cpctelera/files/video/cpct_getScreenPtr-asm.html
 * Variables: hero_x, hero_y (39 y 80)
 * Ejecutar
