@@ -118,6 +118,60 @@ He instalado los plugins **Z80 assembly** para el resaltado de sintáxis en ensa
 
 ## Dibujando un solid box con CPCtelera
 
+Ya tenemos el **entorno listo** para empezar a trabajar. Vamos a crear un **cuadrado cyan de 8x8 píxeles**, que utilizaremos de base como nuestro personaje, y que poco a poco iremos refinando y añadiendo cosas. Para ello utilizamos la función [cpct_drawSolidBox](https://lronaldo.github.io/cpctelera/files/sprites/cpct_drawSolidBox-asm.html) de cpctelera
+
+Para que el ensamblador tenga acceso al símbolo `cpct_drawSolidBox_asm` y que pueda llamar a la función, es necesario **declarar** esa **etiqueta** como **global** usando:
+
+```
+;;-- CPCtelera symbols
+.globl cpct_drawSolidBox_asm
+```
+
+Al realizar el *linkado* la herramienta toma la dirección de esa función de la bibliotca de cpctelera. El programa para dibujar el cuadrado de 8x8 en la posición 0xC320 de la memoria de vídeo es el siguiente:
+
+```main
+.area _DATA
+
+;;-- CPCtelera symbols
+.globl cpct_drawSolidBox_asm
+
+.area _CODE
+
+;;===============================
+;;  Main program entry
+;;===============================
+_main::
+
+  ;; Draw a Box
+  ld    de, #0xC320    ;; Location
+  ld     a, #0x0F      ;; Cyan
+  ld    bc, #0x0802    ;; Height, Width: 8x8 pixels
+  call  cpct_drawSolidBox_asm
+
+  jr .
+```
+
+Ahora lo ensamblamos y ejecutamos con winape. Para hacer el proceso más sencillo, utilizamos este **alias**:
+
+```
+alias do="make && cpct_winape -a"
+```
+
+Lo que se hace es llamar a `make` y en caso de que se haya ensamblado correctamente, se ejecuta el comando `cpct_winape -a`
+
+Nos aparecerá esto:
+
+(Dibujo)
+
+
+TODO
+(Mirar el main.map)
+(Mirar main.lst). Las direcciones están a 0  
+Es el linker el que asigna las direcciones. En el fichero main.rst el linker ya ha añadido las direccioes (las ha resuelto)  
+
+
+min: 17:30
+
 TODO
   - Cómo llamar a funciones de CPCtelera: uso de .globl
   - Detalles de funcionamiento de ensamblador y linker
