@@ -306,6 +306,8 @@ Al ejecutarlo, este es el resultado:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/OXqLjCp7ZWA/0.jpg)](https://www.youtube.com/watch?v=OXqLjCp7ZWA&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=2)
 
+### Leer el teclado
+
 ## TODO
 
  - Leer pulsaciones de teclas e interpretarlas
