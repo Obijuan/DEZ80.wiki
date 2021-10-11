@@ -217,10 +217,27 @@ TODO
 min: 17:30
 
 * Movimiento del hero
-* Creación de una función para dibujar nuestro personaje: Ponemos una etiqueta y listo. La llamamos desde main
+* Creación de una función para dibujar nuestro personaje: Ponemos una etiqueta y listo. La llamamos desde main. drawHero()
 * En la cabecera ponemos los registros que modifica la función
 * Necesitamos dos variables x,y para definir la posición de nuetros personaje
 * Habrá que convertir de las posiciones x,y a la direccińo de memoria de vídeo. En cpctelera se hace con: cpct_getScreenPtr-asm: https://lronaldo.github.io/cpctelera/files/video/cpct_getScreenPtr-asm.html
+* Variables: hero_x, hero_y (39 y 80)
+* Ejecutar
+* Mirar el binario generado: practica.bin, para ver donde está el código y donde las variables
+* Llamar a la funcion cpct_getScreenPtr_asm desde drawHero(), pasando los parametros correctamente
+* ld c,(hero_x) --> ¡No existe!
+* Usamos esto: ld a,(hero_x); ld c,a
+* Otra forma: ld hl, hero_x; ld c,(hl)
+* Lo mismo para hero_y
+* Devuelve el resultado en HL
+* Hay que pasarlo a DE
+* Una forma: ex hl, de (1 byte)
+* Otra forma: ld d,h; ld e,l (pero son 2 bytes)
+* Ejecutar!
+* cambiar a otros valores: 60, 120
+* Ejecutar! Ahora debe salir en otra posicion
+* Fin de la sesión
+
 
 
 
