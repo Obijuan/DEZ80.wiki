@@ -122,14 +122,14 @@ Ya tenemos el **entorno listo** para empezar a trabajar. Vamos a crear un **cuad
 
 Para que el ensamblador tenga acceso al símbolo `cpct_drawSolidBox_asm` y que pueda llamar a la función, es necesario **declarar** esa **etiqueta** como **global** usando:
 
-```
+```asm
 ;;-- CPCtelera symbols
 .globl cpct_drawSolidBox_asm
 ```
 
 Al realizar el *linkado* la herramienta toma la dirección de esa función de la bibliotca de cpctelera. El programa para dibujar el cuadrado de 8x8 en la posición 0xC320 de la memoria de vídeo es el siguiente:
 
-```main
+```asm
 .area _DATA
 
 ;;-- CPCtelera symbols
