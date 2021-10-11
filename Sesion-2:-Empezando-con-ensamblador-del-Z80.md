@@ -209,6 +209,13 @@ En el fichero **main.rst** , generado por el linker, ya podemos ver las direccio
    400B 18 FE         [12]   19   jr .
 ```
 
+## Función drawHero()
+
+El código que pinta el persona lo llevamos a una función: **drawHero()**. Para definir funciones simplemente ponemos su etiqueta y escribirmos el código. Añadimos una función de cabecera para indicar lo que hace. La llamamos desde main:
+
+```asm
+```
+
 
 
 TODO
@@ -216,7 +223,6 @@ TODO
 
 min: 17:30
 
-* Movimiento del hero
 * Creación de una función para dibujar nuestro personaje: Ponemos una etiqueta y listo. La llamamos desde main. drawHero()
 * En la cabecera ponemos los registros que modifica la función
 * Necesitamos dos variables x,y para definir la posición de nuetros personaje
