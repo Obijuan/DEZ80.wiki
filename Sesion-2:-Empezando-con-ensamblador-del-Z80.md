@@ -181,7 +181,7 @@ Nuestro programa (_main) está situado a partir de la dirección 0x4000. La func
 
 En el fichero **main.lst** vemos el código máquina que se ha generado para cada parte de nuestro **fichero main.s**
 
-```
+```asm
    0000                      11 _main::
                              12 
                              13   ;; Draw a Box
@@ -197,7 +197,7 @@ Las direcciones de etiquetas globales se dejan a 0 porque el ensamblador no cono
 
 En el fichero **main.rst** , generado por el linker, ya podemos ver las direcciones resueltas y sus valores reales:
 
-```
+```asm
    4000                      11 _main::
                              12 
                              13   ;; Draw a Box
