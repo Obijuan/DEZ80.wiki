@@ -302,8 +302,27 @@ Al ejecutarlo, este es el resultado:
 
 # Sesión 2.2
 
+* [Vídeo 1. Sesion 2-1: Empezando con Ensamblador del Z80](https://www.youtube.com/watch?v=OXqLjCp7ZWA&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=2)
 
-* [Vídeo 1. Sesion 2-1: Empezando con Ensamblador del Z80](https://www.youtube.com/watch?v=13JGNTWcNLA&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=1)
+[![Click to see the youtube video](http://img.youtube.com/vi/OXqLjCp7ZWA/0.jpg)](https://www.youtube.com/watch?v=OXqLjCp7ZWA&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=2)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/13JGNTWcNLA/0.jpg)](https://www.youtube.com/watch?v=13JGNTWcNLA&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=1)
+## TODO
 
+ - Leer pulsaciones de teclas e interpretarlas
+   - Mover un personaje en función de las pulsaciones de tecla detectadas
+   - Fichero de inclusión para los cpct_keyId que identifican las teclas
+   - Interpretación de valores de retorno de pulsaciones de teclas
+   - Comprobaciones en ensamblador: uso de SUB y CP con JR Z
+   - Lectura y actualización de variables en memoria
+   - Uso de etiquetas y de modos de direccionamiento: DIRECTO e INDIRECTO
+   - Depurando errores usando el debugger interno de WinAPE
+   - Uso del fichero .MAP para localizar funciones y poner breakpoints
+   - Análisis de sistuaciones problemáticas: movimientos que dejan rastro y movimientos con saltos
+   - Añadiendo parámetros a una función para evitar duplicados de código
+   - Uso de la pila para salvar valores mientras los registros son usados: PUSH y POP
+   - Advertencia sobre problemas potenciales de errores en el uso de la pila
+   - Tratando problemas del Raster: evitando parpadeos
+   - Uso de HALT versus espera a VSYNC
+   - Planteamiento de ejercicios: Check de límites y otros movimientos
+
+Este vídeo es la primera parte de una serie de 3 de introducción a la programación en ensamblador para Z80 creando videojuegos.
