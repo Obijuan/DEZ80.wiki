@@ -7,6 +7,7 @@
   * [Abriendo el proyecto en VSCODE](#abriendo-el-proyecto-en-vscode)  
   * [Dibujando un solid box con CPCtelera](#dibujando-un-solid-box-con-cpctelera)  
   * [Función drawHero()](#funci%C3%B3n-drawhero)  
+* [Sesión 2.2](#sesi%C3%B3n-22)  
   
 # Introducción a la Parte II
 
