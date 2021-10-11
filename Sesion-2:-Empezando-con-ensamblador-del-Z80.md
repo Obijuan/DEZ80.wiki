@@ -260,32 +260,9 @@ Las variables las definidmos en el área _DATA, usando las directivas `.db`
 hero_x: .db 39 ;;-- x position (in bytes [0-79])
 hero_y: .db 80 ;;-- y posicion (in pixels [0-199])
 
-;;-- CPCtelera symbols
-.globl cpct_drawSolidBox_asm
-
 .area _CODE
 
-;;===============================
-;; drawHero
-;;
-;; DESTROYs: AF, BC, DE, 
-;;===============================
-drawHero:
-  ;; Draw a Box
-  ld    de, #0xC320    ;; Location
-  ld     a, #0x0F      ;; Cyan
-  ld    bc, #0x0802    ;; Height, Width: 8x8 pixels
-  call  cpct_drawSolidBox_asm
-  ret
-
-;;===============================
-;;  Main program entry
-;;===============================
-_main::
-
-  call drawHero
-
-  jr .
+...
 ```
 
 TODO
