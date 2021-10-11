@@ -257,45 +257,49 @@ Las variables las definidmos en el área _DATA, usando las directivas `.db`
 ;;===================================
 ;; VARIABLES
 ;;===================================
-hero_x: .db 39 ;;-- x position (in bytes [0-79])
-hero_y: .db 80 ;;-- y posicion (in pixels [0-199])
+hero_x: .db #39 ;;-- x position (in bytes [0-79])
+hero_y: .db #80 ;;-- y posicion (in pixels [0-199])
 
 .area _CODE
 
 ...
 ```
 
-TODO
+Las **variables** de posición **x,y** se tienen que convertir a **memoria de vídeo**. Usamos la función [cpct_getScreenPtr-asm](https://lronaldo.github.io/cpctelera/files/video/cpct_getScreenPtr-asm.html). La nueva función drawHero() queda ahora así:
+
+```asm
+;;===============================
+;; drawHero
+;;
+;; DESTROYs: AF, BC, DE, HL
+;;===============================
+drawHero:
+
+  ;;-- Convert the hero_x, hero_y variables into
+  ;;-- the corresponding address in the Video memory
+  ld   de, #0xC000  ;;-- Video initial address
+  ld    a,(hero_x)
+  ld    c,a         ;;-- Hero x position
+  ld    a,(hero_y)
+  ld    b,a         ;;-- Hero y position
+  call cpct_getScreenPtr_asm
+
+  ;; HL contains the video address
+  ;; move it to the DE register
+  ex de, hl
+
+  ;; Draw a Box (our hero!)
+  ld     a, #0x0F      ;; Cyan
+  ld    bc, #0x0802    ;; Height, Width: 8x8 pixels
+  call  cpct_drawSolidBox_asm
+  ret
+```
+
+Al ejecutarlo, este es el resultado:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-10.png)
+
+# Sesión 2.2
 
 
-min: 17:30
-
-* Habrá que convertir de las posiciones x,y a la direccińo de memoria de vídeo. En cpctelera se hace con: cpct_getScreenPtr-asm: https://lronaldo.github.io/cpctelera/files/video/cpct_getScreenPtr-asm.html
-* Variables: hero_x, hero_y (39 y 80)
-* Ejecutar
-* Mirar el binario generado: practica.bin, para ver donde está el código y donde las variables
-* Llamar a la funcion cpct_getScreenPtr_asm desde drawHero(), pasando los parametros correctamente
-* ld c,(hero_x) --> ¡No existe!
-* Usamos esto: ld a,(hero_x); ld c,a
-* Otra forma: ld hl, hero_x; ld c,(hl)
-* Lo mismo para hero_y
-* Devuelve el resultado en HL
-* Hay que pasarlo a DE
-* Una forma: ex hl, de (1 byte)
-* Otra forma: ld d,h; ld e,l (pero son 2 bytes)
-* Ejecutar!
-* cambiar a otros valores: 60, 120
-* Ejecutar! Ahora debe salir en otra posicion
-* Fin de la sesión
-
-
-
-
-TODO
-  - Creación de rutinas/funciones básicas en ensamblador
-  - Reserva de memoria para variables y datos en ensamblador
-  - Uso de cpct_getScreenPtr para calcular posiciones de memoria.
-  - Análisis de binarios generados y ubicación de áreas de memoria relocatables
-  - Formas básicas de direccionamiento de memoria en Z80
-  - Tabla de opcodes e instrucciones válidas en Ensamblador Z80
 
