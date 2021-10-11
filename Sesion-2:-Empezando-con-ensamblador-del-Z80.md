@@ -161,7 +161,12 @@ Lo que se hace es llamar a `make` y en caso de que se haya ensamblado correctame
 
 Nos aparecerá esto:
 
-(Dibujo)
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/cpctelera-09.png)
+
+En la documentación de la función vemos los parámetros que le tenemos que pasar:
+* **DE**: Dirección de video a partir de la que dibujar el recuadro
+* **A**: Patrón de color a usar. En nuestro caso 4 píxeles azules
+* **BC**: La altura y la anchura. ¡OJO! La altura es en píxeles y la anchura en bytes!!!
 
 
 TODO
