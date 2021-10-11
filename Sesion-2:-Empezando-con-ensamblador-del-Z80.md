@@ -6,6 +6,7 @@
   * [Creación de un proyecto ensamblador en CPCTelera](#creaci%C3%B3n-de-un-proyecto-ensamblador-en-cpctelera)  
   * [Abriendo el proyecto en VSCODE](#abriendo-el-proyecto-en-vscode)  
   * [Dibujando un solid box con CPCtelera](#dibujando-un-solid-box-con-cpctelera)  
+  * [Función drawHero()](#funci%C3%B3n-drawhero)  
   
 # Introducción a la Parte II
 
