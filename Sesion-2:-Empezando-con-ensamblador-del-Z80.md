@@ -214,8 +214,39 @@ En el fichero **main.rst** , generado por el linker, ya podemos ver las direccio
 El código que pinta el persona lo llevamos a una función: **drawHero()**. Para definir funciones simplemente ponemos su etiqueta y escribirmos el código. Añadimos una función de cabecera para indicar lo que hace. La llamamos desde main:
 
 ```asm
+.area _DATA
+
+;;-- CPCtelera symbols
+.globl cpct_drawSolidBox_asm
+
+.area _CODE
+
+;;===============================
+;; drawHero
+;;
+;; DESTROYs: AF, BC, DE, 
+;;===============================
+drawHero:
+  ;; Draw a Box
+  ld    de, #0xC320    ;; Location
+  ld     a, #0x0F      ;; Cyan
+  ld    bc, #0x0802    ;; Height, Width: 8x8 pixels
+  call  cpct_drawSolidBox_asm
+  ret
+
+;;===============================
+;;  Main program entry
+;;===============================
+_main::
+
+  call drawHero
+
+  jr .
 ```
 
+Para dibujar el persona necesitamo definir **dos variables**, que contengan las **posiciones x,y** del personaje. ¡OJO! La **variable x** está en **bytes**, mientras que la de **y** en **pixeles**. Los rangos son por tanto: 
+* **x**: [0-79]
+* **y**: [0-199]
 
 
 TODO
@@ -223,8 +254,6 @@ TODO
 
 min: 17:30
 
-* Creación de una función para dibujar nuestro personaje: Ponemos una etiqueta y listo. La llamamos desde main. drawHero()
-* En la cabecera ponemos los registros que modifica la función
 * Necesitamos dos variables x,y para definir la posición de nuetros personaje
 * Habrá que convertir de las posiciones x,y a la direccińo de memoria de vídeo. En cpctelera se hace con: cpct_getScreenPtr-asm: https://lronaldo.github.io/cpctelera/files/video/cpct_getScreenPtr-asm.html
 * Variables: hero_x, hero_y (39 y 80)
