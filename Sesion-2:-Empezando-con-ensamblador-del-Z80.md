@@ -168,19 +168,55 @@ En la documentación de la función vemos los parámetros que le tenemos que pas
 * **A**: Patrón de color a usar. En nuestro caso 4 píxeles azules
 * **BC**: La altura y la anchura. ¡OJO! La altura es en píxeles y la anchura en bytes!!!
 
+En el fichero `practica.map` encontramos las etiquetas definidas y los valores asignados:
+
+```
+Value     Global                              Global Defined In Module
+-----     --------------------------------   ------------------------
+00004000  _main                              
+0000400D  cpct_drawSolidBox_asm               cpct_sprites
+```
+
+Nuestro programa (_main) está situado a partir de la dirección 0x4000. La función `cpct_drawSolidBox_asm` está situada a partir de la dirección 0x400D. El símbolo está definido dentro del módulo `cpct_sprites`
+
+En el fichero **main.lst** vemos el código máquina que se ha generado para cada parte de nuestro **fichero main.s**
+
+```
+   0000                      11 _main::
+                             12 
+                             13   ;; Draw a Box
+   0000 11 20 C3      [10]   14   ld    de, #0xC320    ;; Location
+   0003 3E 0F         [ 7]   15   ld     a, #0x0F      ;; Cyan
+   0005 01 02 08      [10]   16   ld    bc, #0x0802    ;; Height, Width: 8x8 pixels
+   0008 CD 00 00      [17]   17   call  cpct_drawSolidBox_asm
+                             18 
+   000B 18 FE         [12]   19   jr .
+```
+
+Las direcciones de etiquetas globales se dejan a 0 porque el ensamblador no conoce sus direcciones de memoria. Será luego el **linker** el que les asigne el valor correcto. Así por ejemplo, en la instrucción de `call cpct_drawSolidBox_asm` se genera el siguiente código máquina: `CD 00 00`.  La dirección del call es 0000
+
+En el fichero **main.rst** , generado por el linker, ya podemos ver las direcciones resueltas y sus valores reales:
+
+```
+   4000                      11 _main::
+                             12 
+                             13   ;; Draw a Box
+   4000 11 20 C3      [10]   14   ld    de, #0xC320    ;; Location
+   4003 3E 0F         [ 7]   15   ld     a, #0x0F      ;; Cyan
+   4005 01 02 08      [10]   16   ld    bc, #0x0802    ;; Height, Width: 8x8 pixels
+   4008 CD 0D 40      [17]   17   call  cpct_drawSolidBox_asm
+                             18 
+   400B 18 FE         [12]   19   jr .
+```
+
+
 
 TODO
-(Mirar el main.map)
-(Mirar main.lst). Las direcciones están a 0  
-Es el linker el que asigna las direcciones. En el fichero main.rst el linker ya ha añadido las direccioes (las ha resuelto)  
 
 
 min: 17:30
 
 TODO
-  - Cómo llamar a funciones de CPCtelera: uso de .globl
-  - Detalles de funcionamiento de ensamblador y linker
-  - Uso básico de CPCtelera para dibujar Solid Boxes
   - Creación de rutinas/funciones básicas en ensamblador
   - Reserva de memoria para variables y datos en ensamblador
   - Uso de cpct_getScreenPtr para calcular posiciones de memoria.
