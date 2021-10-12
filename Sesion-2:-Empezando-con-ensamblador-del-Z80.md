@@ -10,6 +10,7 @@
 * [Sesión 2.2](#sesi%C3%B3n-22)  
   * [Leer el teclado](#leer-el-teclado)  
   * [Borrado del personaje](#borrado-del-personaje)  
+  * [Bucle principal](#bucle-principal)  
   
 # Introducción a la Parte II
 
