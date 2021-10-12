@@ -603,8 +603,9 @@ _main::
     jr main_loop
   
 ```
+#### Movimiento a izquierda y derecha
 
-2. Utilizar las teclas izquierda y derecha
-3. Evitar que se salga por los lados
 
-* Siguiente paso: Salto con w
+### Evitar que salga por los lados
+
+
