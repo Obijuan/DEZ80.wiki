@@ -14,6 +14,7 @@
   * [Programa final](#programa-final)  
   * [Tareas para practicar](#tareas-para-practicar)  
     * [Dibujar suelo](#dibujar-suelo)  
+    * [Movimiento a izquierda y derecha](#movimiento-a-izquierda-y-derecha)  
   
 # Introducción a la Parte II
 
