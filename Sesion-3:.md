@@ -15,4 +15,12 @@
 
 ## TODO
 
+Separando el código ensamblador en múltiples ficheros fuente en ensamblador de Z80, aprovechando el sistema de compilación de CPCtelera:
+   - Ventajas de usar múltiples ficheros
+   - Mejor uso de las áreas de código máquina
+   - Etiquetas globales y locales
+   - Simulación de datos públicos y privados a nivel de fichero
+   - Refactorización del código
+   - Uso de include y ficheros de cabecera entendiendo su funcionamiento
+   - Explicación de problema de linkado al declarar símbolos que no van a ser usados
 
