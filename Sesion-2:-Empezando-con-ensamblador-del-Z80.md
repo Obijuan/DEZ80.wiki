@@ -311,7 +311,7 @@ Al ejecutarlo, este es el resultado:
 
 # Sesión 2.2
 
-* [Vídeo 1. Sesion 2-1: Empezando con Ensamblador del Z80](https://www.youtube.com/watch?v=OXqLjCp7ZWA&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=2)
+* [Vídeo 2. Sesion 2-2: Empezando con Ensamblador del Z80](https://www.youtube.com/watch?v=OXqLjCp7ZWA&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=2)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/OXqLjCp7ZWA/0.jpg)](https://www.youtube.com/watch?v=OXqLjCp7ZWA&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=2)
 
