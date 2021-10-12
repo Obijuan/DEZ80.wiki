@@ -672,4 +672,10 @@ checkUserInput:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/animacion-02.gif)
 
+# Sesión 2.3
+
+* [Vídeo 1. Sesion 2-1: Empezando con Ensamblador del Z80](https://www.youtube.com/watch?v=OXqLjCp7ZWA&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=2)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/OXqLjCp7ZWA/0.jpg)](https://www.youtube.com/watch?v=OXqLjCp7ZWA&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=2)
+
 
