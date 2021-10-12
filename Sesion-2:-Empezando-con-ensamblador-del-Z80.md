@@ -529,8 +529,80 @@ _main::
 
 ### Tareas para practicar
 
-* 1. Dibujar suelo (leer documentación)
-* 2. Utilizar las teclas izquierda y derecha
-* 3. Evitar que se salga por los lados
+#### Dibujar suelo
+
+El suelo está implementado en la **función drawGround()**
+
+```asm
+;;===============================
+;; drawGround
+;;
+;; INPUT:
+;;   A => Color Pattern
+;;
+;; DESTROYs: AF, BC, DE, HL
+;;===============================
+drawGround:
+
+  push AF ;;-- Save the color pattern
+
+  ;;-- Draw the half-left side of the ground
+  ld   de, #0xC000  ;;-- Video initial address
+  ld   bc, #0x5800  ;;-- Position: 0,0x50
+  call cpct_getScreenPtr_asm
+
+  ex de, hl      ;;-- DE=video address for the ground
+  pop AF         ;;-- Color pattern
+  push AF        ;;-- Save the color pattern
+  ld bc, #0x0240 ;;-- B: height (Pixels), C: width [1-64]
+  call cpct_drawSolidBox_asm
+
+  ;;-- Draw the half-right side of the ground
+  ld   de, #0xC000  ;;-- Video initial address
+  ld   bc, #0x5840  ;;-- Position: 0x50,0x58
+  call cpct_getScreenPtr_asm
+
+  ex de, hl      ;;-- DE=video address for the ground
+  pop AF         ;;-- Color pattern
+  ld bc, #0x0210 ;;-- B: height (Pixels), C: width [1-64]
+  call cpct_drawSolidBox_asm
+
+  ret
+```
+
+Hay que llamar 2  veces a la función drawSolidBox, ya que no permite usar anchos mayores de 64.  Para cubrir todo el suelo hay que dibujar dos veces
+
+El bucle principal queda así:
+
+```asm
+;;===============================
+;;  Main program entry
+;;===============================
+_main::
+
+  ;;-- Draw the Ground in red color
+  ld a, #0xFF     ;;-- Red pattern
+  call drawGround
+
+  main_loop:
+    ;; Erase previous hero
+    ld a,#0x00            ;; Color pattern: 0 (Background)
+    call drawHero
+  
+    call checkUserInput   ;; Check if user pressed keys
+    
+    ;;-- Draw the hero
+    ld a,#0x0F            ;; Color pattern: Cyan
+    call drawHero         
+  
+    ;;-- Wait for the raster to finish
+    call cpct_waitVSYNC_asm
+    
+    jr main_loop
+  
+```
+
+2. Utilizar las teclas izquierda y derecha
+3. Evitar que se salga por los lados
 
 * Siguiente paso: Salto con w
