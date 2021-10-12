@@ -15,6 +15,7 @@
   * [Tareas para practicar](#tareas-para-practicar)  
     * [Dibujar suelo](#dibujar-suelo)  
     * [Movimiento a izquierda y derecha](#movimiento-a-izquierda-y-derecha)  
+    * [Evitar que salga por los lados](#evitar-que-salga-por-los-lados)  
   
 # Introducción a la Parte II
 
