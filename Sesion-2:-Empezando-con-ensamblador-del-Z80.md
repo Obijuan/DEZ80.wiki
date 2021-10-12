@@ -9,6 +9,7 @@
   * [Función drawHero()](#funci%C3%B3n-drawhero)  
 * [Sesión 2.2](#sesi%C3%B3n-22)  
   * [Leer el teclado](#leer-el-teclado)  
+  * [Borrado del personaje](#borrado-del-personaje)  
   
 # Introducción a la Parte II
 
