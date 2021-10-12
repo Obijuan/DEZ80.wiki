@@ -13,6 +13,7 @@
   * [Bucle principal](#bucle-principal)  
   * [Programa final](#programa-final)  
   * [Tareas para practicar](#tareas-para-practicar)  
+    * [Dibujar suelo](#dibujar-suelo)  
   
 # Introducción a la Parte II
 
