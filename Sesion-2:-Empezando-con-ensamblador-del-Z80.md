@@ -606,6 +606,7 @@ _main::
 ```
 #### Movimiento a izquierda y derecha
 
+En la función `checkUserInput` se comprueba la tecla A tras la D, y se decrementa la variable `hero_x` si se ha pulsado
 
 ### Evitar que salga por los lados
 
