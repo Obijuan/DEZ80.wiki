@@ -1,4 +1,5 @@
 # Contenidos
+* [Sesión 3.1: Depurando el salto del personaje en ensamblador de Z80](#sesi%C3%B3n-31-depurando-el-salto-del-personaje-en-ensamblador-de-z80)
 
 # Sesión 3.1: Depurando el salto del personaje en ensamblador de Z80
 
