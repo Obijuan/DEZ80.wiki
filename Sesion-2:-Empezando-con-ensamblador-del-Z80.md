@@ -12,6 +12,7 @@
   * [Borrado del personaje](#borrado-del-personaje)  
   * [Bucle principal](#bucle-principal)  
   * [Programa final](#programa-final)  
+  * [Tareas para practicar](#tareas-para-practicar)  
   
 # Introducción a la Parte II
 
