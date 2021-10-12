@@ -522,10 +522,12 @@ _main::
   jr _main
 ```
 
-## TODO
+* **Resultado**:
 
 
--Tareas:
+
+### Tareas para practicar
+
 * 1. Dibujar suelo (leer documentación)
 * 2. Utilizar las teclas izquierda y derecha
 * 3. Evitar que se salga por los lados
