@@ -679,24 +679,204 @@ checkUserInput:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/WVUrj1fAZk4/0.jpg)](https://www.youtube.com/watch?v=WVUrj1fAZk4&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=3)
 
-## TODO
+## Función moveHero
 
-Última parte de la introducción básica a la programación en ensamblador con #CPCtelera. Realizamos los últimos añadidos a nuestro prototipo de videojuego de ejemplo:
+El movimiento del personaje se consigue mediante la actualización de la variable `hero_x`. Al actualizarla hay que comprobar también que no se rebasen sus límites. Por ello creados las funciones `moveHeroRight` y `moveHeroLeft`
 
-  - Condicionales y control del flujo en ensamblador (Equivalencia con if-else)
-  - Comprobaciones de pulsación de tecla encadenadas
-  - Comprobación básica de colisiones con límites
-  - Cálculos constantes realizados automáticamente por el ensamblador
-  - Selección de saltos condicionales y configuración óptima del flujo
-  - Diferencias entre JR y JP para saltos incondicionales
-  - Uso de múltiples etiquetas y cuestión sobre el impacto en el rendimiento
-  - Problema de crecimiento del código en ensamblador
-  - Conceptualización en ensamblador usando rutinas/funciones para modularizar
-  - Concepto y creación de una tabla de saltos
-  - Acceso a los miembros de una tabla (array) a partir de su índice
-  - Inicio y control de los movimientos del salto de un personaje
-  - Valores inmediatos en registros requieren hash
+```asm
+;;=============================================
+;; moveHeroRight: Move the hero to the right
+;;  (inside the line limits)
+;;
+;; DESTROYS:
+;;=============================================
+moveHeroRight:
+  ld a, (hero_x)  ;;-- A =  hero_x
 
-Este vídeo es la tercera parte de una serie de 3 de introducción a la programación en ensamblador para Z80 creando videojuegos.
+  ;;- Check if the hero_x has reached its maximum value
+  cp #80-2                 ;; Check against right limit
+  jr z,do_not_move_r      
 
+    ;;- No max reached: increase the hero_x by 1
+    inc a           ;;-- A = A + 1
+    ld (hero_x),a   ;;-- hero_x = A
+
+  do_not_move_r:
+  ret
+
+;;=============================================
+;; moveHeroLeft: Move the hero to the left
+;;  (inside the line limits)
+;;
+;; DESTROYS:
+;;=============================================
+moveHeroLeft:
+  ;;-- Decrease the hero_y value by 1 (Hero_x = Hero_x - 1)
+  ;;-- (only is decreased if it is greather than 0)
+  ld a, (hero_x)
+  cp #0  ;;-- hero_x == 0?
+  jr z, do_not_move_l   ;;-- Yes: Finish
+
+  ;;-- Decrease the hero_x
+  dec a
+  ld (hero_x), a
+
+  do_not_move_l:
+  ret
+```
+## Función checkUserInput
+
+La función de comprobar el teclado queda ahora más limpia. Sólo se hacen cosas relacionadas con el teclado y se llama a las acciones correspondientes
+
+```asm
+;;===============================
+;; checkUserInput: Read the keyboard and update the position
+;; of our hero
+;;
+;; DESTROYs: 
+;;===============================
+checkUserInput:
+
+  ;;-- Scan the whole keyboard
+  call cpct_scanKeyboard_asm
+
+  ;;-- Check for key 'D' being pressed
+  ld hl, #Key_D               ;;-- hl = Key_D Keycode
+  call cpct_isKeyPressed_asm
+  cp #0                  ;; check A == 0
+  jr z, d_not_pressed    ;;-- Jump if D is not pressed
+
+    ;;-- D is pressed
+    call moveHeroRight
+
+  d_not_pressed:
+
+  ;;-- Check for the key 'A' being pressed
+  ld hl, #Key_A               ;;-- hl = Key_A Keycode
+  call cpct_isKeyPressed_asm
+  cp #0                       ;; check A == 0
+  jr z, a_not_pressed         ;;-- Jump if D is not pressed
+
+    ;;-- A is pressed
+    call moveHeroLeft
+
+  a_not_pressed:
+
+  ;;-- Check for the key 'W' being pressed
+  ld hl, #Key_W               ;;-- hl = Key_W Keycode
+  call cpct_isKeyPressed_asm
+  cp #0                       ;; check A == 0
+  jr z, w_not_pressed         ;;-- Jump if D is not pressed
+
+    ;;-- W is pressed
+    call startJump
+
+  w_not_pressed:
+  ret
+```
+
+## Implementación del salto
+
+El salto se activa con la tecla 'w'. Al hacerlo, se actualiza la variable `hero_y` con un cierto incremento en cada fotograma, hasta que se acaba el salto. La variable `hero_jump` se usa para identificar todos los fotogramas del salto. Inicialmente vale -1 que significa que no se está saltando
+
+Los incrementos a aplicar en cada fotograma se almacenan en la tabla `jumptable` (que se llama tabla de salto):
+
+```asm
+;;-- HERO DATA
+hero_x:    .db #39  ;;-- x position (in bytes [0-79])
+hero_y:    .db #80  ;;-- y posicion (in pixels [0-199])
+hero_jump: .db #-1  ;;-- Are we jumping? 
+
+;;-- Jump table
+jumptable: 
+  .db #-3, #-2, #-1, #-1
+  .db #-1,  #0,  #0, #0
+  .db #1,  #2,  #2, #3
+  .db #0x80
+```
+
+En el bucle principal se llama a la función `jumpControl` para actualizar la posición y del personaje si se está realizando el salto
+
+```asm
+main_loop:
+    ;; Erase previous hero
+    ld a,#0x00            ;; Color pattern: 0 (Background)
+    call drawHero
+
+    call jumpControl  ;;-- Do jumps
+  
+    call checkUserInput   ;; Check if user pressed keys
+    
+    ;;-- Draw the hero
+    ld a,#0xFF            ;; Color pattern: Cyan
+    call drawHero         
+  
+    ;;-- Wait for the raster to finish
+    call cpct_waitVSYNC_asm
+    
+    jr main_loop
+```
+
+La función jumpControl acceder a la tabla, leer el incremento actual, se lo aplica a la variable hero_y y actualiza `hero_jump` para apuntar al siguiente valor de la tabla. El numero 0x80 se usa para indicar el final de la tabla
+
+```asm
+;;=====================================
+;; Control the hero jump
+;;=====================================
+jumpControl:
+  ld a,(hero_jump)  ;; A=Hero jump status
+  cp #-1            ;; Are we jumping?
+  ret z             ;; No jumping, return
+
+  ;;-- Move Hero
+  ;;-- Calculate HL = jumptable[A]
+  ld hl, #jumptable  ;;-- HL ponts to the jumptable
+  ld b, #0
+  ld c, a           ;; BC = A
+  add hl,bc         ;; HL = HL + Satus. Address of the current jump position
+
+  ;;-- Calculate the new hero_y pos
+  ld b, (hl)      ;;-- Get the current jump increment
+  ld a,b
+  cp #0x80        ;;-- Check if it is the last position
+  jr z,update_jump_index
+
+    ;;-- NOT the last position
+    ;;-- update the hero_y 
+    ld a, (hero_y)  ;;-- Get the hero_y
+    add b           ;;-- A = A + B (current pos)
+    ld (hero_y),a   ;;-- Updated hero_y
+
+    ;;-- Increment hero_jump index
+    ld a, (hero_jump)
+    inc a
+    ld (hero_jump),a
+    jr continue_jump
+
+  update_jump_index:
+    ld a,#-1
+    ld (hero_jump),a
+
+  continue_jump:
+  ret
+```
+
+Desde la función `checkUserInput` se llama a la función `startJump` cada vez que se aprieta la tecla W. En la función se comprueba si ya se está saltando. Si es así, se continua
+
+
+```asm
+;;=============================================
+;; startJump
+;;
+;; DESTROYS:
+;;=============================================
+startJump:
+  ld a,(hero_jump)
+  cp #-1           ;; Are we already jumping?
+  ret nz           ;; Yes: ret
+
+  ld a, #0
+  ld (hero_jump), a
+  ret
+```
 
