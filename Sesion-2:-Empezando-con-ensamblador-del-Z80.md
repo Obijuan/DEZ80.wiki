@@ -611,4 +611,65 @@ En la función `checkUserInput` se comprueba la tecla A tras la D, y se decremen
 
 ### Evitar que salga por los lados
 
+Para que el personaje esté en la misma horizontal hay que restringir el valor de `hero_x` a [0, 79]. Dentro de la función `checkUserInput` modicamos el valor de la variable sólo si está dentro del rango
+
+```asm
+;;===============================
+;; checkUserInput: Read the keyboard and update the position
+;; of our hero
+;;
+;; DESTROYs: 
+;;===============================
+checkUserInput:
+
+  ;;-- Scan the whole keyboard
+  call cpct_scanKeyboard_asm
+
+  ;;-- Check for key 'D' being pressed
+  ld hl, #Key_D               ;;-- hl = Key_D Keycode
+  call cpct_isKeyPressed_asm
+  cp #0                  ;; check A == 0
+  jr z, d_not_pressed    ;;-- Jump if D is not pressed
+
+    ;;-- D is pressed
+    ;;-- Increase the hero_x value by 1 (Hero_x = Hero_x + 1)
+    ld a, (hero_x)  ;;-- A =  hero_x
+
+    ;;- Check if the hero_x has reached its maximum value
+    cp #78
+    jr z,checkUserInput_end  ;;-- Max value reached: end
+
+    ;;- No max reached: increase the hero_x by 1
+    inc a           ;;-- A = A + 1
+    ld (hero_x),a   ;;-- hero_x = A
+
+    jr checkUserInput_end
+
+  d_not_pressed:
+  ;;-- Check for the key 'A' being pressed
+  ld hl, #Key_A               ;;-- hl = Key_A Keycode
+  call cpct_isKeyPressed_asm
+  cp #0                  ;; check A == 0
+  jr z, a_not_pressed    ;;-- Jump if D is not pressed
+
+    ;;-- A is pressed
+    ;;-- Decrease the hero_y value by 1 (Hero_x = Hero_x - 1)
+    ;;-- (only is decreased if it is greather than 0)
+    ld a, (hero_x)
+    cp #0  ;;-- hero_x == 0?
+    jr z, checkUserInput_end   ;;-- Yes: Finish
+
+    ;;-- Decrease the hero_x
+    dec a
+    ld (hero_x), a
+
+  a_not_pressed:
+  checkUserInput_end:
+  ret
+```
+
+* **Resultado**
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/animacion-02.gif)
+
 
