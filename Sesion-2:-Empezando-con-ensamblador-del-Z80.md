@@ -19,6 +19,7 @@
 * [Sesión 2.3](#sesi%C3%B3n-23)  
   * [Función moveHero](#funci%C3%B3n-movehero)  
   * [Función checkUserInput](#funci%C3%B3n-checkuserinput)  
+  * [Implementación del salto](#implementaci%C3%B3n-del-salto)  
   
 # Introducción a la Parte II
 
