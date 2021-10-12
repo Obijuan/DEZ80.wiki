@@ -675,8 +675,28 @@ checkUserInput:
 
 # Sesión 2.3
 
-* [Vídeo 1. Sesion 2-1: Empezando con Ensamblador del Z80](https://www.youtube.com/watch?v=OXqLjCp7ZWA&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=2)
+* [Vídeo 3. Sesion 2-3: Empezando con Ensamblador del Z80](https://www.youtube.com/watch?v=WVUrj1fAZk4&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=3)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/OXqLjCp7ZWA/0.jpg)](https://www.youtube.com/watch?v=OXqLjCp7ZWA&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=2)
+[![Click to see the youtube video](http://img.youtube.com/vi/WVUrj1fAZk4/0.jpg)](https://www.youtube.com/watch?v=WVUrj1fAZk4&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=3)
+
+## TODO
+
+Última parte de la introducción básica a la programación en ensamblador con #CPCtelera. Realizamos los últimos añadidos a nuestro prototipo de videojuego de ejemplo:
+
+  - Condicionales y control del flujo en ensamblador (Equivalencia con if-else)
+  - Comprobaciones de pulsación de tecla encadenadas
+  - Comprobación básica de colisiones con límites
+  - Cálculos constantes realizados automáticamente por el ensamblador
+  - Selección de saltos condicionales y configuración óptima del flujo
+  - Diferencias entre JR y JP para saltos incondicionales
+  - Uso de múltiples etiquetas y cuestión sobre el impacto en el rendimiento
+  - Problema de crecimiento del código en ensamblador
+  - Conceptualización en ensamblador usando rutinas/funciones para modularizar
+  - Concepto y creación de una tabla de saltos
+  - Acceso a los miembros de una tabla (array) a partir de su índice
+  - Inicio y control de los movimientos del salto de un personaje
+  - Valores inmediatos en registros requieren hash
+
+Este vídeo es la tercera parte de una serie de 3 de introducción a la programación en ensamblador para Z80 creando videojuegos.
 
 
