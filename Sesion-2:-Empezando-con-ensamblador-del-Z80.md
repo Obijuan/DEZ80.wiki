@@ -16,6 +16,7 @@
     * [Dibujar suelo](#dibujar-suelo)  
     * [Movimiento a izquierda y derecha](#movimiento-a-izquierda-y-derecha)  
     * [Evitar que salga por los lados](#evitar-que-salga-por-los-lados)  
+* [Sesión 2.3](#sesi%C3%B3n-23)  
   
 # Introducción a la Parte II
 
