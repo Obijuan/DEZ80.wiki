@@ -11,6 +11,7 @@
   * [Leer el teclado](#leer-el-teclado)  
   * [Borrado del personaje](#borrado-del-personaje)  
   * [Bucle principal](#bucle-principal)  
+  * [Programa final](#programa-final)  
   
 # Introducción a la Parte II
 
