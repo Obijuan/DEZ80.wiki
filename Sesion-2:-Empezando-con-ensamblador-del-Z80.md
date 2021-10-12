@@ -309,12 +309,49 @@ Al ejecutarlo, este es el resultado:
 
 ### Leer el teclado
 
-min 26:10
-Borrar el hero
+Vamos a mover nuestro personaje con las teclas. Para ello tenemos que leer el teclado. Implementamos la función `checkUserInput`
+
+```asm
+;;===============================
+;; checkUserInput: Read the keyboard and update the position
+;; of our hero
+;;
+;; DESTROYs: 
+;;===============================
+checkUserInput:
+
+  ;;-- Scan the whole keyboard
+  call cpct_scanKeyboard_asm
+
+  ;;-- Check for key 'D' being pressed
+  ld hl, #Key_D               ;;-- hl = Key_D Keycode
+  call cpct_isKeyPressed_asm
+  cp #0                  ;; check A == 0
+  jr z, d_not_pressed    ;;-- Jump if D is not pressed
+
+    ;;-- D is pressed
+    ;;-- Increase the hero_x value by 1 (Hero_x = Hero_x + 1)
+    ld a, (hero_x)  ;;-- A =  hero_x
+    inc a           ;;-- A = A + 1
+    ld (hero_x),a   ;;-- hero_x = A
+
+  d_not_pressed:
+  ret
+```
+
+Se usa la función [cpct_scanKeyboard](https://lronaldo.github.io/cpctelera/files/keyboard/cpct_scanKeyboard-s.html) de cpctelera, que realiza una lectura del teclado y almacena el estado de las teclas pulsadas
+
+Llamando a la función [cpct_isKeyPressed_asm](https://lronaldo.github.io/cpctelera/files/keyboard/cpct_isKeyPressed-s.html) se comprueba si una tecla particular se ha apretado. En nuestro ejemplo hacemos que el personaje se mueva hacia la derecha con la **tecla D** por lo que le pasamos el valor `Key_D` en HL. Si la tecla está pulsada se incrementa la variable `hero_pos`
+
+Los **códigos de las teclas** están accesible mediante este include:
+
+```
+.include "keyboard/keyboard.s"
+```
+### Borrado del personaje
 
 ## TODO
 
- - Leer pulsaciones de teclas e interpretarlas
  - Mover un personaje en función de las pulsaciones de tecla detectadas
  - Fichero de inclusión para los cpct_keyId que identifican las teclas
  - Interpretación de valores de retorno de pulsaciones de teclas
@@ -333,3 +370,9 @@ Borrar el hero
 
 Este vídeo es la primera parte de una serie de 3 de introducción a la programación en ensamblador para Z80 creando videojuegos.
 
+-Tareas:
+* 1. Dibujar suelo (leer documentación)
+* 2. Utilizar las teclas izquierda y derecha
+* 3. Evitar que se salga por los lados
+
+* Siguiente paso: Salto con w
