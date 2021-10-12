@@ -524,6 +524,7 @@ _main::
 
 * **Resultado**:
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-02/animacion-01.gif)
 
 
 ### Tareas para practicar
