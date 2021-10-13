@@ -1355,9 +1355,6 @@ obstacle_checkCollision::
 
 [![Click to see the youtube video](http://img.youtube.com/vi/8k-rv7-CYnM/0.jpg)](https://www.youtube.com/watch?v=8k-rv7-CYnM&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=8)
 
-## TODO
-Consejo de optimización de la detección de colisiones haciendo uso de la frecuencia estadística de los datos:
-   - Los bounding box no colisionan con la misma frecuencia en todos los ejes
-   - Utilizar los ejes donde la colisión sucede con menos frecuencia optimiza la detección (descarta antes)
-   - Tipos de juego y frecuencia esperada de colisiones
-   - Entremezclado de comprobaciones de eje en casos con frecuencias similares
+En este juego, la y colisiona casi todo el tiempo. Por eso es mejor comprobar primero las colisiones en X, que se producen menos. Así se optimiza la ejecución del código
+
+
