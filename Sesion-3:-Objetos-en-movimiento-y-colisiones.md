@@ -1160,21 +1160,117 @@ obs_h:   .db #4     ;;-- pixels
 
 ## Función de colisión
 
+La colisión la implementamos con la función pública `obstacle_checkCollision` en el fichero `obstacle.s`. Esta función sólo comprueba de momento los casos en los que NO hay colisión en el eje x: que el obstáculo esté por la izquierda del personaje, o bien por la derecha. En caso de que sí haya colisión se devuelve en A el valor 0xFF, y 0x00 en caso de no haberla. Esto nos sirve par depurar
 
+```main
+;;================================================================
+;;  Checks Collision between obstacle and another entity
+;;  Input:
+;;   HL: Points to the other entity with which to check collision
+;;  Return:
+;;   xxxxxxx
+;;================================================================
+obstacle_checkCollision::
+  ;;
+  ;; if (obs_x + obs_w <= hero_x) no collision
+  ;;
+  ;;  obs_x + obs_w - hero_x <= 0
+  ;;
+  ld a,(obs_x)
+  ld c,a
+  ld a,(obs_w)
+  add c         ;;-- A = obs_x + obs_w
+  sub (hl)      ;;-- A = obs_x + obs_w - hero_x
+  jr z, no_collision
+  jp m, no_collision
+
+  ;; if (hero_x + hero_w <= obs_x)
+  ;;  hero_x + hero_w - obs_x <= 0
+  ld a,(hl)    ; A = hero_x
+  inc hl
+  inc hl       ; HL points to hero_w
+  add (hl)     ; A = hero_x + hero_w
+  ld c,a       ; C = hero_x + hero_w
+  ld a,(obs_x) ; A = obs_x
+  ld b,a       ; B = obs_x
+  ld a,c       ; A = hero_x + hero_w
+  sub b        ; A = hero_x + hero_w - obs_x
+  jr z, no_collision
+  jp m, no_collision  
+
+
+  ;;-- Collision
+  ld a, #0xFF
+  ret 
+
+  no_collision:
+    ld a, #0x00
+
+  ret
+```
+
+Como es una función pública, la metemos en `obstacle.h.s`:
+
+```asm
+;;========================================
+;;========================================
+;; OBSTACLE PUBLIC FUNCTIONS
+;;========================================
+;;========================================
+.globl   obstacle_erase
+.globl   obstacle_draw
+.globl   obstacle_update
+.globl   obstacle_checkCollision
+```
+
+En el programa principal ponemos esto:
+
+```asm
+;;===============================
+;;  Main program entry
+;;===============================
+_main::
+
+  ;;-- Draw the Ground
+  ld a, #0xA0     ;;-- yellow pattern
+  call drawGround
+
+  main_loop:
+
+    call hero_erase     ;; Erase the hero
+    call obstacle_erase ;; Erase the bullet
+
+    call hero_update     ;; Update the Hero
+    call obstacle_update ;; Update the bullet
+
+    ;;-- Check colision
+    call hero_getPtrHL
+    call obstacle_checkCollision
+    ld (0xC000),a        ;;-- Draw collision
+    ld (0xC001),a 
+    ld (0xC002),a
+    ld (0xC003),a
+
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+  
+    ;;-- Wait for the raster to finish
+    call cpct_waitVSYNC_asm
+    
+    jr main_loop
+```
+
+Se llama primero a `hero_getPtrHL` para obtener el puntero a la estructura de datos de Hero, y luego se llama a `obstacle_checkCollision`. El valor devuelto en A se escribe en la memoria de vídeo para ver qué ocurre.
+
+Para hacer las comprobaciones de funcionamiento podemos bajar la velocidad del simulador desde la opción **Settings/General/Timing**
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-03/animacion-04.gif)
+
+## Ejercicio: Implementar la colisión para el eje y
+
+Se deja como **ejercicio** de la sesión el implementar la **colisión para el eje y**, completando así la función de colisión
 
 ## TODO
 
-Implementamos parcialmente la comprobación de colisiones entre 2 bounding boxes (cajas) en ensamblador del Z80. La implementación realizada es sencilla y ad-hoc (no genérica) a modo de ejemplo. Se deja como ejercicio implementar una versión genérica. Temas tratados:
-   - Consideraciones sobre el paso de parámetros a la función de comprobación de colisiones
-   - Paso por valor y paso por referencia
-   - Paso por referencia constante en lenguajes de alto nivel y su inexistencia en el bajo nivel
-   - Añadido de datos sobre alto y ancho a las entidades
-   - Estructuración de los datos en memoria en el paso por referencia y comparación con su funcionamiento en lenguajes de alto nivel (C)
-   - Consideraciones respecto a la igualdad en la comprobación de colisiones
-   - Uso de álgebra de inecuaciones para comprobar condiciones complejas 
-   - Flags disponibles para comparar con 0 y saber si es menor, mayor o igual
-   - Elaboración de cálculos para la comprobación de condiciones complejas
-   - Apilación de saltos condicionales y su funcionamiento
-   - Usar un indicador visual para comprobar el funcionamiento
-   - Uso de la velocidad de simulación del emulador para depurar
-   - Importancia de poner comentarios en operaciones complejas
