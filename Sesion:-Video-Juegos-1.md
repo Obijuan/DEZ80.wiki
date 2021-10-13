@@ -1,11 +1,11 @@
 # Contenidos
 
 * [Sesión CPCRetroDev: Planificación](#sesi%C3%B3n-cpcretrodev-planificaci%C3%B3n)  
-* [Sesión CPCRetroDev: Revisión del proceso de ensamblado y ficheros](#sesi%C3%B3n-revisi%C3%B3n-del-proceso-de-ensamblado-y-ficheros)   
+* [Sesión Revisión del proceso de ensamblado y ficheros](#sesi%C3%B3n-revisi%C3%B3n-del-proceso-de-ensamblado-y-ficheros)   
+* [Sesión Convertir y dibujar sprites en ensamblador con cpctelera](#sesi%C3%B3n-convertir-y-dibujar-sprites-en-ensamblador-con-cpctelera)  
   * [Cambio del modo de video](#cambio-del-modo-de-video)  
 
 # Sesión CPCRetroDev: Planificación
-
 
 * [Vídeo 9. CPCRetroDev: Planificación](https://www.youtube.com/watch?v=vY1FhKEXnPo&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=9)
 
