@@ -11,6 +11,7 @@
   * [Enfoque general](#enfoque-general)  
   * [Función de colisión](#funci%C3%B3n-de-colisi%C3%B3n)  
   * [Ejercicio: Implementar la colisión para el eje Y](#ejercicio-implementar-la-colisi%C3%B3n-para-el-eje-y)  
+* [Sesión 3.6: Como optimizar detección de colisiones por frecuencias](#sesi%C3%B3n-36-c%C3%B3mo-optimizar-detecci%C3%B3n-de-colisiones-por-frecuencias)  
 
 # Sesión 3.1: Depurando el salto del personaje en ensamblador de Z80
 
@@ -1348,11 +1349,15 @@ obstacle_checkCollision::
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-03/animacion-05.gif)
 
-# Sesión 3.6: Cómo optimizar detección de colisiones for frecuencias
+# Sesión 3.6: Cómo optimizar detección de colisiones por frecuencias
 
 * [Vídeo 8. Sesion 3-6: Cómo optimizar detección de colisiones for frecuencias](https://www.youtube.com/watch?v=8k-rv7-CYnM&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=8)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/8k-rv7-CYnM/0.jpg)](https://www.youtube.com/watch?v=8k-rv7-CYnM&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=8)
 
 ## TODO
-
+Consejo de optimización de la detección de colisiones haciendo uso de la frecuencia estadística de los datos:
+   - Los bounding box no colisionan con la misma frecuencia en todos los ejes
+   - Utilizar los ejes donde la colisión sucede con menos frecuencia optimiza la detección (descarta antes)
+   - Tipos de juego y frecuencia esperada de colisiones
+   - Entremezclado de comprobaciones de eje en casos con frecuencias similares
