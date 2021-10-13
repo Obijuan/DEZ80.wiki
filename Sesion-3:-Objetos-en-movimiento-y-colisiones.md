@@ -6,7 +6,7 @@
 
 # Sesión 3.1: Depurando el salto del personaje en ensamblador de Z80
 
-* [Vídeo 5. Sesion 3-1: Depurando el salto del personaje en ensamblador de Z80](https://www.youtube.com/watch?v=YqvXPbOnSOo&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=4)
+* [Vídeo 4. Sesion 3-1: Depurando el salto del personaje en ensamblador de Z80](https://www.youtube.com/watch?v=YqvXPbOnSOo&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=4)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/YqvXPbOnSOo/0.jpg)](https://www.youtube.com/watch?v=YqvXPbOnSOo&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=4)
 
@@ -283,7 +283,7 @@ El **resultado** es el **mismo que en la sección 2**: un cuadrado rojo de 8x8 q
 
 # Sesión 3.2: Múltiples ficheros en ensamblador de Z80 con CPCtelera
 
-* [Vídeo 6. Sesion 3-2: Multiples ficheros fuente](https://www.youtube.com/watch?v=YmMX0QcWAJw&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=5)
+* [Vídeo 5. Sesion 3-2: Multiples ficheros fuente](https://www.youtube.com/watch?v=YmMX0QcWAJw&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=5)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/YmMX0QcWAJw/0.jpg)](https://www.youtube.com/watch?v=YmMX0QcWAJw&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=5)
 
@@ -797,6 +797,12 @@ _main::
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-03/animacion-01.gif)
 
+
+# Sesión 3.3: Obstáculos en movimiento
+
+* [Vídeo 6. Sesion 3-3: Obstáculos en movimiento](https://www.youtube.com/watch?v=f0zxfsKApao&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=6)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/f0zxfsKApao/0.jpg)](https://www.youtube.com/watch?v=f0zxfsKApao&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=6)
 
 ## TODO
 
