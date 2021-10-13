@@ -1,5 +1,6 @@
 # Contenidos
 * [Sesión 3.1: Depurando el salto del personaje en ensamblador de Z80](#sesi%C3%B3n-31-depurando-el-salto-del-personaje-en-ensamblador-de-z80)
+* [Sesión 3.2: Múltiples ficheros en ensamblador de z80 con cpctelera](https://github.com/Obijuan/DEZ80/wiki/Sesion-3:-Objetos-en-movimiento-y-colisiones#sesi%C3%B3n-32-m%C3%BAltiples-ficheros-en-ensamblador-de-z80-con-cpctelera)  
 
 # Sesión 3.1: Depurando el salto del personaje en ensamblador de Z80
 
