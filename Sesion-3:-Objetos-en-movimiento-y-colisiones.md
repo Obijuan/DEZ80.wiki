@@ -285,6 +285,8 @@ El **resultado** es el **mismo que en la sección 2**: un cuadrado rojo de 8x8 q
 [![Click to see the youtube video](http://img.youtube.com/vi/YmMX0QcWAJw/0.jpg)](https://www.youtube.com/watch?v=YmMX0QcWAJw&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=5)
 
 
+
+
 ## TODO
 
 Separando el código ensamblador en múltiples ficheros fuente en ensamblador de Z80, aprovechando el sistema de compilación de CPCtelera:
