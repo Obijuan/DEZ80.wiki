@@ -1092,7 +1092,7 @@ Hay colisión si la hay en las coordenadas x, Y también en las coordenadas y. C
 
 Explicación de la teoría para detectar las colisiones. Hay que mirar las proyecciones en los ejes x,y de forma independiente. Es más fácil comprobar los casos en los que NO hay colisión. No hay colisión entre los intervalos (obs_x, obs_x + obs_w) y (hx, hx +  hw) si:
 * obs_x + obs_w < hx
-* ó, obs_x > hx
+* ó, obs_x > hx + hw
 
 Esa función se puede usar igual en ambos intervalos
 
@@ -1104,7 +1104,21 @@ En este vídeo se explica la teoría, pero todavía no se ha implementado
 
 [![Click to see the youtube video](http://img.youtube.com/vi/deX2MpxLTzQ/0.jpg)](https://www.youtube.com/watch?v=deX2MpxLTzQ&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=13)
 
-
+La opción que se implementa es la de definir una función de colisión en obstacle, a la que se le pasan como parámetros la posición del personaje y sus dimensiones (4 bytes). Lo pasaremos por referencia (mediante un puntero)
 
 ## TODO
 
+Implementamos parcialmente la comprobación de colisiones entre 2 bounding boxes (cajas) en ensamblador del Z80. La implementación realizada es sencilla y ad-hoc (no genérica) a modo de ejemplo. Se deja como ejercicio implementar una versión genérica. Temas tratados:
+   - Consideraciones sobre el paso de parámetros a la función de comprobación de colisiones
+   - Paso por valor y paso por referencia
+   - Paso por referencia constante en lenguajes de alto nivel y su inexistencia en el bajo nivel
+   - Añadido de datos sobre alto y ancho a las entidades
+   - Estructuración de los datos en memoria en el paso por referencia y comparación con su funcionamiento en lenguajes de alto nivel (C)
+   - Consideraciones respecto a la igualdad en la comprobación de colisiones
+   - Uso de álgebra de inecuaciones para comprobar condiciones complejas 
+   - Flags disponibles para comparar con 0 y saber si es menor, mayor o igual
+   - Elaboración de cálculos para la comprobación de condiciones complejas
+   - Apilación de saltos condicionales y su funcionamiento
+   - Usar un indicador visual para comprobar el funcionamiento
+   - Uso de la velocidad de simulación del emulador para depurar
+   - Importancia de poner comentarios en operaciones complejas
