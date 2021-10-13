@@ -9,6 +9,7 @@
 * [Sesión 3.4: Colisiones entre Bounding Boxes](#sesi%C3%B3n-34-colisiones-entre-bounding-boxes)  
 * [Sesión 3.5: Detección de colisiones en ensamblador z80](#sesi%C3%B3n-35-detecci%C3%B3n-de-colisiones-en-ensamblador-z80)  
   * [Enfoque general](#enfoque-general)  
+  * [Función de colisión](#funci%C3%B3n-de-colisi%C3%B3n)  
 
 # Sesión 3.1: Depurando el salto del personaje en ensamblador de Z80
 
