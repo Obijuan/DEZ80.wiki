@@ -807,4 +807,14 @@ _main::
 
 ## TODO
 
+En esta parte añadimos obstáculos en movimiento hacia el personaje en nuestro minivideojuego para aprender ensamblador del Z80:
+   - Creación de un nuevo módulo para gestión de los obstáculos
+   - Dibujado de los obstáculos como cajas de 4x4 píxeles
+   - Problema de repetir código en ensamblador y la generalización
+   - Posicionamiento de los obstáculos en pantalla 
+   - Ensamblado individual de ficheros y funcionamiento de includes
+   - Potenciales problemas y usos de ficheros de inclusión que incluyan otros
+   - Cuestiones a tener en cuenta sobre generación de código y ficheros de inclusión
+   - Uso de funciones aritméticas para alterar los flags en lugar de CP
+
 
