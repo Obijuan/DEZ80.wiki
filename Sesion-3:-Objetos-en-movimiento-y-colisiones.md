@@ -1097,7 +1097,7 @@ Esa función se puede usar igual en ambos intervalos
 
 En este vídeo se explica la teoría, pero todavía no se ha implementado
 
-# Sesión 3.5: Colisiones entre Bounding Boxes
+# Sesión 3.5: Detección de colisiones en ensamblador Z80
 
 * [Vídeo 7. Sesion 3-5: Detección de colisiones en ensamblador Z80](https://www.youtube.com/watch?v=deX2MpxLTzQ&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=13)
 
