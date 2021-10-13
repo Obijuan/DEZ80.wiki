@@ -1085,17 +1085,23 @@ Hay colisión si la hay en las coordenadas x, Y también en las coordenadas y. C
 
 # Sesión 3.4: Colisiones entre Bounding Boxes
 
+* [Vídeo 7. Sesion 3-4: Colisiones entre Bounding Boxes](https://www.youtube.com/watch?v=LzURbsl3wkI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=7)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/LzURbsl3wkI/0.jpg)](https://www.youtube.com/watch?v=LzURbsl3wkI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=7)
+
+Explicación de la teoría para detectar las colisiones. Hay que mirar las proyecciones en los ejes x,y de forma independiente. Es más fácil comprobar los casos en los que NO hay colisión. No hay colisión entre los intervalos (obs_x, obs_x + obs_w) y (hx, hx +  hw) si:
+* obs_x + obs_w < hx
+* ó, obs_x > hx
+
+Esa función se puede usar igual en ambos intervalos
+
+En este vídeo se explica la teoría, pero todavía no se ha implementado
+
+# Sesión 3.4: Colisiones entre Bounding Boxes
+
 * [Vídeo 6. Sesion 3-4: Colisiones entre Bounding Boxes](https://www.youtube.com/watch?v=LzURbsl3wkI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=7)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/LzURbsl3wkI/0.jpg)](https://www.youtube.com/watch?v=LzURbsl3wkI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=7)
 
 ## TODO
-
-Análisis de Bounding Boxes en 2D y cómo calcular colisiones entre ellas. El análisis puede fácilmente extenderse a 3D y a N dimensiones:
-   - Datos requeridos para poder calcular las colisiones
-   - Uso de proyecciones en 1D sobre los ejes
-   - Entendiendo las colisiones en 1D entre intervalos
-   - Necesidad de colisión en todas las dimensiones
-   - Cálculo de colisiones en 1D por exclusión
-   - Detalle importante: límites de los intervalos, puntos extremos de colisión
 
