@@ -626,6 +626,7 @@ _main::
 
 La función `drawGround` se ha dejado en el main, porque no es del personaje. Más adelante se llevará a su propio módulo
 
+## Añadir objetos
 
 ## TODO
 
