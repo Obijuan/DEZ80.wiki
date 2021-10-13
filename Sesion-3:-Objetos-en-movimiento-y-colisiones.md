@@ -4,6 +4,7 @@
   * [Separación en dos ficheros](#separaci%C3%B3n-en-dos-ficheros)  
   * [Añadir objetos](#a%C3%B1adir-objetos)  
 * [Sesión 3.3: Obstáculos en movimiento](#sesi%C3%B3n-33-obst%C3%A1culos-en-movimiento)  
+  * [Código para las colisiones](#c%C3%B3digo-para-los-obst%C3%A1culos)  
 
 # Sesión 3.1: Depurando el salto del personaje en ensamblador de Z80
 
