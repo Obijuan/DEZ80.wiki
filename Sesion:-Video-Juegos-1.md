@@ -73,6 +73,7 @@ _main::
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/animacion-01.gif)
 
+Vemos como los colores han cambiado
 
 ## TODO
 
