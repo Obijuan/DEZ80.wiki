@@ -78,6 +78,8 @@ Vemos como los colores han cambiado
 
 ## Pintando sprites
 
+Vamos a pintar un sprite de 8x12 pixeles. 
+
 ## TODO
 
 Introducción al funcionamiento de las herramientas de conversión automatizada de CPCtelera, el cambio de modo de video y el dibujado de sprites:
