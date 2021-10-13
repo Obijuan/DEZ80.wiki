@@ -633,6 +633,169 @@ Esta parte se deja como **ejercicio**. Hay que dibujar un objeto de **4x4 píxel
 
 Todo el código hay que añadirlo en un fichero nuevo, con sus métodos públicos. Se llama desde main
 
+Las funciones públicas están en este fichero: `bullet.h.s`
+
+```asm
+;;========================================
+;;========================================
+;; BULLET PUBLIC FUNCTIONS
+;;========================================
+;;========================================
+.globl   bullet_erase
+.globl   bullet_draw
+.globl   bullet_update
+```
+
+Su implementación está en este fichero: `bullet.s`
+
+```asm
+.area _DATA
+.area _CODE
+;;==============================================
+;;==============================================
+;; PRIVATE DATA
+;;==============================================
+;;==============================================
+
+;;-- BULLET DATA
+bullet_x:    .db #79  ;;-- x position (in bytes [0-79])
+bullet_y:    .db #81  ;;-- y posicion (in pixels [0-199])
+
+;;=============================================
+;;=============================================
+;; PUBLIC FUNCTIONS
+;;=============================================
+;;=============================================
+
+;;-- CPCtelera symbols
+.globl cpct_drawSolidBox_asm
+.globl cpct_getScreenPtr_asm
+
+;;======================
+;; Updates the bullet
+;; DESTROYS: AF, BC, HL
+;;=======================
+bullet_update::
+ 
+  ld a,(bullet_x)   ;;-- Read the bullet position
+  cp #0             ;;-- Check the limit
+  jr z,start_again  ;;-- Left limit reached: start again from the right
+
+    ;;-- No limit reached. Decrease the bullet_x variable
+    dec a
+    ld (bullet_x),a
+    ret
+
+  start_again:
+    ld a, #79
+    ld (bullet_x), a 
+    ret
+
+;;======================
+;; Draw the hero
+;; DESTROYS: AF, BC, HL
+;;=======================
+bullet_draw::
+  ;;-- Draw the bullet
+  ld a,#0x0F            ;; Color pattern: cyan
+  call drawBullet         
+  ret
+
+;;======================
+;; Erase the hero
+;; DESTROYS: AF, BC, HL
+;;=======================
+bullet_erase::
+  ;; Erase previous bullet
+  ld a,#0x00            ;; Color pattern: 0 (Background)
+  call drawBullet
+  ret
+
+;;=============================================
+;;=============================================
+;; PRIVATE FUNCTIONS
+;;=============================================
+;;=============================================
+
+;;===============================
+;; Draw the bullet
+;;
+;; INPUT:
+;;   A => Color Pattern
+;;
+;; DESTROYs: AF, BC, DE, HL
+;;===============================
+drawBullet:
+
+  ;;-- Store the color patter
+  push af
+
+  ;;-- Convert the bullet_x, bullect_y variables into
+  ;;-- the corresponding address in the Video memory
+  ld   de, #0xC000  ;;-- Video initial address
+  ld    a,(bullet_x)
+  ld    c,a         ;;-- Bullet x position
+  ld    a,(bullet_y)
+  ld    b,a         ;;-- Bullet y position
+  call cpct_getScreenPtr_asm
+
+  ;; HL contains the video address
+  ;; move it to the DE register
+  ex de, hl
+
+  ;; Draw a Box 
+  pop af               ;; Read the color pattern
+  ld    bc, #0x0401    ;; Height, Width: 4x4 pixels
+  call  cpct_drawSolidBox_asm
+  ret
+```
+
+Y el programa principal es el siguiente (`main.s`)
+
+```asm
+.area _DATA
+.area _CODE
+
+;;-- CPCtelera symbols
+.globl cpct_waitVSYNC_asm
+.globl cpct_drawSolidBox_asm
+.globl cpct_getScreenPtr_asm
+
+.include "hero.h.s"
+.include "bullet.h.s"
+
+...
+...
+
+;;===============================
+;;  Main program entry
+;;===============================
+_main::
+
+  ;;-- Draw the Ground
+  ld a, #0xA0     ;;-- yellow pattern
+  call drawGround
+
+  main_loop:
+
+    call hero_erase   ;; Erase the hero
+    call bullet_erase ;; Erase the bullet
+
+    call hero_update   ;; Update the Hero
+    call bullet_update ;; Update the bullet
+
+    call hero_draw    ;;-- Draw the hero
+    call bullet_draw  ;;-- Draw the bullet
+  
+    ;;-- Wait for the raster to finish
+    call cpct_waitVSYNC_asm
+    
+    jr main_loop
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-03/animacion-01.gif)
 
 
 ## TODO
