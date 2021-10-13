@@ -1273,5 +1273,80 @@ Para hacer las comprobaciones de funcionamiento podemos bajar la velocidad del s
 
 Se deja como **ejercicio** de la sesión el implementar la **colisión para el eje y**, completando así la función de colisión
 
+La función completa es esta:
+
+```asm
+;;================================================================
+;;  Checks Collision between obstacle and another entity
+;;  Input:
+;;   HL: Points to the other entity with which to check collision
+;;  Return:
+;;   xxxxxxx
+;;================================================================
+obstacle_checkCollision::
+  ;;
+  ;; if (obs_x + obs_w <= hero_x) no collision
+  ;;
+  ;;  obs_x + obs_w - hero_x <= 0
+  ;;
+
+  ld a,(obs_x)
+  ld c,a
+  ld a,(obs_w)
+  add c         ;;-- A = obs_x + obs_w
+  sub (hl)      ;;-- A = obs_x + obs_w - hero_x
+  jr z, no_collision
+  jp m, no_collision
+
+  ;; if (hero_x + hero_w <= obs_x)
+  ;;  hero_x + hero_w - obs_x <= 0
+  ld a,(hl)    ; A = hero_x
+  inc hl
+  inc hl       ; HL points to hero_w
+  add (hl)     ; A = hero_x + hero_w
+  ld c,a       ; C = hero_x + hero_w
+  ld a,(obs_x) ; A = obs_x
+  ld b,a       ; B = obs_x
+  ld a,c       ; A = hero_x + hero_w
+  sub b        ; A = hero_x + hero_w - obs_x
+  jr z, no_collision
+  jp m, no_collision  
+
+  ;;-- Check collision for y-axis
+  ;;-- if (hero_y + hero_h <= obs_y) no Collision
+  ;;---   (hero_y + hero_h - obs_y <= 0)
+  dec hl       ;-- HL points to hero_y
+  ld a,(hl)    ;-- A = hero_y
+  ld c,a       ;-- C = hero_y
+  inc hl
+  inc hl       ;-- HL points to hero_h
+  ld a,(hl)    ;-- A = hero_h
+  add c        ;-- A = hero_y + hero_h
+  ld c,a       ;-- C = hero_y + hero_h
+  ld a,(obs_y) ;-- A = obs_y
+  ld b,a       ;-- B = obs_y
+  ld a,c       ;-- A = hero_y + hero_h
+  sub b        ;-- A = hero_y + hero_h - obs_y
+  jr z, no_collision
+  jp m, no_collision
+
+
+  ;;-- if (obs_y + obs_h <= hero_x) no Collision 
+  ;;-- This case cannot happend... no need to implement it
+
+  ;;-- Collision
+  ld a, #0xFF
+  ret 
+
+  no_collision:
+    ld a, #0x00
+
+  ret
+```
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-03/animacion-05.gif)
+
 ## TODO
 
