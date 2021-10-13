@@ -977,7 +977,7 @@ _main::
 
 ## Ejercicio: Pensar/implementar las colisiones
 
-Hacer que se pinta 4 píxeles rojos en la posición de memoria 0xC000 cada vez que se detecta una colisión
+Hacer que se pinten **4 píxeles rojos** en la posición de memoria 0xC000 cada vez que se **detecta una colisión**
 
 
 ## TODO
