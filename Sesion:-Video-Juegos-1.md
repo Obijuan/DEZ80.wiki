@@ -16,18 +16,29 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/bctV4cBBgI4/0.jpg)](https://www.youtube.com/watch?v=bctV4cBBgI4&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=10)
 
+# Sesión: Convertir y dibujar sprites en ensamblador con CPCtelera
+
+* [Vídeo 11. Convertir y dibujar sprites en ensamblador con CPCtelera](https://www.youtube.com/watch?v=e7kuB6SRfS0&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=11)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/e7kuB6SRfS0/0.jpg)](https://www.youtube.com/watch?v=e7kuB6SRfS0&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=11)
+
+
+
 ## TODO
 
-min: 4:10
-
-Revisión del estado de implementación del minijuego que empezamos la semana anterior. Nueva estructuración en distintos ficheros aprovechando el funcionamiento del ensamblador y de CPCtelera:
-   - Necesidad de uso de múltiples ficheros para estructurar el código
-   - Proceso de ensamblador de ficheros uno a uno
-   - Funciones que realiza el ensamblador
-   - Funciones que realiza el linker
-   - Uso de los símbolos globales para enlazamiento entre ficheros
-   - Relación entre ensamblador y C respecto a compilación y linkado
-   - Funcionamiento de la inclusión de ficheros con .include
-   - Simulación de funciones públicas y privadas en ficheros
-   - Colisión de nombres de etiqueta en ficheros
-
+Introducción al funcionamiento de las herramientas de conversión automatizada de CPCtelera, el cambio de modo de video y el dibujado de sprites:
+   - Interrupciones y el firmware
+   - Cambio de modo de vídeo
+   - Distintos colores y formato de píxeles en Modos 0 y 1
+   - Funcionamiento básico de la paleta en Amstrad CPC
+   - Colores en Amstrad y sus identificadores firmware
+   - Automatización de la conversión de sprites con la macro IMG2SPRITES en el fichero image_conversion.mk
+   - Ejemplo de conversión de un sprite
+   - Etiquetas de C traducidas en ensamblador por el compilador
+   - Uso de cpct_drawSprite_asm
+   - Tamaño de los sprites y relación entre bytes y píxeles
+   - Errores peligrosos: 
+      - Tamaño erróneo de los sprites
+      - Eliminar/Introducir un Push/Pop sin su pareja
+   - Cambiar la paleta con cpct_setPalette_asm
+   - Funcionamiento básico de los efectos de paleta en Amstrad
