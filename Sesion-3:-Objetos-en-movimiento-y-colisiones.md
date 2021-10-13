@@ -1104,7 +1104,61 @@ En este vídeo se explica la teoría, pero todavía no se ha implementado
 
 [![Click to see the youtube video](http://img.youtube.com/vi/deX2MpxLTzQ/0.jpg)](https://www.youtube.com/watch?v=deX2MpxLTzQ&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=13)
 
-La opción que se implementa es la de definir una función de colisión en obstacle, a la que se le pasan como parámetros la posición del personaje y sus dimensiones (4 bytes). Lo pasaremos por referencia (mediante un puntero)
+## Enfoque general
+
+La opción que se implementa es la de definir una función de colisión en `obstacle.s`, a la que se le pasan como parámetros la posición del personaje y sus dimensiones (4 bytes). Lo pasaremos por referencia (mediante un puntero)
+
+Creamos una estructura en `hero.s` con toda la información personaje: posición + dimensiones:
+
+```asm
+;;-- HERO DATA
+hero_x:   .db #39  ;;-- x position (in bytes [0-79])
+hero_y:   .db #80  ;;-- y posicion (in pixels [0-199])
+hero_w:   .db #2   ;;-- Width in bytes
+hero_h:   .db #8   ;;-- Height in bytes
+```
+
+Para acceder a esa estructura necesitamos un puntero (y así no tener que definir las varibles globales). Creamos la función `hero_getPtrHL` (pública) que nos devuelve precisamente el puntero a esa estructura (cuyo primer valor es hero_x):
+
+```asm
+;;======================
+;; Get a pointer to hero data in HL
+;; DESTROYS: HL
+;; RETURN:
+;;   HL: Pointer to hero Data
+;;=======================
+hero_getPtrHL::
+  ld hl,#hero_x
+  ret
+```
+
+Y por supuesto, como es una función pública, la metemos en el fichero `hero.h.s`:
+
+```asm
+;;========================================
+;;========================================
+;; HERO PUBLIC FUNCTIONS
+;;========================================
+;;========================================
+.globl   hero_erase
+.globl   hero_draw
+.globl   hero_update
+.globl   hero_getPtrHL
+```
+
+Para nuestro obstáculo definimos también su estructura:
+
+```asm
+;;-- OBSTACLE DATA
+obs_x:   .db #80-1  ;;-- x position (in bytes [0-79])
+obs_y:   .db #82    ;;-- y posicion (in pixels [0-199])
+obs_w:   .db #1     ;;-- bytes
+obs_h:   .db #4     ;;-- pixels
+```
+
+## Función de colisión
+
+
 
 ## TODO
 
