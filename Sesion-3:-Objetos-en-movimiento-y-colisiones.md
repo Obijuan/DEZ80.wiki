@@ -631,14 +631,10 @@ La función `drawGround` se ha dejado en el main, porque no es del personaje. M�
 
 Esta parte se deja como **ejercicio**. Hay que dibujar un objeto de **4x4 píxeles**, que sea una **bala**. Se mueve desde la parte derecha a la izquierda, y va a la altura de los ojos del personaje, para que lo podamos saltar. De momento sin colisiones
 
+Todo el código hay que añadirlo en un fichero nuevo, con sus métodos públicos. Se llama desde main
+
+
+
 ## TODO
 
-Separando el código ensamblador en múltiples ficheros fuente en ensamblador de Z80, aprovechando el sistema de compilación de CPCtelera:
-   - Ventajas de usar múltiples ficheros
-   - Mejor uso de las áreas de código máquina
-   - Etiquetas globales y locales
-   - Simulación de datos públicos y privados a nivel de fichero
-   - Refactorización del código
-   - Uso de include y ficheros de cabecera entendiendo su funcionamiento
-   - Explicación de problema de linkado al declarar símbolos que no van a ser usados
 
