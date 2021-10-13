@@ -7,7 +7,7 @@
   * [Código para los obstáculos](#c%C3%B3digo-para-los-obst%C3%A1culos)  
   * [Ejercicio: Pensar/implementar las colisiones](#ejercicio-pensarimplementar-las-colisiones)  
 * [Sesión 3.4: Colisiones entre Bounding Boxes](#sesi%C3%B3n-34-colisiones-entre-bounding-boxes)  
-* [Sesión 3.5: ](https://github.com/Obijuan/DEZ80/wiki/Sesion-3:-Objetos-en-movimiento-y-colisiones#sesi%C3%B3n-35-detecci%C3%B3n-de-colisiones-en-ensamblador-z80)
+* [Sesión 3.5: Detección de colisiones en ensamblador z80](#sesi%C3%B3n-35-detecci%C3%B3n-de-colisiones-en-ensamblador-z80)  
 
 # Sesión 3.1: Depurando el salto del personaje en ensamblador de Z80
 
