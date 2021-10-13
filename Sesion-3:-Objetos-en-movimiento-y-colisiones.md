@@ -1163,7 +1163,7 @@ obs_h:   .db #4     ;;-- pixels
 
 La colisión la implementamos con la función pública `obstacle_checkCollision` en el fichero `obstacle.s`. Esta función sólo comprueba de momento los casos en los que NO hay colisión en el eje x: que el obstáculo esté por la izquierda del personaje, o bien por la derecha. En caso de que sí haya colisión se devuelve en A el valor 0xFF, y 0x00 en caso de no haberla. Esto nos sirve par depurar
 
-```main
+```asm
 ;;================================================================
 ;;  Checks Collision between obstacle and another entity
 ;;  Input:
