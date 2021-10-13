@@ -1097,11 +1097,13 @@ Esa función se puede usar igual en ambos intervalos
 
 En este vídeo se explica la teoría, pero todavía no se ha implementado
 
-# Sesión 3.4: Colisiones entre Bounding Boxes
+# Sesión 3.5: Colisiones entre Bounding Boxes
 
-* [Vídeo 6. Sesion 3-4: Colisiones entre Bounding Boxes](https://www.youtube.com/watch?v=LzURbsl3wkI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=7)
+* [Vídeo 7. Sesion 3-5: Detección de colisiones en ensamblador Z80](https://www.youtube.com/watch?v=deX2MpxLTzQ&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=13)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/LzURbsl3wkI/0.jpg)](https://www.youtube.com/watch?v=LzURbsl3wkI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=7)
+[![Click to see the youtube video](http://img.youtube.com/vi/deX2MpxLTzQ/0.jpg)](https://www.youtube.com/watch?v=deX2MpxLTzQ&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=13)
+
+
 
 ## TODO
 
