@@ -9,7 +9,7 @@
 
 # Sesión 3.2: Múltiples ficheros en ensamblador de Z80 con CPCtelera
 
-* [Vídeo 6. Sesion 3-2: Depurando el salto del personaje en ensamblador de Z80](https://www.youtube.com/watch?v=YmMX0QcWAJw&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=5)
+* [Vídeo 6. Sesion 3-2: Multiples ficheros fuente](https://www.youtube.com/watch?v=YmMX0QcWAJw&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=5)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/YmMX0QcWAJw/0.jpg)](https://www.youtube.com/watch?v=YmMX0QcWAJw&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=5)
 
