@@ -1,7 +1,7 @@
 # Contenidos
 
 * [Sesión CPCRetroDev: Planificación](#sesi%C3%B3n-cpcretrodev-planificaci%C3%B3n)  
-* [Sesión CPCRetroDev: Revisión del proceso de ensamblado y ficheros](#sesi%C3%B3n-cpcretrodev-revisi%C3%B3n-del-proceso-de-ensamblado-y-ficheros)  
+* [Sesión CPCRetroDev: Revisión del proceso de ensamblado y ficheros](#sesi%C3%B3n-revisi%C3%B3n-del-proceso-de-ensamblado-y-ficheros)   
 
 # Sesión CPCRetroDev: Planificación
 
