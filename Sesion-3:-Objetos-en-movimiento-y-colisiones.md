@@ -1348,5 +1348,11 @@ obstacle_checkCollision::
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-03/animacion-05.gif)
 
+# Sesión 3.6: Cómo optimizar detección de colisiones for frecuencias
+
+* [Vídeo 8. Sesion 3-6: Cómo optimizar detección de colisiones for frecuencias](https://www.youtube.com/watch?v=8k-rv7-CYnM&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=8)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/8k-rv7-CYnM/0.jpg)](https://www.youtube.com/watch?v=8k-rv7-CYnM&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=8)
+
 ## TODO
 
