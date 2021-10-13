@@ -25,6 +25,53 @@
 
 ## Cambio del modo de video
 
+VAmos a cambiar el modo de vídeo a 0. En este modo hay 16 colores. Ahora se usan 4 bits por pixel, por lo que en cada byte hay 2 pixeles. Lo primero que hay que hacer es deshabilitar el firmware, y luego cambiar el modo
+
+El `main.s` queda así
+
+```asm
+;;===============================
+;;  Main program entry
+;;===============================
+_main::
+
+  call cpct_disableFirmware_asm
+
+  ld c,#0
+  call cpct_setVideoMode_asm
+
+  ;;-- Draw the Ground
+  ld a, #0xA0     ;;-- yellow pattern
+  call drawGround
+
+  main_loop:
+
+    call hero_erase     ;; Erase the hero
+    call obstacle_erase ;; Erase the bullet
+
+    call hero_update     ;; Update the Hero
+    call obstacle_update ;; Update the bullet
+
+    ;;-- Check colision
+    call hero_getPtrHL
+    call obstacle_checkCollision
+    ld (0xC000),a        ;;-- Draw collision
+    ld (0xC001),a 
+    ld (0xC002),a
+    ld (0xC003),a
+
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+  
+    ;;-- Wait for the raster to finish
+    call cpct_waitVSYNC_asm
+    
+    jr main_loop
+```
+
+* **Resultado**: 
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/animacion-01.gif)
 
 
 ## TODO
