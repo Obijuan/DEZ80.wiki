@@ -75,6 +75,8 @@ _main::
 
 Vemos como los colores han cambiado
 
+## Pintando sprites
+
 ## TODO
 
 Introducción al funcionamiento de las herramientas de conversión automatizada de CPCtelera, el cambio de modo de video y el dibujado de sprites:
