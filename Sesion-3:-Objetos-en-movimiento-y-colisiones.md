@@ -6,6 +6,7 @@
 * [Sesión 3.3: Obstáculos en movimiento](#sesi%C3%B3n-33-obst%C3%A1culos-en-movimiento)  
   * [Código para los obstáculos](#c%C3%B3digo-para-los-obst%C3%A1culos)  
   * [Ejercicio: Pensar/implementar las colisiones](#ejercicio-pensarimplementar-las-colisiones)  
+* [Sesión 3.4](#sesi%C3%B3n-34-colisiones-entre-bounding-boxes)  
 
 # Sesión 3.1: Depurando el salto del personaje en ensamblador de Z80
 
