@@ -805,6 +805,12 @@ _main::
 
 [![Click to see the youtube video](http://img.youtube.com/vi/f0zxfsKApao/0.jpg)](https://www.youtube.com/watch?v=f0zxfsKApao&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=6)
 
+## Código para los obstáculos
+
+Creamos código nuevo para los obstáculos en el fichero `obstacle.s`:
+
+
+
 ## TODO
 
 En esta parte añadimos obstáculos en movimiento hacia el personaje en nuestro minivideojuego para aprender ensamblador del Z80:
