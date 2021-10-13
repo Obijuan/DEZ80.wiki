@@ -1091,4 +1091,11 @@ Hay colisión si la hay en las coordenadas x, Y también en las coordenadas y. C
 
 ## TODO
 
+Análisis de Bounding Boxes en 2D y cómo calcular colisiones entre ellas. El análisis puede fácilmente extenderse a 3D y a N dimensiones:
+   - Datos requeridos para poder calcular las colisiones
+   - Uso de proyecciones en 1D sobre los ejes
+   - Entendiendo las colisiones en 1D entre intervalos
+   - Necesidad de colisión en todas las dimensiones
+   - Cálculo de colisiones en 1D por exclusión
+   - Detalle importante: límites de los intervalos, puntos extremos de colisión
 
