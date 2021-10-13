@@ -8,6 +8,7 @@
   * [Ejercicio: Pensar/implementar las colisiones](#ejercicio-pensarimplementar-las-colisiones)  
 * [Sesión 3.4: Colisiones entre Bounding Boxes](#sesi%C3%B3n-34-colisiones-entre-bounding-boxes)  
 * [Sesión 3.5: Detección de colisiones en ensamblador z80](#sesi%C3%B3n-35-detecci%C3%B3n-de-colisiones-en-ensamblador-z80)  
+  * [Enfoque general](#enfoque-general)  
 
 # Sesión 3.1: Depurando el salto del personaje en ensamblador de Z80
 
