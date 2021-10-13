@@ -22,6 +22,8 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/e7kuB6SRfS0/0.jpg)](https://www.youtube.com/watch?v=e7kuB6SRfS0&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=11)
 
+## Cambio del modo de video
+
 
 
 ## TODO
