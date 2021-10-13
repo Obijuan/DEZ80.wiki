@@ -629,6 +629,8 @@ La función `drawGround` se ha dejado en el main, porque no es del personaje. M�
 
 ## Añadir objetos
 
+Esta parte se deja como **ejercicio**. Hay que dibujar un objeto de **4x4 píxeles**, que sea una **bala**. Se mueve desde la parte derecha a la izquierda, y va a la altura de los ojos del personaje, para que lo podamos saltar. De momento sin colisiones
+
 ## TODO
 
 Separando el código ensamblador en múltiples ficheros fuente en ensamblador de Z80, aprovechando el sistema de compilación de CPCtelera:
