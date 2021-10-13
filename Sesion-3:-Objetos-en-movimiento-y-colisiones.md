@@ -975,6 +975,10 @@ _main::
     jr main_loop
 ```
 
+* **Resultado**: El resultado es el mismo que el obtenido como ejercicio en la sección anterior:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-03/animacion-02.gif)
+
 ## Ejercicio: Pensar/implementar las colisiones
 
 Hacer que se pinten **4 píxeles rojos** en la posición de memoria 0xC000 cada vez que se **detecta una colisión**
