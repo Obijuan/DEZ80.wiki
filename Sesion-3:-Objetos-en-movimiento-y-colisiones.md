@@ -3,6 +3,7 @@
 * [Sesión 3.2: Múltiples ficheros en ensamblador de z80 con cpctelera](https://github.com/Obijuan/DEZ80/wiki/Sesion-3:-Objetos-en-movimiento-y-colisiones#sesi%C3%B3n-32-m%C3%BAltiples-ficheros-en-ensamblador-de-z80-con-cpctelera)  
   * [Separación en dos ficheros](#separaci%C3%B3n-en-dos-ficheros)  
   * [Añadir objetos](#a%C3%B1adir-objetos)  
+* [Sesión 3.3: Obstáculos en movimiento](#sesi%C3%B3n-33-obst%C3%A1culos-en-movimiento)  
 
 # Sesión 3.1: Depurando el salto del personaje en ensamblador de Z80
 
