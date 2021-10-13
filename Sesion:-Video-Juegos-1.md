@@ -4,6 +4,7 @@
 * [Sesión Revisión del proceso de ensamblado y ficheros](#sesi%C3%B3n-revisi%C3%B3n-del-proceso-de-ensamblado-y-ficheros)   
 * [Sesión Convertir y dibujar sprites en ensamblador con cpctelera](#sesi%C3%B3n-convertir-y-dibujar-sprites-en-ensamblador-con-cpctelera)  
   * [Cambio del modo de video](#cambio-del-modo-de-video)  
+  * [Pintando sprites](#pintando-sprites)  
 
 # Sesión CPCRetroDev: Planificación
 
