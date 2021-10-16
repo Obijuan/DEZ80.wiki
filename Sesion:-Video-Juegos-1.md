@@ -511,7 +511,9 @@ Estos **4 tiles** los creamos con **Gimp**, y los metemos un **único fichero** 
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/sprinte-08.png)
 
-Ahora arrancamos **Tiled**
+Ahora arrancamos **Tiled**. Para crear un mapa nuevo le damos a **File/New/New Map...**. Ahora establecemos el tamaños de nuestras tiles (en nuestro caso son de 4x4) y el tamaño del mapa en tiles. Le damos a **Save as** y lo guardamos como **level1.tmx**
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/tiled-01.png)
 
 ## TODO
 
