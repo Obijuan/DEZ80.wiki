@@ -80,7 +80,11 @@ Vemos como los colores han cambiado
 
 ## Pintando sprites
 
-Vamos a pintar un sprite de 8x12 pixeles. 
+Vamos a pintar un sprite de 8x12 pixeles usando **gimp**. Abrimos gimp, creamos una imagen nueva (File/New) y le indicamos que tiene un tamaño de 8x12 píxeles. Como la imagen muy pequeña, hacemos zoom:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/sprinte-01.png)
+
+
 
 ## TODO
 
