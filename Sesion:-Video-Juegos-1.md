@@ -78,19 +78,31 @@ _main::
 
 Vemos como los colores han cambiado
 
-## Pintando sprites
+## Diseñando sprites
 
 Vamos a pintar un sprite de 8x12 pixeles usando **gimp**. Abrimos gimp, creamos una imagen nueva (File/New) y le indicamos que tiene un tamaño de 8x12 píxeles. Como la imagen muy pequeña, hacemos zoom:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/sprinte-01.png)
 
+Activamos el grid (Vies/Show Grid)
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/sprinte-02.png)
+
+Para que el grid se vea como en la imagen hay que configurar para que la distancia entre líneas verticales y horizontales sea de 1 pixel. Esto lo hacemos desde el menú *Edit/preferences/Default Image/Default grid*
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/sprinte-03.png)
+
+Tambien podemos cambiar el color del grid. Una vez hecho esto, reiniciamos (y volvemos a crear una imagen nueva para que aparezca el grid con los cambios)
+
+Ahora dibujamos nuestro sprite utilizando la brocha. Ponemos un tamaño de 1, y la dureza y fuerza al 100%
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/sprinte-04.png)
+
+Este **sprite de prueba** lo he exportado a png y está en el fichero [smily.png](https://github.com/Obijuan/DEZ80/raw/main/RA2017/practica/assets/smily.png)
 
 ## TODO
 
 Introducción al funcionamiento de las herramientas de conversión automatizada de CPCtelera, el cambio de modo de video y el dibujado de sprites:
-   - Interrupciones y el firmware
-   - Cambio de modo de vídeo
    - Distintos colores y formato de píxeles en Modos 0 y 1
    - Funcionamiento básico de la paleta en Amstrad CPC
    - Colores en Amstrad y sus identificadores firmware
