@@ -262,6 +262,12 @@ Voy a hacer el clásico ejemplo de la pelota que rebota... Lo voy a añadir al b
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-04/animacion-01.gif)
 
+# Sesión 4.1: Registro IX (I)
+
+* [Vídeo 14. Registro IX](https://www.youtube.com/watch?v=5dBm6mE9Ang&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=14)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/5dBm6mE9Ang/0.jpg)](https://www.youtube.com/watch?v=5dBm6mE9Ang&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=14)
+
 ## TODO
 
 
