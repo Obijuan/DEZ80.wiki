@@ -505,10 +505,13 @@ Al ejecutarlo vemos esto, ¡¡Se nos ha dibujado el personaje!!
 
 El primer paso es aprender a manejarlo. Hay documentación aquí: [Tiled: User manual](https://doc.mapeditor.org/en/stable/manual/introduction/#getting-started)  
 
-Los **mapas** se construyen a partir de un **conjunto de sprites simples** que se llaman **tilesets** (conjunto de tiles). Por ejemplo, para construir un **laberinto** necesitamos sprites para las **paredes vertical**, para las **horizontales**, para las esquinas, para el fondo, etc... Para practicar vamos a crear un tileset super simplificado, son sólo 4 tiles: pared vertical central, pared horizontal central, fondo y comida (un puntito)
+Los **mapas** se construyen a partir de un **conjunto de sprites simples** que se llaman **tilesets** (conjunto de tiles). Por ejemplo, para construir un **laberinto** necesitamos sprites para las **paredes vertical**, para las **horizontales**, para las esquinas, para el fondo, etc... Para practicar vamos a crear un tileset super simplificado, son sólo 4 tiles: pared vertical central, pared horizontal central, nudo y fondo
 
-Estos **4 tiles** los creamos con gimp, y los metemos un **único fichero** donde están **los 4 tiles agrupados**, formando por ejemplo un **array 2x2**, pero los podríamos poner también en fila (un array de 1x4). Cada tile es de 4x4
+Estos **4 tiles** los creamos con **Gimp**, y los metemos un **único fichero** donde están **los 4 tiles agrupados**, formando por ejemplo un **array 2x2**, pero los podríamos poner también en fila (un array de 1x4). Cada tile es de **4x4**
 
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/sprinte-08.png)
+
+Ahora arrancamos **Tiled**
 
 ## TODO
 
