@@ -453,6 +453,44 @@ Esto lo hacemos en el `main.s`, antes de entrar en el bucle principal
   call cpct_setPalette_asm
 ...
 ```
+Por último, modificamos la rutina del personaje para que compruebe la colisión con la posición derecha, que ahora el tamaño es de 4 bytes. Sin embargo, en vez de cablearlo, vamos a hacer una rutina más genérica, que tenga en cuenta la variable `hero_w`
+
+```asm
+;;=============================================
+;; moveHeroRight: Move the hero to the right
+;;  (inside the line limits)
+;;
+;; DESTROYS:
+;;=============================================
+moveHeroRight:
+  ;;- Check if the hero_x has reached its maximum value
+  ;;-- We should check the possition 80 - hero.width
+  ld a, (hero_w)
+  ld b,a
+  ld a, #80
+  sub b          ;;-- A = 80 - hero_w
+  ld b,a         ;;-- B = 80 - hero_w
+
+  ld a, (hero_x) ;;-- A = hero_x
+  cp b                 ;; hero_x == 80-hero_w?
+  jr z,do_not_move_r      
+
+    ;;- No max reached: increase the hero_x by 1
+    inc a           ;;-- A = A + 1
+    ld (hero_x),a   ;;-- hero_x = A
+
+  do_not_move_r:
+  ret
+```
+
+Al ejecutarlo vemos esto, ¡¡Se nos ha dibujado el personaje!!
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/sprinte-07.png)
+
+* **Resultado**: En esta animación vemos el juego tal cual está ahora:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/animacion-02.gif)
+
 
 
 ## TODO
