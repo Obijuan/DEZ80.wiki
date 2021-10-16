@@ -666,8 +666,6 @@ Ahora hay que generar los datos del mapa
 
 Uso de la herramienta de conversión automatizada de mapas de tiles en CPCtelera, que usa tiled. Dibujado del mapa de tiles resultante en ensamblador:
    
-   - Conversión automatizada de tiles en sprites de una sola vez
-   - Necesidad de que el tamaño de los tiles sea proporcional al tamaño del fichero de tiles
    - Conversión automatizada del mapa de tiles usando el fichero tilemap_conversion.mk
    - Posibilidad de generar mapas de tiles con menos de 8 bits por pixel para comprimir
    - Funciones de CPCtelera para conjuntos de tiles y mapas de tiles: cpct_etm_setTileset2x4_asm, cpct_etm_drawTileBox2x4
