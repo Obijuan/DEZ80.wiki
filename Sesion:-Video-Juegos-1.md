@@ -235,7 +235,24 @@ const u8 sprite_smily[4 * 12] = {
 Este es el **árbol de proyecto** con los nuevos cambios:
 
 ```bash
-
+.
+├── assets
+│   ├── ...
+├── cfg
+│   ├── build_config.mkimage_conversion.mk
+│   ├── ...
+├── obj
+│   └── sprites
+│       ├── smily.asm
+│       ├── smily.lst
+│       ├── smily.rel
+│       ├── smily.rst
+│       └── smily.sym
+└── src
+    ├── ...
+    └── sprites
+        ├── smily.c
+        └── smily.h
 ```
 
 ## TODO
