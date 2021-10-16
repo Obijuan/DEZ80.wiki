@@ -101,6 +101,12 @@ Ahora dibujamos nuestro sprite utilizando la brocha. Ponemos un tamaño de 1, y 
 
 Este **sprite de prueba** lo he exportado a png y está en el fichero [smily.png](https://github.com/Obijuan/DEZ80/raw/main/RA2017/practica/assets/smily.png)
 
+También es posible dibujar los sprites vectorialmente con **inkscape**. Desde el menú **View/Page grid** se activa la rejilla. Es importante activar las opciones de ajuste a la rejilla, en la parte de la derecha
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/sprinte-05.png)
+
+Luego se exporta, indicando que el tamaño de la imagen es (en este caso) de 8x8. Este es el fichero resultante: [chess.png](https://github.com/Obijuan/DEZ80/raw/main/RA2017/practica/assets/chess.png)
+
 ## Conversión de sprites
 
 
