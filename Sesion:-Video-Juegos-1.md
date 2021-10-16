@@ -389,7 +389,47 @@ hero_draw::
   ret
 ```
 
-Modificamos la función ``
+La función de borrado `hero_erase` también la modificamos. Y hacemos que el tamaño del sprite lo tome de las variables:
+
+```asm
+;;======================
+;; Erase the hero
+;; DESTROYS: AF, BC, HL
+;;=======================
+hero_erase::
+
+  ;;-- Convert the hero_x, hero_y variables into
+  ;;-- the corresponding address in the Video memory
+  ld   de, #0xC000  ;;-- Video initial address
+  ld    a,(hero_x)
+  ld    c,a         ;;-- Hero x position
+  ld    a,(hero_y)
+  ld    b,a         ;;-- Hero y position
+  call cpct_getScreenPtr_asm
+
+  ;; HL contains the video address
+  ;; move it to the DE register
+  ex de, hl
+
+  ;; Draw a Box (our hero!)
+  ld     a, (hero_w)
+  ld     c, a          ;; c = Hero width
+  ld     a, (hero_h) 
+  ld     b, a          ;; b = Hero height
+  ld     a, #0x00      ;; Color pattern: 0 (Black!)
+  call  cpct_drawSolidBox_asm
+  ret
+```
+
+Las **variables del tamaño** del personaje las actualizamos (ahora son de 8x12). La altura es de 12 y la anchura de 4 (bytes, y hay 2 pixeles por byte)
+
+```asm
+;;-- HERO DATA
+...
+hero_w:   .db #4   ;;-- Width in bytes
+hero_h:   .db #12   ;;-- Height in bytes
+...
+```
 
 ## TODO
 
