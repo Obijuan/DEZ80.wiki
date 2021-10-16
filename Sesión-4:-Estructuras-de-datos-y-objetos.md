@@ -142,6 +142,43 @@ Puesto que todas las entidades tendrán al menos esos mismos datos, lo que nos i
 
 ## El registro IX
 
+Los registros IX e IY se llaman **registros índice**. Con estos registros podemos hacer cosas como esta:
+
+```
+ld a,(ix)
+ld a,(ix + 5)
+```
+
+Inicialmene el registro IX apunta a la estructura de la entidad. Al sumarle un offset constane estamos accediendo a los diferentes elementos de esa estructura. Siempre que a las entidades les demos la misma estructura, los offset serán los mismos, y podremos acceder a todos los elementos de cualquier entidad
+
+Así,por ejemplo, con estas instrucciones podríamos leer todos los datos de cualquier entidad:
+
+```asm
+ld a,(ix + 0)
+ld a,(ix + 1)
+ld a,(ix + 2)
+ld a,(ix + 3)
+```
+
+La notacion usada en el sdcc es la misma que la del riscv:
+
+```asm
+ld a, 0(ix)
+ld a, 1(ix)
+ld a, 2(ix)
+ld a, 3(ix)
+```
+
+Exactamente lo mismos se puede hacer con el registro **iY**, lo que nos permite referenciar 2 entidades a la vez, por ejemplo para comprobar la colisión
+
+También podemos hacer las mismas cosas que con el registro HL:
+
+```asm
+add 0(ix)
+cp 1(ix)
+inc 2(ix)
+...
+```
 
 
 ## TODO
