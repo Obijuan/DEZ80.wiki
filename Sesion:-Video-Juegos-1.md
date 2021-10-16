@@ -232,7 +232,7 @@ const u8 sprite_smily[4 * 12] = {
 };
 ```
 
-Este es el árbol de proyecto con los nuevos cambios:
+Este es el **árbol de proyecto** con los nuevos cambios:
 
 ```bash
 
