@@ -274,7 +274,67 @@ Voy a hacer el clásico ejemplo de la pelota que rebota... Lo voy a añadir al b
 
 ## Definiendo constantes
 
+Para acceder a los campos de las estructuras utilizamos constantes:
 
+```asm
+.equ Ent_x, 0
+.equ Ent_y, 1
+.equ Ent_w, 2
+.equ Ent_h, 3
+.equ Ent_spr_l, 4
+.equ Ent_spr_h, 5
+.equ Ent_jmp, 6
+```
+
+Esta es la nueva función de dibujado, que además se ha unificado con la de borrado:
+
+```asm
+;;==============================
+;; Draw an entity
+;; INPUTS:
+;;   A : IF a==0, the entity is erased
+;;   IX: Pointer to the entity
+;;==============================
+entityDraw:
+
+  push AF
+
+  ;;-- Convert the entity's x and y coordinates into Video memory address
+  ld  a ,Ent_x(IX)  
+  ld  c ,a          ;;-- C = entity.x
+  ld  a ,Ent_y(IX)
+  ld  b ,a          ;;-- B = entity.y
+  ld  de, #0xC000  ;;-- Initial video address
+  call cpct_getScreenPtr_asm
+
+  ;; HL contains the video address
+  ;; move it to the DE register
+  ex  de, hl
+
+  ld  b, Ent_h(IX)   ;;-- B = entity.h
+  ld  c, Ent_w(IX)   ;;-- B = entity.w
+
+  pop af
+  cp #0   ; A==0? 
+  jr z, erase_entity
+
+  ;;-- Draw the entity
+  ld l, Ent_spr_l(IX)   ;;|
+  ld h, Ent_spr_h(IX)   ;;| HL = entity.spritePtr
+
+  call  cpct_drawSprite_asm
+  ret
+
+  erase_entity:
+    call  cpct_drawSolidBox_asm
+    ret
+```
+
+## Ejercicio: animaciones
+
+* El personaje depende de su estado de animación:
+  * El estado de animación varia al moverlo (Ej. Animación de andar)
+  * El estado de aniación varía con el tiempo: cada fotograma dura un tiempo (Esta es más fácil)
 
 ## TODO
 
