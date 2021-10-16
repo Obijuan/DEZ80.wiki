@@ -1,7 +1,7 @@
 # Contenidos
 
 * [Sesión 4.1: Registro IX (I)](#sesi%C3%B3n-41-registro-ix-i)  
-  * [Concepturalizar](#conceptualizar)  
+  * [Conceptualizar](#conceptualizar)  
   * [Generalizar](#generalizar)  
   * [El registro IX](#el-registro-ix)  
   * [Generalizando la función de dibujo de sprites](#generalizando-la-funci%C3%B3n-de-dibujo-de-sprites)  
