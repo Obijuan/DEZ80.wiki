@@ -341,6 +341,55 @@ _sprite_smily:
 
 ## Dibujando sprites
 
+Ya lo tenemos todo listo para **pintar** nuestro nuevo sprite. En el fichero `hero.s` tendremos que usar los **datos del sprite**, por lo que añadimos la etiqueta global `_sprite_smily`. Es un **puntero** a los datos del sprite
+
+```asm
+.area _DATA
+.area _CODE
+;;==============================================
+;;==============================================
+;; PRIVATE DATA
+;;==============================================
+;;==============================================
+
+;;-- Data for drawing the sprite
+.globl _sprite_smily
+
+;;-- HERO DATA
+hero_x:   .db #39  ;;-- x position (in bytes [0-79])
+...
+```
+Para **pintar el sprite** utilizamos la función de cpctelera [drawSprite](https://lronaldo.github.io/cpctelera/files/sprites/cpct_drawSprite-asm.html)
+
+La nueva función de dibujado la metemos en `hero_draw` (pública):
+
+```asm
+;;======================
+;; Draw the hero
+;; DESTROYS: AF, BC, HL
+;;=======================
+hero_draw::
+  ;;-- Convert the hero_x, hero_y variables into
+  ;;-- the corresponding address in the Video memory
+  ld   de, #0xC000  ;;-- Video initial address
+  ld    a,(hero_x)
+  ld    c,a         ;;-- Hero x position
+  ld    a,(hero_y)
+  ld    b,a         ;;-- Hero y position
+  call cpct_getScreenPtr_asm
+
+  ;; HL contains the video address
+  ;; move it to the DE register
+  ex de, hl
+
+  ;; Draw our hero
+  ld    hl, #_sprite_smily
+  ld    bc, #0x0C04    ;; Height, Width: 8x12 pixels
+  call  cpct_drawSprite_asm      
+  ret
+```
+
+Modificamos la función ``
 
 ## TODO
 
