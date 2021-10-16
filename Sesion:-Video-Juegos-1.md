@@ -186,9 +186,51 @@ $ tree
 
 Ahora ejecutamos `make`. Suceden muchas cosas. Las vemos poco a poco:
 
-```
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/sprinte-06.png)
+
+Se invoca a la herramienta `cpct_img2tileset` para convertir el fichero `assets/smily.png`. Se generan los ficheros `src/sprite/smily.c` y `src/sprite/smily.h` 
+
+* **src/sprite/smily.h**: Se definen las constantes globales `sprite_palette` y `sprite_smily`
+
+```c
+// Data created with Img2CPC - (c) Retroworks - 2007-2015
+#ifndef _ASSETS_SMILY_H_
+#define _ASSETS_SMILY_H_
+
+#include <types.h>
+extern const u8 sprite_palette[16];
+
+#define SPRITE_SMILY_W 4
+#define SPRITE_SMILY_H 12
+extern const u8 sprite_smily[4 * 12];
+
+#endif
 ```
 
+* **src/sprite/smily.c**: Y aquí sus contenidos (En C)
+
+```c
+#include "smily.h"
+// Data created with Img2CPC - (c) Retroworks - 2007-2015
+// Palette uses hardware values.
+const u8 sprite_palette[16] = { 0x54, 0x44, 0x5c, 0x58, 0x45, 0x56, 0x46, 0x5e, 0x40, 0x47, 0x42, 0x53, 0x5a, 0x4a, 0x43, 0x4b };
+
+// Tile sprite_smily: 8x12 pixels, 4x12 bytes.
+const u8 sprite_smily[4 * 12] = {
+	0x00, 0x51, 0xa2, 0x00,
+	0x00, 0xf3, 0xf3, 0x00,
+	0x51, 0xf3, 0xf3, 0xa2,
+	0xf3, 0x51, 0xa2, 0xf3,
+	0xf3, 0x51, 0xa2, 0xf3,
+	0xf3, 0x51, 0xa2, 0xf3,
+	0xf3, 0xf3, 0xf3, 0xf3,
+	0xf3, 0xf3, 0xf3, 0xf3,
+	0x51, 0x51, 0xa2, 0xa2,
+	0x51, 0xa2, 0x51, 0xa2,
+	0x00, 0xf3, 0xf3, 0x00,
+	0x00, 0x51, 0xa2, 0x00
+};
+```
 
 ## TODO
 
