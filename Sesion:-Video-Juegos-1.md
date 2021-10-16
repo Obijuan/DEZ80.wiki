@@ -523,13 +523,26 @@ Ahora creamos el **Tileset**. Pinchamos en **File/New/New Tileset**:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/tiled-03.png)  
 
-Le damos un nombre, por ejemplo `tileset-1`. Le indicamos el archivo donde está los tiles, que en nuestro caso era `tiles8x8.png` y sus el tamaño de los tiles que contiene: 4x4 en nuestro caso
+Le damos un nombre, por ejemplo `tileset-1`. Le indicamos el archivo donde está los tiles, que en nuestro caso era `tiles8x8.png` y el tamaño de los tiles que contiene: 4x4 en nuestro caso. Pinchamos en **Save as** y lo guardamos en el fichero **tileset-1.tsx**
+
+En la parte de la derecha del **editor de mapas** veremos los **4 tiles** de nuestro **tileset** (si se ven muy pequeños hay que hacer zoom)
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/tiled-04.png)
+
+Ahora ya podemos **dibujar nuestro mapa**. Este es el que he hecho de prueba:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/tiled-05.png)
+
+Lo guardamos. Ya está todo listo para usarlo desde nuestro programa en ensamblador
+
+## Generando los datos del mapa
+
+
 
 ## TODO
 
 Uso de la herramienta de conversión automatizada de mapas de tiles en CPCtelera, que usa tiled. Dibujado del mapa de tiles resultante en ensamblador:
-   - Muestra de un mapa diseñado en el editor libre tiled
-   - Como implementar a mano un dibujado de mapas de tiles
+   
    - Conversión automatizada de tiles en sprites de una sola vez
    - Necesidad de que el tamaño de los tiles sea proporcional al tamaño del fichero de tiles
    - Conversión automatizada del mapa de tiles usando el fichero tilemap_conversion.mk
