@@ -81,6 +81,22 @@ _main::
     
     jr main_loop
 ```
+## Generalizar
+
+También es importante **generalizar**. Hay que tender a **reutilizar** el código. La desventaja de generalizar es que el código es menos eficiente. Se crea para cosas generales, por lo que no se pueden aprovechar los detalles para optimizar. Un código general no puede ser eficiente. La eficiencia se consigue siendo **específico**. Siempre tendremos ese compromiso entre Generalizar vs eficiencia
+
+En nuestro código main, si quitamos el objeto en movimiento que colisiona con nuestro personaje, tenemos esto:
+
+```asm
+  ...
+  call hero_erase     ;; Erase the hero
+  call hero_update     ;; Update the Hero
+  call hero_draw      ;;-- Draw the hero
+  ...
+```
+Este código sólo vale borrar, actualizar y dibujar nuestro personaje... pero ¿Y si queremos mover más objetos?
+
+
 
 ## TODO
 
