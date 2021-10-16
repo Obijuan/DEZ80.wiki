@@ -491,19 +491,13 @@ Al ejecutarlo vemos esto, ¡¡Se nos ha dibujado el personaje!!
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/animacion-02.gif)
 
+# Sesión: onvertir y dibujar mapas de tiles en ensamblador con CPCtelera
 
+* [Vídeo 11. Convertir y dibujar mapas de tiles en ensamblador con CPCtelera](https://www.youtube.com/watch?v=VQzhjQY_mEs&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=12)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/VQzhjQY_mEs/0.jpg)](https://www.youtube.com/watch?v=VQzhjQY_mEs&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=12)
 
 ## TODO
 
-Introducción al funcionamiento de las herramientas de conversión automatizada de CPCtelera, el cambio de modo de video y el dibujado de sprites:
+
   
-   - Automatización de la conversión de sprites con la macro IMG2SPRITES en el fichero image_conversion.mk
-   - Ejemplo de conversión de un sprite
-   - Etiquetas de C traducidas en ensamblador por el compilador
-   - Uso de cpct_drawSprite_asm
-   - Tamaño de los sprites y relación entre bytes y píxeles
-   - Errores peligrosos: 
-      - Tamaño erróneo de los sprites
-      - Eliminar/Introducir un Push/Pop sin su pareja
-   - Cambiar la paleta con cpct_setPalette_asm
-   - Funcionamiento básico de los efectos de paleta en Amstrad
