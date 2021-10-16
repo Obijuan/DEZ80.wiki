@@ -441,7 +441,19 @@ jumptable:
   .db #0x80
 ```
 
-También tenemos que establecer la nueva paleta. Eso lo hacemos con la función `[cpct_setPalette-asm.html](https://lronaldo.github.io/cpctelera/files/video/cpct_setPalette-asm.html)  
+También tenemos que establecer la nueva **paleta**. Eso lo hacemos con la función [cpct_setPalette-asm.html](https://lronaldo.github.io/cpctelera/files/video/cpct_setPalette-asm.html)  
+
+Esto lo hacemos en el `main.s`, antes de entrar en el bucle principal
+
+```asm
+...
+;;-- Change the color palette
+  ld hl, #_sprite_palette
+  ld de, #16
+  call cpct_setPalette_asm
+...
+```
+
 
 ## TODO
 
