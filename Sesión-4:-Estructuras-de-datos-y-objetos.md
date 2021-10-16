@@ -269,6 +269,10 @@ Voy a hacer el clásico ejemplo de la pelota que rebota... Lo voy a añadir al b
 
 [![Click to see the youtube video](http://img.youtube.com/vi/v01xhqCP4EE/0.jpg)](https://www.youtube.com/watch?v=v01xhqCP4EE&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=15)
 
+## Definiendo constantes
+
+
+
 ## TODO
 
 
