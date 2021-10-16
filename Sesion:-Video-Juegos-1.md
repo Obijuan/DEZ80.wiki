@@ -184,6 +184,12 @@ $ tree
     └── sprites
 ```
 
+Ahora ejecutamos `make`. Suceden muchas cosas. Las vemos poco a poco:
+
+```
+```
+
+
 ## TODO
 
 Introducción al funcionamiento de las herramientas de conversión automatizada de CPCtelera, el cambio de modo de video y el dibujado de sprites:
