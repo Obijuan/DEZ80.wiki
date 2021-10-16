@@ -338,6 +338,9 @@ _sprite_smily:
 	.area _CABS (ABS)
 ```
 
+## Dibujando sprites
+
+
 ## TODO
 
 Introducción al funcionamiento de las herramientas de conversión automatizada de CPCtelera, el cambio de modo de video y el dibujado de sprites:
