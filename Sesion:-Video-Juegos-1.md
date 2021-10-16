@@ -430,6 +430,18 @@ hero_w:   .db #4   ;;-- Width in bytes
 hero_h:   .db #12   ;;-- Height in bytes
 ...
 ```
+Modificamos la tabla de saltos también para que el personal salta más alto y dure un poco más:
+
+```asm
+;;-- Jump table
+jumptable: 
+  .db #-3, #-3, #-2, #-2, #-1, #-1
+  .db #0,  #0, #0, #0
+  .db #1, #1, #2,  #2, #3, #3
+  .db #0x80
+```
+
+También tenemos que establecer la nueva paleta. Eso lo hacemos con la función `[cpct_setPalette-asm.html](https://lronaldo.github.io/cpctelera/files/video/cpct_setPalette-asm.html)  
 
 ## TODO
 
