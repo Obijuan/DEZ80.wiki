@@ -118,14 +118,49 @@ En este enlace: [Amstrad CPC palette](https://www.cpcwiki.eu/index.php/CPC_Palet
 
 ## Conversión de sprites
 
+En la carpeta *cfg** de nuestro proyecto se encuentran los **ficheros de configuración**. Uno de ellos es el `image_conversion.mk`. Es una macro para **convertir automáticamente** las **imágenes en datos**.En este archivo se define la **paleta**. Es una lista con los **valores firmware** asignados a cada color de la paleta
+
+```
+PALETTE={0 1 3 4 7 9 10 12 13 16 19 20 21 24 25 26}
+```
+
+Los colores asinados son los siguientes:
+
+| Numero | Numero firmware | Color |
+|--------|-----------------|-------|
+|  0     | 0               | Negro |
+|  1     | 1               | Azul  |
+|  2     | 3               | Rojo  |
+|  3     | 4               | Magenta  |
+|  4     | 7               | Purple   |
+|  5     | 9               | Verde    |
+|  6     | 10              | Cyan     |
+|  7     | 12              | Amarillo |
+|  8     | 13              | Blanco   |
+|  9     | 16              | Rosa     |
+|  10    | 19              | Verde marino |
+|  11    | 20              | Cyan claro  |
+|  12    | 21              | Lima |
+|  13    | 24              | Amarillo brillante |
+|  14    | 25              | Amarillo pastel    |
+|  15    | 26              | Blanco brillante   |
+
+Así, el color 4 de la paleta es el purpura (por defecto)
+Esto lo podemos cambiar y definir los 16 colores que nosotros queramos
+
+A continuación se encuentra la llamada a la macro **IMG2SPRITES** para realizar automáticamente la **conversión** de la imagen a datos:
+
+```c
+PALETTE={0 1 3 4 7 9 10 12 13 16 19 20 21 24 25 26}
+$(eval $(call IMG2SPRITES,assets/smily.png,0,sprite,8,12,$(PALETTE),,src/sprites/,hwpalette))
+```
+Esta macro toma el fichero **smily.png** con nuestro sprite. El prefijo asignado es `sprite`. El tamaño es de 8x12 y se le indica que use la paleta definida `PALETTE`. El resultado (los datos) los generará en el directorio `src/sprites`. Este directorio lo tenemos que crear a mano (si no está ya creado)
 
 
 ## TODO
 
 Introducción al funcionamiento de las herramientas de conversión automatizada de CPCtelera, el cambio de modo de video y el dibujado de sprites:
-   - Distintos colores y formato de píxeles en Modos 0 y 1
-   - Funcionamiento básico de la paleta en Amstrad CPC
-   - Colores en Amstrad y sus identificadores firmware
+  
    - Automatización de la conversión de sprites con la macro IMG2SPRITES en el fichero image_conversion.mk
    - Ejemplo de conversión de un sprite
    - Etiquetas de C traducidas en ensamblador por el compilador
