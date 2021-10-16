@@ -94,7 +94,51 @@ En nuestro código main, si quitamos el objeto en movimiento que colisiona con n
   call hero_draw      ;;-- Draw the hero
   ...
 ```
-Este código sólo vale borrar, actualizar y dibujar nuestro personaje... pero ¿Y si queremos mover más objetos?
+Este código sólo vale borrar, actualizar y dibujar nuestro personaje... pero ¿Y si queremos mover más objetos?. En la mayoria de ellos habrá que realizar también estas cosas: actualizarlos, borrarlos y dibujarlos
+
+La parte de update sí que terminará siendo **específica** de cada entidad. En nuestro héroe estamos mirando el teclado,por ejemplo. Otras entidades no lo harán
+
+Pero si miramos los datos del héroe, si que es una estructura generalizable
+
+```asm
+;;-- HERO DATA
+hero_x:   .db #39  ;;-- x position (in bytes [0-79])
+hero_y:   .db #80  ;;-- y posicion (in pixels [0-199])
+hero_w:   .db #4   ;;-- Width in bytes
+hero_h:   .db #12   ;;-- Height in bytes
+hero_jump: .db #-1  ;;-- Are we jumping? 
+```
+
+El resto de entidades tendrán una **posición** y un **tamaño**. Lo tienen en común
+
+Esto en C++ es lo que llamamos **Herencia** y **composicion**
+
+Vamos a fijarnos en la función `hero_draw`. Sólo nos vale para dibujar al héroe:
+
+```asm
+;;-- Convert the hero_x, hero_y variables into
+  ;;-- the corresponding address in the Video memory
+  ld   de, #0xC000  ;;-- Video initial address
+  ld    a,(hero_x)
+  ld    c,a         ;;-- Hero x position
+  ld    a,(hero_y)
+  ld    b,a         ;;-- Hero y position
+  call cpct_getScreenPtr_asm
+
+  ;; HL contains the video address
+  ;; move it to the DE register
+  ex de, hl
+
+  ;; Draw our hero
+  ld    hl, #_sprite_smily
+  ld    bc, #0x0C04    ;; Height, Width: 8x12 pixels
+  call  cpct_drawSprite_asm      
+  ret
+```
+
+Puesto que todas las entidades tendrán al menos esos mismos datos, lo que nos interesará es crear una función que permita pintar **cualquier entidad**,y no sólo al héroe
+
+## El registro IX
 
 
 
