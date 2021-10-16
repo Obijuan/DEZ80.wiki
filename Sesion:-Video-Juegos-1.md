@@ -515,9 +515,15 @@ Ahora arrancamos **Tiled**. Para crear un mapa nuevo le damos a **File/New/New M
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/tiled-01.png)
 
-Le damos a **Save as** y lo guardamos como **level1.tmx**. Se nos abre el editor de mapas:
+Le damos a **Save as** y lo guardamos como **level1.tmx**. Se nos abre el **editor de mapas**:
 
-![]()
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/tiled-02.png)
+
+Ahora creamos el **Tileset**. Pinchamos en **File/New/New Tileset**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/tiled-03.png)  
+
+Le damos un nombre, por ejemplo `tileset-1`. Le indicamos el archivo donde está los tiles, que en nuestro caso era `tiles8x8.png` y sus el tamaño de los tiles que contiene: 4x4 en nuestro caso
 
 ## TODO
 
