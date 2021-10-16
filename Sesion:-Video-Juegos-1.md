@@ -8,7 +8,7 @@
   * [La paleta de colores](#la-paleta-de-colores)  
   * [Conversión de sprites](#conversi%C3%B3n-de-sprites)  
   * [Dibujando sprites](#dibujando-sprites)  
-* [Sesión: Convertir y dibujar mapas de tiles en ensamblador con CPCTelera](#sesi%C3%B3n-onvertir-y-dibujar-mapas-de-tiles-en-ensamblador-con-cpctelera)
+* [Sesión: Convertir y dibujar mapas de tiles en ensamblador con CPCTelera](#sesi%C3%B3n-convertir-y-dibujar-mapas-de-tiles-en-ensamblador-con-cpctelera)
 
 # Sesión CPCRetroDev: Planificación
 
@@ -492,7 +492,7 @@ Al ejecutarlo vemos esto, ¡¡Se nos ha dibujado el personaje!!
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/animacion-02.gif)
 
-# Sesión: onvertir y dibujar mapas de tiles en ensamblador con CPCtelera
+# Sesión: convertir y dibujar mapas de tiles en ensamblador con CPCtelera
 
 * [Vídeo 11. Convertir y dibujar mapas de tiles en ensamblador con CPCtelera](https://www.youtube.com/watch?v=VQzhjQY_mEs&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=12)
 
