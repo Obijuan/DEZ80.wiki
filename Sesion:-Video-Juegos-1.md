@@ -26,7 +26,9 @@
 
 ## Cambio del modo de video
 
-VAmos a cambiar el modo de vídeo a 0. En este modo hay 16 colores. Ahora se usan 4 bits por pixel, por lo que en cada byte hay 2 pixeles. Lo primero que hay que hacer es deshabilitar el firmware, y luego cambiar el modo
+Vamos a cambiar el modo de vídeo a 0. Este modo tiene una resolución de 160x200 pixeles, con 16 colores. Ahora se usan **4 bits** por pixel, por lo que en cada byte hay 2 pixeles. Los bits 7,5,3 y 1 (impares) contienen el color del pixel izquierdo, y los bits 6,4,2 y 0 (pares) los del pixel derecho
+
+Lo primero que hay que hacer es deshabilitar el firmware, y luego cambiar el modo
 
 El `main.s` queda así
 
