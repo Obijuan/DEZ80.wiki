@@ -5,6 +5,7 @@
 * [Sesión Convertir y dibujar sprites en ensamblador con cpctelera](#sesi%C3%B3n-convertir-y-dibujar-sprites-en-ensamblador-con-cpctelera)  
   * [Cambio del modo de video](#cambio-del-modo-de-video)  
   * [Diseñando sprites](#dise%C3%B1ando-sprites)  
+  * [La paleta de colores](#la-paleta-de-colores)  
   * [Conversión de sprites](#conversi%C3%B3n-de-sprites)  
 
 # Sesión CPCRetroDev: Planificación
