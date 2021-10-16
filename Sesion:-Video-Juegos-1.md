@@ -597,6 +597,8 @@ Cada uno de los números 1-4 representa uno de los 4 tiles disponibles
 
 Este fichero de tileset no son más que metadatos donde se indica el nombre del fichero fuente que contiene los tiles (tiles8x8.png),  las dimensiones en píxeles, y el tamaño de los tiles
 
+Necesitamos convertir estos archivos en datos, para poderlos utilizar desde nuestros programas
+
 ## TODO
 
 Uso de la herramienta de conversión automatizada de mapas de tiles en CPCtelera, que usa tiled. Dibujado del mapa de tiles resultante en ensamblador:
