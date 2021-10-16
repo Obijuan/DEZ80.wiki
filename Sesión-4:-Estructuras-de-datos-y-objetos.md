@@ -5,6 +5,7 @@
   * [Generalizar](#generalizar)  
   * [El registro IX](#el-registro-ix)  
   * [Generalizando la función de dibujo de sprites](#generalizando-la-funci%C3%B3n-de-dibujo-de-sprites)  
+  * [Pelota que rebota](#pelota-que-rebota)  
 
 # Sesión 4.1: Registro IX (I)
 
