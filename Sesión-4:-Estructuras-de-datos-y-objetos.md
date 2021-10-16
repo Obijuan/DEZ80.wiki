@@ -264,7 +264,4 @@ Voy a hacer el clásico ejemplo de la pelota que rebota... Lo voy a añadir al b
 
 ## TODO
 
-Analizamos la necesidad de almacenar y procesar estructuras de datos en memoria en ensamblador del Z80:
-   - Generación de código usando .dw y .db: diferencias, similitudes y usos
-   - Ejercicio: generalizar función de dibujado utilizando IX
 
