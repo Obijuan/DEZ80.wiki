@@ -154,7 +154,7 @@ A continuación se encuentra la llamada a la macro **IMG2SPRITES** para realizar
 PALETTE={0 1 3 4 7 9 10 12 13 16 19 20 21 24 25 26}
 $(eval $(call IMG2SPRITES,assets/smily.png,0,sprite,8,12,$(PALETTE),,src/sprites/,hwpalette))
 ```
-Esta macro toma el fichero **smily.png** con nuestro sprite. El prefijo asignado es `sprite`. El tamaño es de 8x12 y se le indica que use la paleta definida `PALETTE`. El resultado (los datos) los generará en el directorio `src/sprites`. Este directorio lo tenemos que crear a mano (si no está ya creado)
+Esta macro toma el fichero **smily.png** con nuestro sprite. La conversión la queremos para el **modo 0**. El prefijo asignado es `sprite`. El tamaño es de 8x12 y se le indica que use la paleta definida `PALETTE`. El resultado (los datos) los generará en el directorio `src/sprites`. Este directorio lo tenemos que crear a mano (si no está ya creado)
 
 Los ficheros fuente con los sprites los metemos en la carpeta **assets** (que hay que crear). Este es el arbol de proyectos tal cual lo tenemos inicialmente:
 
