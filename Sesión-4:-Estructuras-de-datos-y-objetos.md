@@ -183,6 +183,75 @@ inc 2(ix)
 
 ## Generalizando la función de dibujo de sprites
 
+Se propone como ejercicio el programar la función de dibujo del hero usando una función generalizada
+
+Estos son los datos de la entidad del heroe y de otro (hero2) creada para comprobar el funcionamiento. El puntero del sprite de hero2 es la direccion 0000,por lo que va a dibujar cualquier cosa
+
+```asm
+;;-- HERO DATA
+hero_data:
+  hero_x:   .db #39  ;;-- (+0) x position (in bytes [0-79])
+  hero_y:   .db #80  ;;-- (+1) y posicion (in pixels [0-199])
+  hero_w:   .db #4   ;;-- (+2) Width in bytes
+  hero_h:   .db #12   ;;--(+3) Height in bytes
+  hero_sprite: .dw #_sprite_smily ;;-- (+4) Pointer to the sprite
+  hero_jump: .db #-1  ;;-- Are we jumping? 
+
+hero2_data:
+     .db #60  ;;-- (+0) x position (in bytes [0-79])
+     .db #40  ;;-- (+1) y posicion (in pixels [0-199])
+     .db #4   ;;-- (+2) Width in bytes
+     .db #12   ;;--(+3) Height in bytes
+     .dw #0000 ;;-- (+4) Pointer to the sprite
+```
+
+La función `hero_draw` dibuja los dos sprites, llamando a `entityDraw`. Primero se carga en IX el puntero a la entidad, y luego se llama a la función genérica de dibujado
+
+```asm
+;;======================
+;; Draw the hero
+;; DESTROYS: AF, BC, HL
+;;=======================
+hero_draw::
+  ld ix, #hero_data
+  call entityDraw 
+
+  ld ix, #hero2_data
+  call entityDraw
+  ret
+```
+
+Y esta es la función `entityDraw`:
+
+```asm
+;;==============================
+;; Draw an entity
+;; INPUTS:
+;;   IX: Pointer to the entity
+;;==============================
+entityDraw:
+  ;;-- Convert the entity's x and y coordinates into Video memory address
+  ld a,0(IX)  
+  ld c,a          ;;-- C = entity.x
+  ld a,1(IX)
+  ld b,a          ;;-- B = entity.y
+  ld de, #0xC000  ;;-- Initial video address
+  call cpct_getScreenPtr_asm
+
+  ;; HL contains the video address
+  ;; move it to the DE register
+  ex de, hl
+
+  ;;-- Draw the entity
+  ld l, 4(IX)   ;;|
+  ld h, 5(IX)   ;;| HL = entity.spritePtr
+
+  ld b, 3(IX)   ;;-- B = entity.h
+  ld c, 2(IX)   ;;-- B = entity.w
+  call  cpct_drawSprite_asm
+  ret
+```
+
 ## TODO
 
 Analizamos la necesidad de almacenar y procesar estructuras de datos en memoria en ensamblador del Z80:
