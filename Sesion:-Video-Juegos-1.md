@@ -158,7 +158,7 @@ Esta macro toma el fichero **smily.png** con nuestro sprite. La conversión la q
 
 Los ficheros fuente con los sprites los metemos en la carpeta **assets** (que hay que crear). Este es el arbol de proyectos tal cual lo tenemos inicialmente:
 
-```
+```bash
 $ tree
 .
 ├── assets
