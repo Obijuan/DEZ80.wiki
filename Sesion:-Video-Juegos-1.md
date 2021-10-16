@@ -659,16 +659,136 @@ El símbolo correspondiente en ensamblador es `_g_tileset`. Lo incluimos como s�
   call cpct_etm_setTileset2x4_asm
 ```
 
-Ahora hay que generar los datos del mapa
+Ahora hay que generar los datos del mapa. Esto lo hacemos desde el fichero `tilemap_conversion.mk`, con la siguiente línea:
 
+```
+$(eval $(call TMX2C,assets/level1.tmx,level0,src/niveles/,))
+```
+Creamos el directorio `src/niveles` y ejecutamos make. Se nos generan los ficheros `level1.c` y `level1.h` con el mapa en C:
+
+```c
+//
+// File assets/level1.tmx converted to csv using cpct_tmx2csv [20211016 16:24:41 CEST]
+//   * Width:  40 columns (40 bytes, 8 bits per column)
+//   * Height: 32 rows
+//   * Bytes:  1280 bytes (40 x 32)
+//
+#include <types.h>
+
+// Generated CSV tilemap from assets/level1.tmx
+const u8 level0[40*32] = {
+1,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,1,1,1,3,3,3,1,3,3,3,3,3,3,3,1,3,3,3,3,3,3,3,1,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,
+1,3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,2,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1,3,3,3,3,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,3,3,3,3,1,0,0,0,2,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,3,3,3,3,3,3,1,1,1,0,0,0,0,0,0,0,2,0,0,0,2,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,2,0,0,0,2,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,2,0,0,0,2,0,0,0,3,3,3,3,1,
+2,0,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,2,0,0,0,2,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,3,3,3,0,0,0,2,
+2,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,0,0,0,2,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,3,3,3,3,1,
+1,3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,
+1,3,3,0,0,0,3,3,3,3,3,3,3,3,3,3,1,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,1,3,3,3,3,3,1,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,
+2,0,3,3,3,3,3,3,0,0,0,0,3,3,3,3,3,0,0,0,3,3,3,3,3,3,3,3,3,3,3,3,3,1,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,
+1,3,3,3,3,3,3,3,1,3,3,3,3,3,3,1,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,1,
+};
+```
+
+El puntero al mapa lo tenemos en la etiqueta: `_level0`. Esta etiqueta la importamos en el `main.s` (como global). Usamos la función [cpct_etm_drawTileBox2x4](https://lronaldo.github.io/cpctelera/files/easytilemaps/cpct_etm_drawTileBox2x4-asm.html) para dibujar el mapa
+
+```asm
+.area _DATA
+.area _CODE
+
+.include "hero.h.s"
+.include "obstacle.h.s"
+.include "cpctelera.h.s"
+.globl _sprite_palette
+.globl _g_tileset
+.globl _level0
+
+;;===============================
+;;  Main program entry
+;;===============================
+_main::
+
+  ;;-- Disable Amstrad firmware. Needed for changing
+  ;;-- the video mode
+  call cpct_disableFirmware_asm
+
+  ;;-- Change the video modeo to 0 (160x200 16 colors)
+  ld c,#0
+  call cpct_setVideoMode_asm
+
+  ;;-- Change the color palette
+  ld hl, #_sprite_palette
+  ld de, #16
+  call cpct_setPalette_asm
+
+  ;;-- Configure the tileset
+  ld hl,#_g_tileset
+  call cpct_etm_setTileset2x4_asm
+
+  ;;-- Draw the level0
+  ld hl, #_level0
+  push hl
+  ld hl,#0xC000
+  push hl
+  ld bc,#0x0000   ;;-- Tile 0,0
+  ld de,#0x2028   ;;-- Height/Width in tiles (of the map)
+  ld a,#0x28      ;;-- Number of tiles in the row
+  call cpct_etm_drawTileBox2x4_asm  ;; Draw the map!!
+
+  main_loop:
+
+    call hero_erase     ;; Erase the hero
+    call obstacle_erase ;; Erase the bullet
+
+    call hero_update     ;; Update the Hero
+    call obstacle_update ;; Update the bullet
+
+    ;;-- Check colision
+    call hero_getPtrHL
+    call obstacle_checkCollision
+    ld (0xC000),a        ;;-- Draw collision
+    ld (0xC001),a 
+    ld (0xC002),a
+    ld (0xC003),a
+
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+  
+    ;;-- Wait for the raster to finish
+    call cpct_waitVSYNC_asm
+    
+    jr main_loop
+```
+
+Esto es lo que se ve ahora:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/tiled-06.png)
+
+* **Resultado**: 
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/animacion-03.gif)
 
 ## TODO
-
-Uso de la herramienta de conversión automatizada de mapas de tiles en CPCtelera, que usa tiled. Dibujado del mapa de tiles resultante en ensamblador:
-   
-   - Conversión automatizada del mapa de tiles usando el fichero tilemap_conversion.mk
-   - Posibilidad de generar mapas de tiles con menos de 8 bits por pixel para comprimir
-   - Funciones de CPCtelera para conjuntos de tiles y mapas de tiles: cpct_etm_setTileset2x4_asm, cpct_etm_drawTileBox2x4
-   - Llamada a la funcion de dibujado de mapas teniendo en cuenta el complejo paso de parámetros (parte en la pila y parte en los registros)
-   - Problema de la lentitud del dibujado de mapas de tiles completos en pantalla
   
