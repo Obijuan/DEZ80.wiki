@@ -107,6 +107,14 @@ También es posible dibujar los sprites vectorialmente con **inkscape**. Desde e
 
 Luego se exporta, indicando que el tamaño de la imagen es (en este caso) de 8x8. Este es el fichero resultante: [chess.png](https://github.com/Obijuan/DEZ80/raw/main/RA2017/practica/assets/chess.png)
 
+## La paleta de colores
+
+El amstrad CPC puede mostrar un total de **27 colores**, pero solo se pueden utilizar los que están disponibles en la **paleta**. En el **modo 1** tenemos una **paleta de 4 colores**, que por defecto son: azul(0), cyan(1), amarillo(2) y rojo(3). Estos cuatro colores se pueden cambiar por otros 4 diferentes, dentro de la gama de colores disponibles
+
+En el **modo 0** se tienen un total de **16 colores** en la paleta por defecto (0-15), donde el 0 es el negro y el 15 el blanco brillante
+
+En este enlace: [Amstrad CPC palette](https://www.cpcwiki.eu/index.php/CPC_Palette) está la información sobre las paletas de colores
+
 ## Conversión de sprites
 
 
