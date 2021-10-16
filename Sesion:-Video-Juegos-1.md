@@ -8,6 +8,7 @@
   * [La paleta de colores](#la-paleta-de-colores)  
   * [Conversión de sprites](#conversi%C3%B3n-de-sprites)  
   * [Dibujando sprites](#dibujando-sprites)  
+* [Sesión: Convertir y dibujar mapas de tiles en ensamblador con CPCTelera](#sesi%C3%B3n-onvertir-y-dibujar-mapas-de-tiles-en-ensamblador-con-cpctelera)
 
 # Sesión CPCRetroDev: Planificación
 
