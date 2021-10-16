@@ -100,6 +100,10 @@ Ahora dibujamos nuestro sprite utilizando la brocha. Ponemos un tamaño de 1, y 
 
 Este **sprite de prueba** lo he exportado a png y está en el fichero [smily.png](https://github.com/Obijuan/DEZ80/raw/main/RA2017/practica/assets/smily.png)
 
+## Conversión de sprites
+
+
+
 ## TODO
 
 Introducción al funcionamiento de las herramientas de conversión automatizada de CPCtelera, el cambio de modo de video y el dibujado de sprites:
