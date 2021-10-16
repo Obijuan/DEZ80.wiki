@@ -10,6 +10,7 @@
   * [Dibujando sprites](#dibujando-sprites)  
 * [Sesión: Convertir y dibujar mapas de tiles en ensamblador con CPCTelera](#sesi%C3%B3n-convertir-y-dibujar-mapas-de-tiles-en-ensamblador-con-cpctelera)
   * [La herramientas Tiled Map Editor](#la-herramienta-tiled-map-editor)  
+  * [Generando los datos del mapa](#generando-los-datos-del-mapa)  
 
 # Sesión CPCRetroDev: Planificación
 
