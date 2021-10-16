@@ -498,6 +498,14 @@ Al ejecutarlo vemos esto, ¡¡Se nos ha dibujado el personaje!!
 
 [![Click to see the youtube video](http://img.youtube.com/vi/VQzhjQY_mEs/0.jpg)](https://www.youtube.com/watch?v=VQzhjQY_mEs&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=12)
 
+## La herramienta Tiled map editor
+
+[Tiled](https://www.mapeditor.org/) es una **herramienta libre** que nos permite crear **mapas** y **escenarios** para nuestros juegos. Se instala muy fácil en Linux. Sólo hay que bajarse el **appimage** desde el github: [Tiled github](https://github.com/mapeditor/tiled). Yo tengo instalada la **versión 1.7.2**
+
+El primer paso es aprender a manejarlo. Hay documentación aquí: [Tiled: User manual](https://doc.mapeditor.org/en/stable/manual/introduction/#getting-started)  
+
+
+
 ## TODO
 
 Uso de la herramienta de conversión automatizada de mapas de tiles en CPCtelera, que usa tiled. Dibujado del mapa de tiles resultante en ensamblador:
