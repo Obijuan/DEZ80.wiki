@@ -180,18 +180,11 @@ inc 2(ix)
 ...
 ```
 
+## Generalizando la función de dibujo de sprites
 
 ## TODO
 
 Analizamos la necesidad de almacenar y procesar estructuras de datos en memoria en ensamblador del Z80:
-   - Conceptualización y generalización de código 
-   - Balance entre generalización y optimización según la utilidad
-   - Generalización de entidades a nivel de datos en el contexto de un videojuego
-   - Análisis de la función de dibujado de un personaje
-   - Necesidad de generalización de la función de dibujado a entidades
-   - Los registros índice en Z80: IX e IY
-   - Instrucciones específicas para IX y su utilidad en el manejo de tablas y estructuras de datos
-   - Diferencias entre distintos dialectos de ensamblador
    - Generación de código usando .dw y .db: diferencias, similitudes y usos
    - Ejercicio: generalizar función de dibujado utilizando IX
 
