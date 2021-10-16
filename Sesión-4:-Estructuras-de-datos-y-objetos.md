@@ -342,7 +342,7 @@ entityDraw:
 
 * [Vídeo 16. Registro IX](https://www.youtube.com/watch?v=xRm-1DcToqI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=16)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/vxRm-1DcToqI/0.jpg)](https://www.youtube.com/watch?v=xRm-1DcToqI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=16)
+[![Click to see the youtube video](http://img.youtube.com/vi/v01xhqCP4EE/0.jpg)](https://www.youtube.com/watch?v=v01xhqCP4EE&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=15)
 
 ## TODO
 
