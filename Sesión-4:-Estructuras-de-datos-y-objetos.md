@@ -252,6 +252,10 @@ entityDraw:
   ret
 ```
 
+* **Resultado** ¡Funciona!
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-04/entidad-1.png)
+
 ## TODO
 
 Analizamos la necesidad de almacenar y procesar estructuras de datos en memoria en ensamblador del Z80:
