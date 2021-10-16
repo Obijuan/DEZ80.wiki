@@ -9,6 +9,7 @@
 * [Sesión 4.2: Registro IX (II)](#sesi%C3%B3n-42-registro-ix-ii)  
   * [Definiendo constantes](#definiendo-constantes)  
   * [Ejercicio: Animaciones](#ejercicio-animaciones)  
+* [Sesión 4.3: Estructuras de datos con macros en ensamblador Z80](#sesi%C3%B3n-43-estructuras-de-datos-con-macros-en-ensamblador-z80)  
 
 
 # Sesión 4.1: Registro IX (I)
