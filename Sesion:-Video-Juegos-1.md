@@ -599,6 +599,69 @@ Este fichero de tileset no son más que metadatos donde se indica el nombre del 
 
 Necesitamos convertir estos archivos en datos, para poderlos utilizar desde nuestros programas
 
+A partir del tileset tenemos que generar los datos de los sprites de los 4 tiles. Esto lo hacemos en el archivo `cfg/image_conversion.mk`, a continuación de lo que habíamos hecho antes:
+
+```
+#-- Tiles generation
+$(eval $(call IMG2SPRITES,assets/tiles8x8.png,0,g,4,4,$(PALETTE),tileset,src/sprites/,))
+```
+Con esto se generan los ficheros `tiles8x8.c` y `tiles8x8.h` con los datos de estos sprites. El símbolo global en c es `g_tileset`
+
+```c
+#include "tiles8x8.h"
+// Data created with Img2CPC - (c) Retroworks - 2007-2015
+u8* const g_tileset[4] = { 
+	g_tiles8x8_0, g_tiles8x8_1, g_tiles8x8_2, g_tiles8x8_3
+};
+// Tile g_tiles8x8_0: 4x4 pixels, 2x4 bytes.
+const u8 g_tiles8x8_0[2 * 4] = {
+	0x00, 0x00,
+	0x00, 0x00,
+	0x00, 0x00,
+	0x00, 0x00
+};
+
+// Tile g_tiles8x8_1: 4x4 pixels, 2x4 bytes.
+const u8 g_tiles8x8_1[2 * 4] = {
+	0x04, 0x08,
+	0x0c, 0x0c,
+	0x0c, 0x0c,
+	0x04, 0x08
+};
+
+// Tile g_tiles8x8_2: 4x4 pixels, 2x4 bytes.
+const u8 g_tiles8x8_2[2 * 4] = {
+	0x04, 0x08,
+	0x04, 0x08,
+	0x04, 0x08,
+	0x04, 0x08
+};
+
+// Tile g_tiles8x8_3: 4x4 pixels, 2x4 bytes.
+const u8 g_tiles8x8_3[2 * 4] = {
+	0x00, 0x00,
+	0x0c, 0x0c,
+	0x0c, 0x0c,
+	0x00, 0x00
+};
+```
+
+El símbolo correspondiente en ensamblador es `_g_tileset`. Lo incluimos como símbolo global en nuestro `main.s` para usarlo. Para dejarlo configuado y listo para pintarse, usamos la función [cpct_etm_setTileset2x4-s.html](https://lronaldo.github.io/cpctelera/files/easytilemaps/cpct_etm_setTileset2x4-s.html)
+
+```c
+ ...
+ .globl _g_tileset
+ ...
+ __main::
+ ...
+ ;;-- Configure the tileset
+  ld hl,#_g_tileset
+  call cpct_etm_setTileset2x4_asm
+```
+
+Ahora hay que generar los datos del mapa
+
+
 ## TODO
 
 Uso de la herramienta de conversión automatizada de mapas de tiles en CPCtelera, que usa tiled. Dibujado del mapa de tiles resultante en ensamblador:
