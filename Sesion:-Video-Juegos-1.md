@@ -232,6 +232,12 @@ const u8 sprite_smily[4 * 12] = {
 };
 ```
 
+Este es el árbol de proyecto con los nuevos cambios:
+
+```bash
+
+```
+
 ## TODO
 
 Introducción al funcionamiento de las herramientas de conversión automatizada de CPCtelera, el cambio de modo de video y el dibujado de sprites:
