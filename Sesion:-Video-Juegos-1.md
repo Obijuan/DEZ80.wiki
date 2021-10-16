@@ -790,5 +790,4 @@ Esto es lo que se ve ahora:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1/animacion-03.gif)
 
-## TODO
   
