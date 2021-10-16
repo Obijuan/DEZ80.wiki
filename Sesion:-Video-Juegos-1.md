@@ -118,7 +118,7 @@ En este enlace: [Amstrad CPC palette](https://www.cpcwiki.eu/index.php/CPC_Palet
 
 ## Conversión de sprites
 
-En la carpeta *cfg** de nuestro proyecto se encuentran los **ficheros de configuración**. Uno de ellos es el `image_conversion.mk`. Es una macro para **convertir automáticamente** las **imágenes en datos**.En este archivo se define la **paleta**. Es una lista con los **valores firmware** asignados a cada color de la paleta
+En la carpeta **cfg** de nuestro proyecto se encuentran los **ficheros de configuración**. Uno de ellos es el `image_conversion.mk`. Es una macro para **convertir automáticamente** las **imágenes en datos**.En este archivo se define la **paleta**. Es una lista con los **valores firmware** asignados a cada color de la paleta
 
 ```
 PALETTE={0 1 3 4 7 9 10 12 13 16 19 20 21 24 25 26}
