@@ -648,7 +648,7 @@ const u8 g_tiles8x8_3[2 * 4] = {
 
 El símbolo correspondiente en ensamblador es `_g_tileset`. Lo incluimos como símbolo global en nuestro `main.s` para usarlo. Para dejarlo configuado y listo para pintarse, usamos la función [cpct_etm_setTileset2x4-s.html](https://lronaldo.github.io/cpctelera/files/easytilemaps/cpct_etm_setTileset2x4-s.html)
 
-```c
+```asm
  ...
  .globl _g_tileset
  ...
