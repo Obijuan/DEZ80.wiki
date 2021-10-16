@@ -11,3 +11,4 @@
 * [Sesión 2: Empezando con ensamblador del Z80](https://github.com/Obijuan/DEZ80/wiki/Sesion-2:-Empezando-con-ensamblador-del-Z80)  
 * [Sesión 3: Objetos en movimiento y Colisiones](https://github.com/Obijuan/DEZ80/wiki/Sesion-3:-Objetos-en-movimiento-y-colisiones)  
 * [Sesión: VideoJuegos 1](https://github.com/Obijuan/DEZ80/wiki/Sesion:-Video-Juegos-1)  
+* [Sesión 4: Estructuras de datos y objetos](https://github.com/Obijuan/DEZ80/wiki/Sesi%C3%B3n-4:-Estructuras-de-datos-y-objetos)  
