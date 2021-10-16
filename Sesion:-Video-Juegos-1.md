@@ -255,6 +255,89 @@ Este es el **árbol de proyecto** con los nuevos cambios:
         └── smily.h
 ```
 
+El proceso se resume así:
+
+`assets/smily.png --> src/sprites/smily.c --> obj/sprites/smily.asm`
+
+Hemos obtenido un fichero en ensamblador: `smily.asm` que contiene la paleta y los sprites para usarlos directamente en nuestras funciones de ensamblador. Las etiquetas que están disponibles para usarse son: `_sprite_palette` y `_sprite_smily`
+
+```asm
+...
+;--------------------------------------------------------
+; code
+;--------------------------------------------------------
+	.area _CODE
+	.area _CODE
+_sprite_palette:
+	.db #0x54	; 84	'T'
+	.db #0x44	; 68	'D'
+	.db #0x5c	; 92
+	.db #0x58	; 88	'X'
+	.db #0x45	; 69	'E'
+	.db #0x56	; 86	'V'
+	.db #0x46	; 70	'F'
+	.db #0x5e	; 94
+	.db #0x40	; 64
+	.db #0x47	; 71	'G'
+	.db #0x42	; 66	'B'
+	.db #0x53	; 83	'S'
+	.db #0x5a	; 90	'Z'
+	.db #0x4a	; 74	'J'
+	.db #0x43	; 67	'C'
+	.db #0x4b	; 75	'K'
+_sprite_smily:
+	.db #0x00	; 0
+	.db #0x51	; 81	'Q'
+	.db #0xa2	; 162
+	.db #0x00	; 0
+	.db #0x00	; 0
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0x00	; 0
+	.db #0x51	; 81	'Q'
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0xa2	; 162
+	.db #0xf3	; 243
+	.db #0x51	; 81	'Q'
+	.db #0xa2	; 162
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0x51	; 81	'Q'
+	.db #0xa2	; 162
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0x51	; 81	'Q'
+	.db #0xa2	; 162
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0x51	; 81	'Q'
+	.db #0x51	; 81	'Q'
+	.db #0xa2	; 162
+	.db #0xa2	; 162
+	.db #0x51	; 81	'Q'
+	.db #0xa2	; 162
+	.db #0x51	; 81	'Q'
+	.db #0xa2	; 162
+	.db #0x00	; 0
+	.db #0xf3	; 243
+	.db #0xf3	; 243
+	.db #0x00	; 0
+	.db #0x00	; 0
+	.db #0x51	; 81	'Q'
+	.db #0xa2	; 162
+	.db #0x00	; 0
+	.area _INITIALIZER
+	.area _CABS (ABS)
+```
+
 ## TODO
 
 Introducción al funcionamiento de las herramientas de conversión automatizada de CPCtelera, el cambio de modo de video y el dibujado de sprites:
