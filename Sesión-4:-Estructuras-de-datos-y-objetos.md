@@ -255,6 +255,12 @@ entityDraw:
 * **Resultado** ¡Funciona!
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-04/entidad-1.png)
+ 
+## Pelota que rebota
+
+Voy a hacer el clásico ejemplo de la pelota que rebota... Lo voy a añadir al bucle principal. La pelota es un sprite de 4x4
+
+
 
 ## TODO
 
