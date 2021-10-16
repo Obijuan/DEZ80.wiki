@@ -8,6 +8,7 @@
   * [Pelota que rebota](#pelota-que-rebota)  
 * [Sesión 4.2: Registro IX (II)](#sesi%C3%B3n-42-registro-ix-ii)  
   * [Definiendo constantes](#definiendo-constantes)  
+  * [Ejercicio: Animaciones](#ejercicio-animaciones)  
 
 
 # Sesión 4.1: Registro IX (I)
@@ -268,7 +269,7 @@ Voy a hacer el clásico ejemplo de la pelota que rebota... Lo voy a añadir al b
 
 # Sesión 4.2: Registro IX (II)
 
-* [Vídeo 14. Registro IX](https://www.youtube.com/watch?v=v01xhqCP4EE&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=15)
+* [Vídeo 15. Registro IX](https://www.youtube.com/watch?v=v01xhqCP4EE&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=15)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/v01xhqCP4EE/0.jpg)](https://www.youtube.com/watch?v=v01xhqCP4EE&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=15)
 
@@ -335,6 +336,12 @@ entityDraw:
 * El personaje depende de su estado de animación:
   * El estado de animación varia al moverlo (Ej. Animación de andar)
   * El estado de aniación varía con el tiempo: cada fotograma dura un tiempo (Esta es más fácil)
+
+# Sesión 4.3: Estructuras de datos con macros en ensamblador Z80
+
+* [Vídeo 16. Registro IX](https://www.youtube.com/watch?v=xRm-1DcToqI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=16)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/vxRm-1DcToqI/0.jpg)](https://www.youtube.com/watch?v=xRm-1DcToqI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=16)
 
 ## TODO
 
