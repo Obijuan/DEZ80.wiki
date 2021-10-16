@@ -156,6 +156,33 @@ $(eval $(call IMG2SPRITES,assets/smily.png,0,sprite,8,12,$(PALETTE),,src/sprites
 ```
 Esta macro toma el fichero **smily.png** con nuestro sprite. El prefijo asignado es `sprite`. El tamaño es de 8x12 y se le indica que use la paleta definida `PALETTE`. El resultado (los datos) los generará en el directorio `src/sprites`. Este directorio lo tenemos que crear a mano (si no está ya creado)
 
+Los ficheros fuente con los sprites los metemos en la carpeta **assets** (que hay que crear). Este es el arbol de proyectos tal cual lo tenemos inicialmente:
+
+```
+$ tree
+.
+├── assets
+│   ├── chess.png
+│   ├── chess.svg
+│   ├── smily.png
+│   └── smily.xcf
+├── cfg
+│   ├── build_config.mk
+│   ├── image_conversion.mk
+│   ├── music_conversion.mk
+│   └── tilemap_conversion.mk
+├── Makefile
+└── src
+    ├── bullet.h.s
+    ├── bullet.s
+    ├── cpctelera.h.s
+    ├── hero.h.s
+    ├── hero.s
+    ├── main.s
+    ├── obstacle.h.s
+    ├── obstacle.s
+    └── sprites
+```
 
 ## TODO
 
