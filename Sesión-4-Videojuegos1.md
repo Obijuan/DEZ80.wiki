@@ -14,3 +14,23 @@
 * [Vídeo 17. Reproduciendo música en ensamblador Z80 con CPCtelera](https://www.youtube.com/watch?v=cWPQ6YgMcTQ&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=18)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/cWPQ6YgMcTQ/0.jpg)](https://www.youtube.com/watch?v=cWPQ6YgMcTQ&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=18)
+
+## TODO
+
+Explicamos cómo reproducir música en ensamblador Z80 en Amstrad CPC, utilizando CPCtelera y las funciones de reproducción de Arkos Tracker:
+   - El chip AY-8912, funcionamiento básico y su relación con el Z80
+   - Envío frecuente y sincronizado de información al chip AY-8912
+   - Uso de la señal VSYNC para enviar información de forma sincronizada al chip AY
+   - Otros métodos de sincronismo: uso de las interrupciones
+   - Uso de las funciones cpct_akp_musicInit_asm y cpct_akp_musicPlay_asm
+   - Uso de las herramientas automatizadas de conversión (music_conversion.mk) para convertir músicas al compilar
+   - Ubicando la música en una posición concreta de la memoria 
+   - Estudiando la ubicación exacta de cosas en memoria y sus efectos en el fichero binario resultante
+   - Padding: rellenado con ceros para la ubicación de datos en memoria
+   - Funcionamiento y carga de los binarios en memoria
+   - Modificación de la posición de inicio del código generado y ubicación tras los datos (la música)
+   - Reproducción de música a 50Hz y ajustes sencillos para reproducirla a 25Hz
+   - Uso de la operación XOR para cambiar de 0 a 1 y de 1 a 0
+   - Ahorro de comprobaciones usando CP tras operaciones aritméticas
+   - Uso de Call Z para llamada condicional a una función
+
