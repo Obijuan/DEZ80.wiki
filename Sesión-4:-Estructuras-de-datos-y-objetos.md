@@ -538,17 +538,4 @@ moveHeroRight:
 
 Las macros ya las he usado en el ejercicio anterior (tras ver este vídeo)
 
-## TODO
-
-
-Finalizamos la serie sobre estructuras de datos y objetos en ensamblador de Z80 con el uso de macros para unificar las definiciones de estructuras:
-   - Profundizando en el problema de la evolución de las estructuras de datos en el tiempo
-   - Incoherencias entre distintas definiciones de estructuras a lo largo de un programa y problemas potenciales
-   - Declaración y uso de macros en ensamblador de asz80
-   - Creando una macro para unificar el proceso de definición de entidades o estructuras de datos
-   - Uso de parámetros en las macros de asz80
-   - Contatenación de sustituciones en las macros de asz80
-   - Ejemplo de uso de las macros para definir los personajes del minijuego
-   - Duda sobre la generación de código con macros: la declaración no genera código, el código se genera en la definición
-   - Uso de macros para mejorar la legibilidad. Ejemplo: opcodes no documentados
 
