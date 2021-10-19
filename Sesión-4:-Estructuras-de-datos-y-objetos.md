@@ -10,6 +10,7 @@
   * [Definiendo constantes](#definiendo-constantes)  
   * [Ejercicio: Animaciones](#ejercicio-animaciones)  
     * [Estado de animación variable con el tiempo](#estado-de-animaci%C3%B3n-variable-con-el-tiempo)  
+    * [Estado de animación variable al moverse](#estado-de-animaci%C3%B3n-variable-al-moverse)  
 * [Sesión 4.3: Estructuras de datos con macros en ensamblador Z80](#sesi%C3%B3n-43-estructuras-de-datos-con-macros-en-ensamblador-z80)  
 
 
