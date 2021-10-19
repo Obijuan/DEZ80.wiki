@@ -457,17 +457,79 @@ entityDraw:
     ret
 ```
 
-### Estado de animación variable al moverse
-
-
-
 * **Resultado**:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-04/animacion-02.gif)
 
+### Estado de animación variable al moverse
+
+Uso la misma estructura. Defino la función `update_cnt` para actualizar el contador y cambiar de sprite cuando llega a 0:
+
+```asm
+;;=========================================
+;;  Update the hero counter. When it reachs  
+;;  0 the sprite is changed
+;;==========================================
+update_cnt:
+  ;;-- Check the current counter
+  ld a, Ent_cnt(ix)
+  cp #0    ;-- Is it 0?
+
+  jr z,counter_0
+
+  ;;-- Counter not zero
+  ;;-- Decrement the counter
+  dec Ent_cnt(ix)
+  ret
+
+  ;;-- Counter 0. Change the current sprite
+  counter_0:
+    ld a, Ent_sn(ix)
+    xor #1
+    ld Ent_sn(ix),a
+    ld a,#CNT_INI
+    ld Ent_cnt(ix),a
+  ret
+```
+
+Desde moveHeroRight se llama a update_cnt cada vez que se incrementa la variable. Lo mismo desde moveHeroLeft, que es similar (de hecho se podrían unificar...)
+
+```asm
+;;=============================================
+;; moveHeroRight: Move the hero to the right
+;;  (inside the line limits)
+;;
+;; DESTROYS:
+;;=============================================
+moveHeroRight:
+  ;;- Check if the hero_x has reached its maximum value
+  ;;-- We should check the possition 80 - hero.width
+  ld a, (hero_w)
+  ld b,a
+  ld a, #80
+  sub b          ;;-- A = 80 - hero_w
+  ld b,a         ;;-- B = 80 - hero_w
+
+  ld a, (hero_x) ;;-- A = hero_x
+  cp b                 ;; hero_x == 80-hero_w?
+  jr z,do_not_move_r      
+
+    ;;- No max reached: increase the hero_x by 1
+    inc a           ;;-- A = A + 1
+    ld (hero_x),a   ;;-- hero_x = A
+    call update_cnt
+
+  do_not_move_r:
+  ret
+```
+
+* **Resultado**:  
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-04/animacion-03.gif)
+
 # Sesión 4.3: Estructuras de datos con macros en ensamblador Z80
 
-* [Vídeo 16. Registro IX](https://www.youtube.com/watch?v=xRm-1DcToqI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=16)
+* [Vídeo 16. Estructuras de datos con macros en ensamblador Z80](https://www.youtube.com/watch?v=xRm-1DcToqI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=17)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/xRm-1DcToqI/0.jpg)](https://www.youtube.com/watch?v=xRm-1DcToqI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=17)
 
