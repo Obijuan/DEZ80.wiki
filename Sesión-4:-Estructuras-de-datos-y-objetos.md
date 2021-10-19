@@ -533,6 +533,8 @@ moveHeroRight:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/xRm-1DcToqI/0.jpg)](https://www.youtube.com/watch?v=xRm-1DcToqI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=17)
 
+Las macros ya las he usado en el ejercicio anterior (tras ver este vídeo)
+
 ## TODO
 
 
