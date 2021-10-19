@@ -1,0 +1,13 @@
+# Contenidos
+
+# Sesión V1-4.1: Motivación, esfuerzo y tiempo para crear Videojuegos en ensamblador (I)
+
+* [Vídeo 17. Motivación, esfuerzo y tiempo para crear Videojuegos en ensamblador (I)](https://www.youtube.com/watch?v=9eGztIZqIZY&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=17)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/9eGztIZqIZY/0.jpg)](https://www.youtube.com/watch?v=9eGztIZqIZY&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=17)
+
+# Sesión V1-4.2: Motivación, esfuerzo y tiempo para crear Videojuegos en ensamblador (I)
+
+* [Vídeo 17. Motivación, esfuerzo y tiempo para crear Videojuegos en ensamblador (I)](https://www.youtube.com/watch?v=cWPQ6YgMcTQ&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=18)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/cWPQ6YgMcTQ/0.jpg)](https://www.youtube.com/watch?v=cWPQ6YgMcTQ&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=18)
