@@ -338,6 +338,131 @@ entityDraw:
   * El estado de animación varia al moverlo (Ej. Animación de andar)
   * El estado de aniación varía con el tiempo: cada fotograma dura un tiempo (Esta es más fácil)
 
+### Estado de animación variable con el tiempo
+
+En la estructura he añadido los dos sprites, un indice de sprite (0,1) y un contador
+
+```asm
+.equ CNT_INI, 20
+
+.macro defineEntity name, x, y, w, h, spr, spr1
+  name'_data:
+  name'_x:        .db x    ;;-- position (in bytes [0-79])
+  name'_y:        .db y    ;;-- y posicion (in pixels [0-199])
+  name'_w:        .db w    ;;-- Width in bytes
+  name'_h:        .db h    ;;-- Height in bytes
+  name'_sprite:   .dw spr  ;;-- (+4) Pointer to the sprite
+  name'_sprite_1: .dw spr1 ;;-- Secon sprite
+  name'__sn:      .db 0    ;;-- Sprite number to draw (0,1)
+  name'_cnt:      .db CNT_INI    ;;-- Animation counter
+  name'_jump:    .db #-1  ;;-- Are we jumping? 
+.endm
+
+.equ Ent_x, 0
+.equ Ent_y, 1
+.equ Ent_w, 2
+.equ Ent_h, 3
+.equ Ent_spr_l, 4
+.equ Ent_spr_h, 5
+.equ Ent_spr_l1, 6
+.equ Ent_spr_h1, 7
+.equ Ent_sn, 8
+.equ Ent_cnt,  9
+.equ Ent_jmp, 10
+```
+
+Esta es la nueva rutina de redibujado. Se decrementa el contador y cuando llega a 0 se cambia el puntero de sprite
+
+```asm
+;;==============================
+;; Draw an entity
+;; INPUTS:
+;;   A : IF a==0, the entity is erased
+;;   IX: Pointer to the entity
+;;==============================
+entityDraw:
+
+  push AF
+
+  ;;-- Convert the entity's x and y coordinates into Video memory address
+  ld  a ,Ent_x(IX)  
+  ld  c ,a          ;;-- C = entity.x
+  ld  a ,Ent_y(IX)
+  ld  b ,a          ;;-- B = entity.y
+  ld  de, #0xC000  ;;-- Initial video address
+  call cpct_getScreenPtr_asm
+
+  ;; HL contains the video address
+  ;; move it to the DE register
+  ex  de, hl
+
+  ld  b, Ent_h(IX)   ;;-- B = entity.h
+  ld  c, Ent_w(IX)   ;;-- B = entity.w
+
+  pop af
+  cp #0   ; A==0? 
+  jr z, erase_entity
+
+  ;;-- Check the current counter
+  ld a, Ent_cnt(ix)
+  cp #0    ;-- Is it 0?
+
+  jr z,counter_0
+
+  ;;-- Counter not zero. Just print
+  ;;-- the current sprite
+
+  ;;-- Decrement the counter
+  dec Ent_cnt(ix)
+
+  jr draw_current
+
+  ;;-- Counter 0. Change the current sprite
+  counter_0:
+  ld a, Ent_sn(ix)
+  xor #1
+  ld Ent_sn(ix),a
+  ld a,#CNT_INI
+  ld Ent_cnt(ix),a
+    
+
+  draw_current:
+  ;;-- Draw the entity. Depending on the value of
+  ;;-- the sn, sprite 0 or sprinte 1 is drawn
+  ld a, Ent_sn(ix)      ;;-- Read the spite number to draw
+
+  cp #0   ;;-- Is it sprite 0?
+  jr z,draw_sprite_0
+
+  ;-- It is sprite 1. Draw it!
+  ld l, Ent_spr_l1(IX)   ;;|
+  ld h, Ent_spr_h1(IX)   ;;| HL = entity.spritePtr
+  jr draw_sprite
+
+  ;-- It is sprite 0. Draw it
+  draw_sprite_0:
+    ld l, Ent_spr_l(IX)   ;;|
+    ld h, Ent_spr_h(IX)   ;;| HL = entity.spritePtr
+    jr draw_sprite
+
+   draw_sprite:
+    ld Ent_sn(ix), a    ;; Store the next sprite number
+    call  cpct_drawSprite_asm
+    ret
+
+  erase_entity:
+    call  cpct_drawSolidBox_asm
+    ret
+```
+
+### Estado de animación variable al moverse
+
+
+
+* **Resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-04/animacion-02.gif)
+
 # Sesión 4.3: Estructuras de datos con macros en ensamblador Z80
 
 * [Vídeo 16. Registro IX](https://www.youtube.com/watch?v=xRm-1DcToqI&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=16)
