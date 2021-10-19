@@ -17,6 +17,8 @@
 
 ## TODO
 
+* Arkos Tracker: https://www.cpcwiki.eu/index.php/Arkos_Tracker
+
 Explicamos cómo reproducir música en ensamblador Z80 en Amstrad CPC, utilizando CPCtelera y las funciones de reproducción de Arkos Tracker:
    - El chip AY-8912, funcionamiento básico y su relación con el Z80
    - Envío frecuente y sincronizado de información al chip AY-8912
