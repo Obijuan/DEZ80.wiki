@@ -30,12 +30,12 @@ Para generar las canciones utilizamos el programa [Arkos Tracker 2](http://www.j
 He hecho esta mini-melodía (parte inicial del himno de la alegría) de sólo 1 canal. Lo he exportado al fichero [Alegria.wav](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-4/Alegria.wav)
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-4/arkos-01.png)
+ 
+## Conversion de musica
+
 
 
 ## TODO
-
-* Arkos Tracker: https://www.cpcwiki.eu/index.php/Arkos_Tracker
-
 
 
 Explicamos cómo reproducir música en ensamblador Z80 en Amstrad CPC, utilizando CPCtelera y las funciones de reproducción de Arkos Tracker:
