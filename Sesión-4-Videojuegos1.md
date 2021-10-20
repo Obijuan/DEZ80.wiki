@@ -22,7 +22,8 @@ La música en el amstrad se hace mediante el chip [AY-8912](https://www.cpcwiki.
 
 Será necesario llamar a la función de reproducción de sonido desde el bucle principal, que se ejecuta a 50Hz. Esto depende de cómo se haya generado la música. Otras requiren de 25Hz. En ese caso habrá que modificar el bucle principal para llamar a la función a estos 25Hz
 
-## El programa arkos Tracker 2
+## El programa Arkos Tracker 2
+
 
 
 ## TODO
