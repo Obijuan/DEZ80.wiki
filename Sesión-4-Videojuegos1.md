@@ -34,6 +34,9 @@ He hecho esta mini-melodía (parte inicial del himno de la alegría) de sólo 1 
  
 ## Conversion de musica
 
+Igual que hemos hecho con los sprites, usamos una **macro de conversión** de música del formato Arkos (.aks) a C y ensamblador para incluir en nuestros programas. Es la que se encuentra en `cfg/music_conversion.mk`
+
+
 
 
 ## TODO
