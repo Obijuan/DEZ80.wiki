@@ -21,6 +21,10 @@
 
 https://www.cpcwiki.eu/index.php/Datasheet_AY-8913
 
+http://www.museo8bits.es/wiki/index.php/General_Instrument_AY-3-8910
+
+https://github.com/lvd2/ay-3-8910_reverse_engineered
+
 Explicamos cómo reproducir música en ensamblador Z80 en Amstrad CPC, utilizando CPCtelera y las funciones de reproducción de Arkos Tracker:
    - El chip AY-8912, funcionamiento básico y su relación con el Z80
    - Envío frecuente y sincronizado de información al chip AY-8912
