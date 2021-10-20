@@ -46,9 +46,11 @@ $(eval $(call AKS2C,assets/alegria.aks,song_alegria,src/music/,0x0040))
 ```
 El último parámetro es la dirección donde queremos que se almacene la canción. Se utilizan posiciones de memoria absolutas por un tema de optimizaciones.  Lo ponemos en la dirección más baja posible (y que sea segura): la dirección `0x0040`
 
-Al probarlo con la canción mía, da un error:
+Al probarlo con la canción mía, da un error de conversión:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-4/music-01.png)
+
+Tengo que averiguar por qué...
 
 ## TODO
 
