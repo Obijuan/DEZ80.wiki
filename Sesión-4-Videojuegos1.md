@@ -36,7 +36,14 @@ He hecho esta mini-melodía (parte inicial del himno de la alegría) de sólo 1 
 
 Igual que hemos hecho con los sprites, usamos una **macro de conversión** de música del formato Arkos (.aks) a C y ensamblador para incluir en nuestros programas. Es la que se encuentra en `cfg/music_conversion.mk`
 
-
+```asm
+## Convert music/song.aks to src/music/song.s and src/music/song.h
+##		This file contains a music created with Arkos Tracker. This macro 
+## will convert the music into a data array called g_mysong that will be
+## placed at the 0x42A0 memory address in an absolue way.
+##
+$(eval $(call AKS2C,assets/alegria.aks,song_alegria,src/music/,0x0040))
+```
 
 
 ## TODO
