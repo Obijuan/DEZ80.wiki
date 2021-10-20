@@ -34,10 +34,6 @@ Será necesario llamar a la función de reproducción de sonido desde el bucle p
 
 
 Explicamos cómo reproducir música en ensamblador Z80 en Amstrad CPC, utilizando CPCtelera y las funciones de reproducción de Arkos Tracker:
-   - El chip AY-8912, funcionamiento básico y su relación con el Z80
-   - Envío frecuente y sincronizado de información al chip AY-8912
-   - Uso de la señal VSYNC para enviar información de forma sincronizada al chip AY
-   - Otros métodos de sincronismo: uso de las interrupciones
    - Uso de las funciones cpct_akp_musicInit_asm y cpct_akp_musicPlay_asm
    - Uso de las herramientas automatizadas de conversión (music_conversion.mk) para convertir músicas al compilar
    - Ubicando la música en una posición concreta de la memoria 
