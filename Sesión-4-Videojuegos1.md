@@ -15,15 +15,20 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/cWPQ6YgMcTQ/0.jpg)](https://www.youtube.com/watch?v=cWPQ6YgMcTQ&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=18)
 
+## Sintetizador de onda cuadrada: AY-8912
+
+La música en el amstrad se hace mediante el chip [AY-8912](https://www.cpcwiki.eu/index.php/AY): es un **sintetizador de onda cuadrada**. La hoja de datos está disponible aquí: https://www.cpcwiki.eu/index.php/Datasheet_AY-8913
+
+Será necesario llamar a la función de reproducción de sonido desde el bucle principal, que se ejecuta a 50Hz. Esto depende de cómo se haya generado la música. Otras requiren de 25Hz. En ese caso habrá que modificar el bucle principal para llamar a la función a estos 25Hz
+
+## El programa arkos Tracker 2
+
+
 ## TODO
 
 * Arkos Tracker: https://www.cpcwiki.eu/index.php/Arkos_Tracker
 
-https://www.cpcwiki.eu/index.php/Datasheet_AY-8913
 
-http://www.museo8bits.es/wiki/index.php/General_Instrument_AY-3-8910
-
-https://github.com/lvd2/ay-3-8910_reverse_engineered
 
 Explicamos cómo reproducir música en ensamblador Z80 en Amstrad CPC, utilizando CPCtelera y las funciones de reproducción de Arkos Tracker:
    - El chip AY-8912, funcionamiento básico y su relación con el Z80
