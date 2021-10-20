@@ -44,6 +44,9 @@ Igual que hemos hecho con los sprites, usamos una **macro de conversión** de m�
 ##
 $(eval $(call AKS2C,assets/alegria.aks,song_alegria,src/music/,0x0040))
 ```
+El último parámetro es la dirección donde queremos que se almacene la canción. Se utilizan posiciones de memoria absolutas por un tema de optimizaciones.  Lo ponemos en la dirección más baja posible (y que sea segura): la dirección `0x0040`
+
+
 
 
 ## TODO
