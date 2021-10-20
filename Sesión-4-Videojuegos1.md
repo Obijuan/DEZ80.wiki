@@ -25,6 +25,11 @@ Será necesario llamar a la función de reproducción de sonido desde el bucle p
 
 ## El programa Arkos Tracker 2
 
+Para generar las canciones utilizamos el programa [Arkos Tracker 2](http://www.julien-nevo.com/arkostracker/), que está disponible para Linux
+
+He hecho esta mini-melodía (parte inicial del himno de la alegría) de sólo 1 canal. Lo he exportado al fichero [Alegria.wav](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-4/Alegria.wav)
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-4/arkos-01.png)
 
 
 ## TODO
