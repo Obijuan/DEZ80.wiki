@@ -263,6 +263,12 @@ Esto es porque esa música se ha creado a **25Hz**, por lo que hay que llamar de
 play_music: .db 0
 ```
 
+# Sesión V1-4.3: Música por interrupciones en ensamblador Z80 con CPCtelera
+
+* [Vídeo 19. Música por interrupciones en ensamblador Z80 con CPCtelera](https://www.youtube.com/watch?v=4mWjSQvfgzs&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=19)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/4mWjSQvfgzs/0.jpg)](https://www.youtube.com/watch?v=4mWjSQvfgzs&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=19)
+
 
 ## TODO
 
