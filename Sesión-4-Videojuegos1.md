@@ -317,6 +317,8 @@ Al ejecutarlo va todo más lento, y también podrían aparecer parpadeos en el s
 
 ### Control por interrupciones
 
+* https://lronaldo.github.io/cpctelera/files/firmware/cpct_setInterruptHandler-s.html
+* https://lronaldo.github.io/cpctelera/files/video/cpct_setPALColour-asm.html
 
 
 ## TODO
