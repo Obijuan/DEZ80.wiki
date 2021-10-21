@@ -396,28 +396,14 @@ Esto es lo que vemos:
 
 Cada una de las **franjas de color** representa una de las 6 interrupciones
 
-### Control por interrupciones
+### Tocando música
 
-
-
-* 
-* 
 
 
 ## TODO
 
 Continuamos insertando música en nuestro juego mediante el uso de una Interrupt Service Routine (ISR, Rutina de Gestión de Interrupciones):
-   - Introducción al funcionamiento de un gestor de interrupciones (ISR)
-   - Visualizando las interrupciones cambiando el color del borde de pantalla
-   - Analizando posibles problemas de programación al crear una ISR
-      - Errores al establecer colores de hardware
-      - Prestando atención a la documentación para resolver y evitar cometer errores
-      - Problema de modificación de registros en funciones
-      - Cuidado con los problemas de documentación no actualizada
-      - Depurando para comprobar documentación y potenciales problemas
-      - El problema de programar cosas rápido y cometer errores
-   - Contando interrupciones y usándolas para llamar a la música de forma síncrona
-   - Entendiendo qué es el conjunto alternativo de registros
+  
    - Problemas potenciales de llamar a funciones en una interrupción
       - Modificaciones en el conjunto alternativo de registros
       - Accediendo al contenido del conjunto alternativo de registros por intercambio
