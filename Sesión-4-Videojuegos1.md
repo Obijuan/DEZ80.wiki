@@ -56,7 +56,82 @@ Voy a probar con la música que usa en el vídeo: [princess7.aks](https://github
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-4/music-02.png)
 
-Se han generado correctamente los fichero `src/music/princess7.h` y `src/music/princess7.s` con la información de la canción. Ahora voy a abrir el fichero `princess7.aks` con el Arkos 2 y a grabarlo con otro nombre, a ver si el formato es el mismo
+Se han generado correctamente los fichero `src/music/princess7.h` y `src/music/princess7.s` con la información de la canción. 
+
+Ahora voy a abrir el fichero `princess7.aks` con el Arkos 2 y a grabarlo con otro nombre, a ver si el formato es el mismo. Comprueba que son diferentes:
+
+```
+obijuan@Hoth:~/Develop/DEZ80/RA2017/practica/assets$ ls -l princess*.aks
+-rw-r--r-- 1 obijuan obijuan  6328 oct 21 15:43 princess7_2.aks
+-rw-rw-r-- 1 obijuan obijuan 51272 oct 20 21:53 princess7.aks
+obijuan@Hoth:~/Develop/DEZ80/RA2017/practica/assets$
+```
+
+El que he generado nuevo, con el Arkos2 parece que está comprimido. Al compilar sale este error:
+
+```
+[practica] Converting music in assets/princess7_2.aks into data arrays...
+cpct_aks2c -m "0x0040" -od src/music/ -id song_princess7 assets/princess7_2.aks
+
+Converting 'assets/princess7_2.aks' to binary...
+
+#########################
+## UNRECOVERABLE ERROR ##
+#########################
+##> There was an error exporting song 'assets/princess7_2.aks'. Please check that 'assets/princess7_2.aks' is a valid AKS song file and run this script again.
+```
+
+El archivo original está en xml. Esta es la parte inicial:
+
+```xml
+<?xml version="1.0"?>
+<Song xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Version>Arkos Tracker 1.0</Version>
+  <FileName>G:\arkosTracker-1.0\princess7.aks</FileName>
+  <Name>CodePrincess</Name>
+  <Author>Joe McAlby</Author>
+  <Comments>Qué sueño!</Comments>
+  <DOSName />
+  <Length>4</Length>
+  <LoopStart>0</LoopStart>
+  <LoopEnd>3</LoopEnd>
+  <Frequency>freq25hz</Frequency>
+  <MasterFrequency>1000000</MasterFrequency>
+  <SamplesChannel>1</SamplesChannel>
+  <BeginningSpeed>3</BeginningSpeed>
+  <Highlight>8</Highlight>
+...
+```
+
+Al descomprimirlo se obtiene el archivo xml, pero el formato lo han cambiado (han añadido esquemas) y el script de conversión de cpctelera no lo reconoce:
+
+Esta es la nueva cabecera del xml (princess7_2.aks)
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<aks:song xmlns:aks="http://www.julien-nevo.com/ArkosTrackerSong" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://www.julien-nevo.com/ArkosTrackerSong.xsd">
+  <aks:formatVersion>1.0</aks:formatVersion>
+  <aks:title>CodePrincess</aks:title>
+  <aks:author>Joe McAlby</aks:author>
+  <aks:composer>Joe McAlby</aks:composer>
+  <aks:comment>Qu&#233; sue&#241;o!</aks:comment>
+  <aks:creationDate>2021-10-21</aks:creationDate>
+  <aks:modificationDate>2021-10-21</aks:modificationDate>
+  <aks:fmInstruments>
+    <aks:fmInstrument version="1.0">
+      <aks:number>1</aks:number>
+      <aks:title>Pluck bass</aks:title>
+      <aks:speed>0</aks:speed>
+      <aks:isLooping>false</aks:isLooping>
+      <aks:loopStartIndex>0</aks:loopStartIndex>
+      <aks:endIndex>14</aks:endIndex>
+      <aks:isRetrig>false</aks:isRetrig>
+      <aks:colorArgb>4292927712</aks:colorArgb>
+      <aks:fmInstrumentCell>
+...
+```
 
 ## TODO
 
