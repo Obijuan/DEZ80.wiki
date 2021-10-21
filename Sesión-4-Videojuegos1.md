@@ -269,7 +269,72 @@ play_music: .db 0
 
 [![Click to see the youtube video](http://img.youtube.com/vi/4mWjSQvfgzs/0.jpg)](https://www.youtube.com/watch?v=4mWjSQvfgzs&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=19)
 
+Este sistema de reproducir música está funcionando porque el bucle principal que tenemos es pequeño, y podemos garantizar que se ejecuta a 50Hz. Pero si tenemos un bucle principal que haga más operaciones, ocurrirá que al llamar a VSYNC el raster ya habrá pasado y se quedará esperando al siguietne. Resultado: las cosas irán lentas, y el bucle principal YA NO irá a 50Hz. La música NO sonará bien
+
+Esto lo podemos comprobar hacendo copy&paste de algunas operaciones, simulando que en el bucle se hacen más cosas:
+
+```asm
+    [...]
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+    call ball_draw      ;;-- Draw the ball
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+    call ball_draw      ;;-- Draw the ball
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+    call ball_draw      ;;-- Draw the ball
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+    call ball_draw      ;;-- Draw the ball
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+    call ball_draw      ;;-- Draw the ball
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+    call ball_draw      ;;-- Draw the ball
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+    call ball_draw      ;;-- Draw the ball
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+    call ball_draw      ;;-- Draw the ball
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+    call ball_draw      ;;-- Draw the ball
+    call hero_draw      ;;-- Draw the hero
+    call obstacle_draw  ;;-- Draw the bullet
+    call ball_draw      ;;-- Draw the ball
+    [...]
+```
+
+Al ejecutarlo va todo más lento, y también podrían aparecer parpadeos en el sprite. Para solucionar esto usamos las **interrupciones**
+
+### Control por interrupciones
+
+
 
 ## TODO
 
+Continuamos insertando música en nuestro juego mediante el uso de una Interrupt Service Routine (ISR, Rutina de Gestión de Interrupciones):
+   - Potencial problema: bucle principal del juego no va a 50Hz
+   - Observando el problema de un bucle principal más lento
+   - Introducción al funcionamiento de un gestor de interrupciones (ISR)
+   - Visualizando las interrupciones cambiando el color del borde de pantalla
+   - Analizando posibles problemas de programación al crear una ISR
+      - Errores al establecer colores de hardware
+      - Prestando atención a la documentación para resolver y evitar cometer errores
+      - Problema de modificación de registros en funciones
+      - Cuidado con los problemas de documentación no actualizada
+      - Depurando para comprobar documentación y potenciales problemas
+      - El problema de programar cosas rápido y cometer errores
+   - Contando interrupciones y usándolas para llamar a la música de forma síncrona
+   - Entendiendo qué es el conjunto alternativo de registros
+   - Problemas potenciales de llamar a funciones en una interrupción
+      - Modificaciones en el conjunto alternativo de registros
+      - Accediendo al contenido del conjunto alternativo de registros por intercambio
+      - Cuidado con la memoria RAM y la ROM al poner breakpoints
+      - Salvando correctamente el conjunto alternativo de registros
+   - Analizando el problema de la modificación de registros en interrupciones
+   - Otros posibles usos de las rutinas de interrupción (ISR)
 
