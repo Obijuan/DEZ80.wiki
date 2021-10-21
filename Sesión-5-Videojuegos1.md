@@ -12,11 +12,6 @@
 ## TODO
 
 En este vídeo hacemos una revisión de las dudas frecuentes y damos una serie de consejos útiles respecto a la gestión del proyecto de creación de un videojuego:
-   - Subestimación de costes de aprendizaje y a qué se debe
-   - Costes de desarrollo: las cosas no funcionan a la primera
-   - El problema de no tener perfectamente definidas las ideas
-   - Uso dinámico de la memoria: qué es y consideraciones importantes
-   - Gestión manual del uso dinámico de la memoria
    - Ejemplos de reutilización de memoria
    - Confusiones respecto al espacio ocupado por el binario
    - Problemas de actualización del DSK por bloqueos de escritura en Windows
