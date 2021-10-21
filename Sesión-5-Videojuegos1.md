@@ -12,8 +12,6 @@
 ## TODO
 
 En este vídeo hacemos una revisión de las dudas frecuentes y damos una serie de consejos útiles respecto a la gestión del proyecto de creación de un videojuego:
-   - Uso de Macros en ficheros de inclusión
-   - Macros = sustitución de código
    - Problema de utilizar conceptos de lenguajes de alto nivel en ensamblador
    - Simulaciones físicas con precisión subpixel
    - Uso de físicas en coma fija respecto a flotantes
