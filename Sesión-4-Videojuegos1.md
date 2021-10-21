@@ -196,6 +196,11 @@ $ ls -lh obj/practica.bin
 
 ## Reproduciendo la música
 
+Para **reproducir la música** tenemos usamos las siguientes **funciones de cpctelera**
+
+* [cpct_akp_musicInit](https://lronaldo.github.io/cpctelera/files/audio/arkostracker-s.html#cpct_akp_musicInit)  
+* [cpct_akp_musicPlay](#cpct_akp_musicPlay) 
+
 ## TODO
 
 Voy a probar primero con la música que usa en el vídeo...
