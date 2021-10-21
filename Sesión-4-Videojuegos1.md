@@ -315,9 +315,36 @@ Esto lo podemos comprobar hacendo copy&paste de algunas operaciones, simulando q
 
 Al ejecutarlo va todo más lento, y también podrían aparecer parpadeos en el sprite. Para solucionar esto usamos las **interrupciones**
 
+### Rutina de atención a la interrupción inicial
+
+Empezamos por una rutina de atención a las interrupciones **nula**, que no hace nada. Declaramos la etiqueta `isr` como **global** para poder poner **puntos de ruptura**:
+
+```asm
+isr:: 
+  ret
+```
+
+Para establecer esta función como rutina de atención a las interrupciones llamamos a la función [cpct_setInterruptHandler.html](https://lronaldo.github.io/cpctelera/files/firmware/cpct_setInterruptHandler-s.html)
+
+```asm
+[...]
+;;-- Set ISR
+  ld hl, #isr
+  call cpct_setInterruptHandler_asm
+[...]
+```
+
+Si ejecutamos ahora, veremos el juego (sin sonido todavía). Se está llamando a la rutina de atención a la interrupción, pero no lo vemos. Para comprobarlo vamos a poner un **punto de ruptura**
+
+
+### Cambiando el color del borde
+
+
 ### Control por interrupciones
 
-* https://lronaldo.github.io/cpctelera/files/firmware/cpct_setInterruptHandler-s.html
+
+
+* 
 * https://lronaldo.github.io/cpctelera/files/video/cpct_setPALColour-asm.html
 
 
