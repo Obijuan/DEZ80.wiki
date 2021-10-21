@@ -8,8 +8,8 @@
   * [Tamaño del binario y dirección de comienzo](#tama%C3%B1o-del-binario-y-direcci%C3%B3n-de-comienzo)  
   * [Reproduciendo la música](#reproduciendo-la-m%C3%BAsica)  
 * [Sesión V1-4.3: Música por interrupciones en ensamblador Z80 con CPCtelera](#sesi%C3%B3n-v1-43-m%C3%BAsica-por-interrupciones-en-ensamblador-z80-con-cpctelera)
-  * [Control por interrupciones](#control-por-interrupciones)  
   * [Problema: Bucle principal grande](#problema-bucle-principal-grande)
+  * [Control por interrupciones](#control-por-interrupciones)  
  
 # Sesión V1-4.1: Motivación, esfuerzo y tiempo para crear Videojuegos en ensamblador (I)
 
@@ -322,8 +322,6 @@ Al ejecutarlo va todo más lento, y también podrían aparecer parpadeos en el s
 ## TODO
 
 Continuamos insertando música en nuestro juego mediante el uso de una Interrupt Service Routine (ISR, Rutina de Gestión de Interrupciones):
-   - Potencial problema: bucle principal del juego no va a 50Hz
-   - Observando el problema de un bucle principal más lento
    - Introducción al funcionamiento de un gestor de interrupciones (ISR)
    - Visualizando las interrupciones cambiando el color del borde de pantalla
    - Analizando posibles problemas de programación al crear una ISR
