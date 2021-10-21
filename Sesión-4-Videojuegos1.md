@@ -52,7 +52,9 @@ Al probarlo con la canción mía, da un error de conversión:
 
 Tengo que averiguar por qué... 
 
-Voy a probar con la música que usa en el vídeo: [princess7.aks](https://github.com/lronaldo/kungfuguns/raw/master/assets/princess7.aks)
+Voy a probar con la música que usa en el vídeo: [princess7.aks](https://github.com/lronaldo/kungfuguns/raw/master/assets/princess7.aks). OK! la compilación es correcta:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-4/music-02.png)
 
 ## TODO
 
