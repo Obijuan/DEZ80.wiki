@@ -12,7 +12,6 @@
 ## TODO
 
 En este vídeo hacemos una revisión de las dudas frecuentes y damos una serie de consejos útiles respecto a la gestión del proyecto de creación de un videojuego:
-   - Necesidad de conocer matemáticas para programar mejor
    - Importancia de invertir tiempo en analizar los problemas
    - Errores de compilación/linkado en SDCC que desaparecen al recompilar
    - Los ficheros de inclusión no deben generar código
