@@ -9,6 +9,7 @@
   * [Reproduciendo la música](#reproduciendo-la-m%C3%BAsica)  
 * [Sesión V1-4.3: Música por interrupciones en ensamblador Z80 con CPCtelera](#sesi%C3%B3n-v1-43-m%C3%BAsica-por-interrupciones-en-ensamblador-z80-con-cpctelera)
   * [Control por interrupciones](#control-por-interrupciones)  
+  * [Problema: Bucle principal grande](#problema-bucle-principal-grande)
  
 # Sesión V1-4.1: Motivación, esfuerzo y tiempo para crear Videojuegos en ensamblador (I)
 
