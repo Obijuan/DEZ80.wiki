@@ -52,6 +52,8 @@ Al probarlo con la canción mía, da un error de conversión:
 
 Tengo que averiguar por qué... 
 
+Voy a probar con la música que usa en el vídeo: [princess7.aks](https://github.com/lronaldo/kungfuguns/raw/master/assets/princess7.aks)
+
 ## TODO
 
 Voy a probar primero con la música que usa en el vídeo...
