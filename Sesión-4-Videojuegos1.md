@@ -56,6 +56,8 @@ Voy a probar con la música que usa en el vídeo: [princess7.aks](https://github
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-4/music-02.png)
 
+Se han generado correctamente los fichero `src/music/princess7.h` y `src/music/princess7.s` con la información de la canción. Ahora voy a abrir el fichero `princess7.aks` con el Arkos 2 y a grabarlo con otro nombre, a ver si el formato es el mismo
+
 ## TODO
 
 Voy a probar primero con la música que usa en el vídeo...
