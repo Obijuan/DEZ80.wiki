@@ -137,6 +137,44 @@ He encontrado más información. En este fork de cpctelera han añadido macros p
 
 De momento, para las pruebas voy a usar la música generada con Arkos 1...
 
+## Reproduciendo la música
+
+El fichero binario que se genera `obj/practica.bin` ocupa 19K!!!
+
+```
+$ ls -lh obj/practica.bin
+-rw-rw-r-- 1 obijuan obijuan 19K oct 21 16:12 obj/practica.bin
+```
+
+Pero la canción no ocupa tanto, ni el juego tampoco. La información de la canción la vemos en el fichero `src/music/princess7.h`:
+
+```c
+/// Song 'song_princess7' metadata macros
+#define song_princess7_address  0x0040
+#define song_princess7_size     1854
+#define song_princess7_end      0x77E
+
+/// Song 'song_princess7' array declaration
+extern void song_princess7[song_princess7_size];
+```
+
+Ocupa **1854 bytes**
+
+El tamaño tan grande del fichero `practica.bin` es debido a que es una **imagen exacta** de lo que hay en memoria. Al principio están los datos de la canción. Y luego, desde la dirección 0x77E hasta que empieza el programa en la 0x4000, se meten todos 0's en el binario
+
+Como la canción termina en la dirección 0x77E, podemos hacer que nuestro programa comience en la 0x77F (justo a continuación). Esto lo hacemos editando el fichero `cfg/build_config.cfg`
+
+```
+[...]
+# Name of the project (without spaces, as it will be used as filename)
+#   and Z80 memory location where code will start in the generated binary
+PROJNAME   := practica
+Z80CODELOC := 0x4000
+[...]
+```
+
+En `Z80CODELOC` ponemos la dirección `0x077F`
+
 ## TODO
 
 Voy a probar primero con la música que usa en el vídeo...
