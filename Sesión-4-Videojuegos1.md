@@ -7,8 +7,8 @@
   * [Conversion de musica](#conversion-de-musica)  
   * [Tamaño del binario y dirección de comienzo](#tama%C3%B1o-del-binario-y-direcci%C3%B3n-de-comienzo)  
   * [Reproduciendo la música](#reproduciendo-la-m%C3%BAsica)  
-* [Sesión V1-4.3]()
-  * [Control por interrupciones](#control-por-interrupciones)
+* [Sesión V1-4.3](#sesi%C3%B3n-v1-43-m%C3%BAsica-por-interrupciones-en-ensamblador-z80-con-cpctelera)
+  * [Control por interrupciones](#control-por-interrupciones)  
  
 # Sesión V1-4.1: Motivación, esfuerzo y tiempo para crear Videojuegos en ensamblador (I)
 
@@ -270,6 +270,8 @@ play_music: .db 0
 * [Vídeo 19. Música por interrupciones en ensamblador Z80 con CPCtelera](https://www.youtube.com/watch?v=4mWjSQvfgzs&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=19)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/4mWjSQvfgzs/0.jpg)](https://www.youtube.com/watch?v=4mWjSQvfgzs&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=19)
+
+## Problema: Bucle principal grande
 
 Este sistema de reproducir música está funcionando porque el bucle principal que tenemos es pequeño, y podemos garantizar que se ejecuta a 50Hz. Pero si tenemos un bucle principal que haga más operaciones, ocurrirá que al llamar a VSYNC el raster ya habrá pasado y se quedará esperando al siguietne. Resultado: las cosas irán lentas, y el bucle principal YA NO irá a 50Hz. La música NO sonará bien
 
