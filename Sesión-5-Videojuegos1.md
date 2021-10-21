@@ -12,9 +12,6 @@
 ## TODO
 
 En este vídeo hacemos una revisión de las dudas frecuentes y damos una serie de consejos útiles respecto a la gestión del proyecto de creación de un videojuego:
-   - Problemas de actualización del DSK por bloqueos de escritura en Windows
-   - Problemas de incorrecta recompilación tras modificación de makefiles
-   - Problemas derivados del efecto del raster de pantalla
    - Necesidad de conocer matemáticas para programar mejor
    - Importancia de invertir tiempo en analizar los problemas
    - Errores de compilación/linkado en SDCC que desaparecen al recompilar
