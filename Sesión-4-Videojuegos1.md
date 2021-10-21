@@ -5,6 +5,7 @@
   * [Sintetizador de onda cuadrada AY-8912](#sintetizador-de-onda-cuadrada-ay-8912)  
   * [El programa Arkos tracker 2](#el-programa-arkos-tracker-2)  
   * [Conversion de musica](#conversion-de-musica)  
+  * [Tamaño del binario y dirección de comienzo](#tama%C3%B1o-del-binario-y-direcci%C3%B3n-de-comienzo)  
 
 # Sesión V1-4.1: Motivación, esfuerzo y tiempo para crear Videojuegos en ensamblador (I)
 
