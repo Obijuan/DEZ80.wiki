@@ -50,9 +50,11 @@ Al probarlo con la canción mía, da un error de conversión:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-4/music-01.png)
 
-Tengo que averiguar por qué...
+Tengo que averiguar por qué... 
 
 ## TODO
+
+Voy a probar primero con la música que usa en el vídeo...
 
 
 Explicamos cómo reproducir música en ensamblador Z80 en Amstrad CPC, utilizando CPCtelera y las funciones de reproducción de Arkos Tracker:
