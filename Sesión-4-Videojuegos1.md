@@ -201,6 +201,45 @@ Para **reproducir la música** tenemos usamos las siguientes **funciones de cpct
 * [cpct_akp_musicInit](https://lronaldo.github.io/cpctelera/files/audio/arkostracker-s.html#cpct_akp_musicInit)  
 * [cpct_akp_musicPlay](#cpct_akp_musicPlay) 
 
+Lo ponemos en el `main.s`.  Primero **inicializamos** la música:
+
+```asm
+[...]
+;;-- Change the color palette
+  ld hl, #_sprite_palette
+  ld de, #16
+  call cpct_setPalette_asm
+
+  ;;-- Initialize 
+  ld DE, #_song_princess7
+  call cpct_akp_musicInit_asm
+
+  ;;-- Draw the map
+  ;;-- Configure the tileset
+  ld hl,#_g_tileset
+  call cpct_etm_setTileset2x4_asm
+[...]
+```
+
+Y ahora en el **bucle principal** añadimos la llamada para el **refresco de la música**:
+
+```asm
+ [...]
+ ;;-- Wait for the raster to finish
+ call cpct_waitVSYNC_asm
+
+ ;;-- Update the music!
+ call cpct_akp_musicPlay_asm
+    
+ jr main_loop
+```
+
+El ponerlo en el bucle principal nos garantiza que se llama a la función de música a la **frecuencia de 50Hz** (justo después de que el raster haya terminado de dibujar)
+
+si lo probamos veremos que funciona... se escucha la música... pero va ¡MUY RÁPIDO!
+
+
+
 ## TODO
 
 Voy a probar primero con la música que usa en el vídeo...
