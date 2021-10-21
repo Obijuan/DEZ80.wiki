@@ -12,7 +12,6 @@
 ## TODO
 
 En este vídeo hacemos una revisión de las dudas frecuentes y damos una serie de consejos útiles respecto a la gestión del proyecto de creación de un videojuego:
-   - Los ficheros de inclusión no deben generar código
    - Uso de Macros en ficheros de inclusión
    - Macros = sustitución de código
    - Problema de utilizar conceptos de lenguajes de alto nivel en ensamblador
