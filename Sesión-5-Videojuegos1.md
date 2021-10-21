@@ -2,9 +2,7 @@
 
 TODO
 
-# Sesión V1-4.1: Motivación, esfuerzo y tiempo para crear Videojuegos en ensamblador (I)
-
-# Sesión V1-4.1: Revisión de dudas y Consejos en ensamblador Z80
+# Sesión V1-5.1: Revisión de dudas y Consejos en ensamblador Z80
 
 * [Vídeo 20. Revisión de dudas y Consejos en ensamblador Z80
 ](https://www.youtube.com/watch?v=ZbI487ocSF8&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=20)
