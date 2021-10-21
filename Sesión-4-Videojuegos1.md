@@ -398,6 +398,42 @@ Cada una de las **franjas de color** representa una de las 6 interrupciones
 
 ### Tocando música
 
+Para **reproducir la música** hay que llamar a la funcion `cpct_akp_musicPlay_asm` desde la **rutina de atención a la interrupción**. Pero ahora hay que tener en cuenta que se ejecuta **6 veces** por fotograma. Como la frecuencia de refresco de la música debe ser de **25Hz**, llamaremos a esta función **1 vez de cada 12**. Para ello usamos la variable contador `play_music` inicializada a 12 y la vamos descontando. Al llegar a 0 llamamos a la reproducción de música
+
+```asm
+play_music: .db #12
+
+isr:
+  ex af, af'
+  exx
+  push af
+  push iy
+  push bc
+  push de
+  push hl
+    ;;-- Toggle the play_music variable
+    ld a,(play_music)
+    dec a
+    ld (play_music), a
+    jr nz, volver
+    
+    ;;-- Update the music!
+    ;;-- It is refresh at the rate speed of 25Hz
+    call cpct_akp_musicPlay_asm
+    ld a, #12
+    ld (play_music), a
+  volver:
+    pop hl
+    pop de
+    pop bc
+    pop iy
+    pop af
+    exx
+    ex af, af'
+  ret
+```
+
+Al configurar la isr con la función `cpct_setInterruptHandler_asm` ya se guardan en la pila los registros normales. Sin embargo no se guardan los alternativos ni los registros iy,ix. La función de reproducción de música utilia los registros alternativos y el iy por lo que tenemos que guardarlos en la pila y recuperarlos al terminar
 
 
 ## TODO
