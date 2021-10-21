@@ -7,7 +7,7 @@
   * [Conversion de musica](#conversion-de-musica)  
   * [Tamaño del binario y dirección de comienzo](#tama%C3%B1o-del-binario-y-direcci%C3%B3n-de-comienzo)  
   * [Reproduciendo la música](#reproduciendo-la-m%C3%BAsica)  
-* [Sesión V1-4.3](#sesi%C3%B3n-v1-43-m%C3%BAsica-por-interrupciones-en-ensamblador-z80-con-cpctelera)
+* [Sesión V1-4.3: Música por interrupciones en ensamblador Z80 con CPCtelera](#sesi%C3%B3n-v1-43-m%C3%BAsica-por-interrupciones-en-ensamblador-z80-con-cpctelera)
   * [Control por interrupciones](#control-por-interrupciones)  
  
 # Sesión V1-4.1: Motivación, esfuerzo y tiempo para crear Videojuegos en ensamblador (I)
