@@ -12,8 +12,6 @@
 ## TODO
 
 En este vídeo hacemos una revisión de las dudas frecuentes y damos una serie de consejos útiles respecto a la gestión del proyecto de creación de un videojuego:
-   - Ejemplos de reutilización de memoria
-   - Confusiones respecto al espacio ocupado por el binario
    - Problemas de actualización del DSK por bloqueos de escritura en Windows
    - Problemas de incorrecta recompilación tras modificación de makefiles
    - Problemas derivados del efecto del raster de pantalla
