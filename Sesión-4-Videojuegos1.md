@@ -336,6 +336,28 @@ Para establecer esta función como rutina de atención a las interrupciones llam
 
 Si ejecutamos ahora, veremos el juego (sin sonido todavía). Se está llamando a la rutina de atención a la interrupción, pero no lo vemos. Para comprobarlo vamos a poner un **punto de ruptura**
 
+Buscamos en el fichero `practica.map` el símbolo `isr`.Vemos que la rutina está en la dirección `0x0E97` 
+
+```
+     [...]
+     00000E71  bullet_draw                        
+     00000E77  bullet_erase                       
+     00000E97  isr                                
+     00000ECF  _main                              
+     00000F67  ball_draw                          
+     00000F6F  ball_update 
+     [...]
+```
+
+**Ejecutamos** el juego y antes de que arranque lo ponemos en pausa. Vamos a la dirección 0x0E97 y ponemos un **punto de ruptura**
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-4/isr-01.png)
+
+Es importante marcar la opción **write** para acceder a la ram (ram y rom comparten las partes bajas de la memoria)
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-4/isr-02.gif)
+
+En la animación vemos que efectivamente la rutina de atención a la interrupcion se está ejecutando
 
 ### Cambiando el color del borde
 
