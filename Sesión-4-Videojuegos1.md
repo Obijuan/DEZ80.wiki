@@ -238,23 +238,32 @@ El ponerlo en el bucle principal nos garantiza que se llama a la función de mú
 
 si lo probamos veremos que funciona... se escucha la música... pero va ¡MUY RÁPIDO!
 
+Esto es porque esa música se ha creado a **25Hz**, por lo que hay que llamar desde el bucle principal a la frecuencia de 25hz, en vez de 50Hz
+
+```asm
+    [...]
+    ;;-- Wait for the raster to finish
+    call cpct_waitVSYNC_asm
+
+    ;;-- Toggle the play_music variable
+    ld a,(play_music)
+    xor #1
+    ld (play_music), a
+
+    jr z, main_loop
+
+    ;;-- Update the music!
+    ;;-- It is refresh at the rate speed of 25Hz
+    call cpct_akp_musicPlay_asm
+    
+    jr main_loop
+
+; -- Aux variable for playing the music
+; -- at the rate of 25Hz
+play_music: .db 0
+```
 
 
 ## TODO
 
-Voy a probar primero con la música que usa en el vídeo...
-
-
-Explicamos cómo reproducir música en ensamblador Z80 en Amstrad CPC, utilizando CPCtelera y las funciones de reproducción de Arkos Tracker:
-   - Uso de las funciones cpct_akp_musicInit_asm y cpct_akp_musicPlay_asm
-   - Uso de las herramientas automatizadas de conversión (music_conversion.mk) para convertir músicas al compilar
-   - Ubicando la música en una posición concreta de la memoria 
-   - Estudiando la ubicación exacta de cosas en memoria y sus efectos en el fichero binario resultante
-   - Padding: rellenado con ceros para la ubicación de datos en memoria
-   - Funcionamiento y carga de los binarios en memoria
-   - Modificación de la posición de inicio del código generado y ubicación tras los datos (la música)
-   - Reproducción de música a 50Hz y ajustes sencillos para reproducirla a 25Hz
-   - Uso de la operación XOR para cambiar de 0 a 1 y de 1 a 0
-   - Ahorro de comprobaciones usando CP tras operaciones aritméticas
-   - Uso de Call Z para llamada condicional a una función
 
