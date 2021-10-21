@@ -133,7 +133,7 @@ Esta es la nueva cabecera del xml (princess7_2.aks)
 ...
 ```
 
-He encontrado más información. En este fork de cpctelera han añadido macros para convertir desde arkos 2: https://github.com/cmp102/cpctelera/tree/a2c567f8b5bc2b092d68e865c12c74dd7c502938
+He encontrado más información. En este fork de cpctelera han añadido macros para convertir desde arkos 2: https://github.com/cmp102/cpctelera/tree/arkostracker2
 
 De momento, para las pruebas voy a usar la música generada con Arkos 1...
 
