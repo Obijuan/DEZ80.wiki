@@ -363,13 +363,44 @@ En la animación vemos que efectivamente la rutina de atención a la interrupcio
 
 ### Cambiando el color del borde
 
+Vamos a cambiar el **color del borde** durante la rutina de atencion a la interrupción para poder "verla". El color se cambia llamando a la rutina [cpct_setPALColour-asm](https://lronaldo.github.io/cpctelera/files/video/cpct_setPALColour-asm.html)
+
+Cada interrupción se produce **6 veces** por fotograma. En cada una de ellas usaremos un color, y lo iteraremos 6 veces, desde el valor `0x10` al `0x16`
+
+```asm
+color: .db 0x10
+
+isr:: 
+
+  ld l, #16  ;;-- Establecer color del borde
+  ld a, (color)
+  ld h, a
+  call cpct_setPALColour_asm
+  ld a, (color)
+  inc a
+  cp #0x16
+  jr nz, continue
+    ;;-- Reset color
+    ld a, #0x10
+ 
+  continue:
+    ld (color),a 
+
+  ret
+```
+
+Esto es lo que vemos:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-4/isr-02.png)
+
+Cada una de las **franjas de color** representa una de las 6 interrupciones
 
 ### Control por interrupciones
 
 
 
 * 
-* https://lronaldo.github.io/cpctelera/files/video/cpct_setPALColour-asm.html
+* 
 
 
 ## TODO
