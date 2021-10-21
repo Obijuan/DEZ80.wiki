@@ -435,16 +435,3 @@ isr:
 
 Al configurar la isr con la función `cpct_setInterruptHandler_asm` ya se guardan en la pila los registros normales. Sin embargo no se guardan los alternativos ni los registros iy,ix. La función de reproducción de música utilia los registros alternativos y el iy por lo que tenemos que guardarlos en la pila y recuperarlos al terminar
 
-
-## TODO
-
-Continuamos insertando música en nuestro juego mediante el uso de una Interrupt Service Routine (ISR, Rutina de Gestión de Interrupciones):
-  
-   - Problemas potenciales de llamar a funciones en una interrupción
-      - Modificaciones en el conjunto alternativo de registros
-      - Accediendo al contenido del conjunto alternativo de registros por intercambio
-      - Cuidado con la memoria RAM y la ROM al poner breakpoints
-      - Salvando correctamente el conjunto alternativo de registros
-   - Analizando el problema de la modificación de registros en interrupciones
-   - Otros posibles usos de las rutinas de interrupción (ISR)
-
