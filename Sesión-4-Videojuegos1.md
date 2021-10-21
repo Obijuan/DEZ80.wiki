@@ -137,7 +137,7 @@ He encontrado más información. En este fork de cpctelera han añadido macros p
 
 De momento, para las pruebas voy a usar la música generada con Arkos 1...
 
-## Reproduciendo la música
+## Tamaño del binario y dirección de comienzo
 
 El fichero binario que se genera `obj/practica.bin` ocupa 19K!!!
 
@@ -174,6 +174,25 @@ Z80CODELOC := 0x4000
 ```
 
 En `Z80CODELOC` ponemos la dirección `0x077F`
+
+Ahora al compilar vemos que el programa comienza en la dirección 0x0040 y termina en la 0x12A6 
+
+```
+[...]
+Binary file start = 00000040
+Records start     = 00000040
+Highest address   = 000012A6
+[...]
+```
+
+El nuevo binario ocupa `4.7K`
+
+```
+$ ls -lh obj/practica.bin
+-rw-rw-r-- 1 obijuan obijuan 4,7K oct 21 16:38 obj/practica.bin
+```
+
+## Reproduciendo la música
 
 ## TODO
 
