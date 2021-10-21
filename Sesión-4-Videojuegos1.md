@@ -10,8 +10,9 @@
 * [Sesión V1-4.3: Música por interrupciones en ensamblador Z80 con CPCtelera](#sesi%C3%B3n-v1-43-m%C3%BAsica-por-interrupciones-en-ensamblador-z80-con-cpctelera)
   * [Problema: Bucle principal grande](#problema-bucle-principal-grande)
   * [Rutina de atención a la interrupción inicial](#rutina-de-atenci%C3%B3n-a-la-interrupci%C3%B3n-inicial)  
-  * [Control por interrupciones](#control-por-interrupciones)  
   * [Cambiando el color del borde](#cambiando-el-color-del-borde)  
+  * [Control por interrupciones](#control-por-interrupciones)  
+  
  
 # Sesión V1-4.1: Motivación, esfuerzo y tiempo para crear Videojuegos en ensamblador (I)
 
