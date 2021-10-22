@@ -16,6 +16,8 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/d9uYDXdXb6I/0.jpg)](https://www.youtube.com/watch?v=d9uYDXdXb6I&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=21)
 
+Usaremos un tilemap de 166 maps (de 4x4) de ancho y 17 tiles de alto. En la pantalla pintamos una anchura de 40 tiles
+
 ## TODO
 
 Vemos como implementar un simple efecto de scroll por software desplazando un mapa de tiles, utilizando las funciones de dibujado de tilemaps de CPCtelera:
