@@ -224,24 +224,22 @@ Desde el main llamamos a las funciones del mapa (desde el bucle principal)
     jp main_loop
 ```
 
+Como estamos usando el teclado, hay que incluir en map2.s el fichero de las constantes el teclado. Sin embargo, como también se usa en hero.s, hay un buffer que se redefine y da error. Para solucionarlo hay que copiar el fichero keyboard.s de cpctelera a nuestra carpeta de proyectos con el nombre `keyboard.s.h`, y eliminar esta línea:
+
+```asm
+_cpct_keyboardStatusBuffer:: .ds 10
+```
+
+¡Nuestro programa ya hace scroll!
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-5/scroll-01.gif)
+
+El problema que hay ahora es que va **3 veces más lento!!!***. Este scroll pesa mucho
+
+# Sesión V1-5.3: Scroll por software + double buffer en ensamblador Z80
+
+* [Vídeo 22. Scroll por software + double buffer en ensamblador Z80](https://www.youtube.com/watch?v=xMKCECUQs04&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=22)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/xMKCECUQs04/0.jpg)](https://www.youtube.com/watch?v=xMKCECUQs04&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=22)
+
 ## TODO
-
-Usaremos un tilemap de 166 maps (de 4x4) de ancho y 17 tiles de alto. En la pantalla pintamos una anchura de 40 tiles
-
-Vemos como implementar un simple efecto de scroll por software desplazando un mapa de tiles, utilizando las funciones de dibujado de tilemaps de CPCtelera:
-   - Explicación teórica básica de qué es y cómo funciona el efecto de scroll
-   - Identificación de los parámetros que necesita easytilemap
-   - Cómo desplazarse en el tilemap usando los parámetros para redibujar
-   - Problemas de modificación de makefiles sin hacer "clean" antes
-   - Conversión de un tilemap más grande y uso en memoria
-   - Uso de constantes para evitar modificar números mágicos en el código
-   - Concepto de viewport o ventana que se desplaza sobre un mapa
-   - Manejo de un puntero como variable en memoria
-   - Entendiendo cómo funciona el desplazamiento en memoria del viewport
-   - Visualización del viewport y el funcionamiento del puntero en memoria
-   - Entendiendo el concepto de puntero como variable en memoria
-   - Visualizando el tilemap en memoria en hexadecimal y ASCII
-   - Detalle sobre la instrucción "INC (HL)" y diferencias en 8 y 16 bits
-   - Problema de multiple definición por inclusión de ficheros con definiciones
-   - Problema de lentitud del efecto de scroll por software y raster
-
