@@ -110,6 +110,65 @@ initialize_game:
 
 Para implementar el scroll voy a poner el mismo mapa del vídeo. Se encuentra en el repositorio del juego [kungfuguns](https://github.com/lronaldo/kungfuguns)
 
+El mapa que viene tiene una anchura de 320. En el vídeo usan uno de 166, así que voy a usar el mismo. Desde el tiled cambio el tamaño y genero el fichero level0_166.tmx que ya tiene ese tamaño
+
+En el fichero map2.s se definen las constantes y se lee el nuevo mapa:
+
+```asm
+.area _DATA
+.area _CODE
+;;==============================================
+;;==============================================
+;; PRIVATE DATA
+;;==============================================
+;;==============================================
+
+.include "cpctelera.h.s"
+.globl _g2_tileset
+.globl _g2_level0
+
+;;-- Constants
+map2_width = 166  ; Map total width
+map2_height = 17  ; 
+
+;;-- Variables
+viewp_ptr:  .dw #_g2_level0  ;;-- Pointer of the viewport
+
+;;=========================================
+;; Map initialization
+;;=========================================
+map2_initialize::
+
+  ;;-- Draw the map
+  ;;-- Configure the tileset
+  ld hl,#_g2_tileset
+  call cpct_etm_setTileset2x4_asm
+
+  ret
+
+;;=========================================
+;; Draw the map
+;;=========================================
+map2_draw::
+
+  ;;-- Draw the level0
+  ld hl, (viewp_ptr)
+  push hl
+  ld hl,#0xC000
+  push hl
+  ld bc,#0x0000   ;;-- Tile 0,0
+  ld de,#0x1128   ;;-- Height/Width in tiles (of the map)
+  ld a,#map2_width   ;;-- Number of tiles in the row
+  call cpct_etm_drawTileBox2x4_asm  ;; Draw the map!!
+  ret
+```
+
+También he comentado la bola que se movía, la colisión y la bala. Sólo he dejado el héroe (comecocos). Esto es lo que sale ahora:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-5/mapa-1.png)
+
+Los colores cambian con respecto al vídeo porque estoy usando la paleta anterior. De momento lo dejo así
+
 ## TODO
 
 Usaremos un tilemap de 166 maps (de 4x4) de ancho y 17 tiles de alto. En la pantalla pintamos una anchura de 40 tiles
