@@ -3,7 +3,7 @@
 * [Sesión V1-5.1: Revisión de dudas y Consejos en ensamblador Z80](#sesi%C3%B3n-v1-51-revisi%C3%B3n-de-dudas-y-consejos-en-ensamblador-z80)  
 * [Sesión V1-5.2: Efecto de scroll por software en ensamblador Z80](#sesi%C3%B3n-v1-52-efecto-de-scroll-por-software-en-ensamblador-z80)  
   * [Llevando el mapa a map.s](#llevando-el-mapa-a-maps)  
-
+  * [Poniendo el mapa del oeste](#poniendo-el-mapa-del-oeste)  
 
 # Sesión V1-5.1: Revisión de dudas y Consejos en ensamblador Z80
 
