@@ -16,9 +16,103 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/d9uYDXdXb6I/0.jpg)](https://www.youtube.com/watch?v=d9uYDXdXb6I&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=21)
 
-Usaremos un tilemap de 166 maps (de 4x4) de ancho y 17 tiles de alto. En la pantalla pintamos una anchura de 40 tiles
+## Llevando el mapa a map.s
+
+Refactorizamos el juego para llevarnos el mapa actual (el laberinto) al fichero map.s, que se llama desde main. Así es como lo tenemos:
+
+```asm
+.area _DATA
+.area _CODE
+;;==============================================
+;;==============================================
+;; PRIVATE DATA
+;;==============================================
+;;==============================================
+
+.include "cpctelera.h.s"
+.globl _g_tileset
+.globl _level0
+
+;;-- Constants
+map_width = 40
+map_height = 32
+
+;;-- Variables
+viewp_ptr:  .dw #_level0  ;;-- Pointer of the viewport
+
+;;=========================================
+;; Map initialization
+;;=========================================
+map_initialize::
+
+  ;;-- Draw the map
+  ;;-- Configure the tileset
+  ld hl,#_g_tileset
+  call cpct_etm_setTileset2x4_asm
+
+  ret
+
+;;=========================================
+;; Draw the map
+;;=========================================
+map_draw::
+
+  ;;-- Draw the level0
+  ld hl, (viewp_ptr)
+  push hl
+  ld hl,#0xC000
+  push hl
+  ld bc,#0x0000   ;;-- Tile 0,0
+  ld de,#0x2028   ;;-- Height/Width in tiles (of the map)
+  ld a,#0x28      ;;-- Number of tiles in the row
+  call cpct_etm_drawTileBox2x4_asm  ;; Draw the map!!
+  ret
+```
+
+La **inicialización** del `main.s` queda así:
+
+```asm
+;;============================================
+;; GAME INITIALIZATION
+;;============================================
+initialize_game:
+  ;;-- Disable Amstrad firmware. Needed for changing
+  ;;-- the video mode
+  call cpct_disableFirmware_asm
+
+  ;;-- Change the video modeo to 0 (160x200 16 colors)
+  ld c,#0
+  call cpct_setVideoMode_asm
+
+  ;;-- Change the color palette
+  ld hl, #_sprite_palette
+  ld de, #16
+  call cpct_setPalette_asm
+
+  ;;-- Initialize the music
+  ld DE, #_song_princess7
+  call cpct_akp_musicInit_asm
+
+  ;;-- Set ISR
+  ld hl, #isr
+  call cpct_setInterruptHandler_asm
+
+  ;;-- Map initialization
+  call map_initialize
+
+  ;;-- Draw the map
+  call map_draw
+
+  ret
+```
+
+## Poniendo el mapa del oeste
+
+Para implementar el scroll voy a poner el mismo mapa del vídeo. Se encuentra en el repositorio del juego xxxx
 
 ## TODO
+
+Usaremos un tilemap de 166 maps (de 4x4) de ancho y 17 tiles de alto. En la pantalla pintamos una anchura de 40 tiles
 
 Vemos como implementar un simple efecto de scroll por software desplazando un mapa de tiles, utilizando las funciones de dibujado de tilemaps de CPCtelera:
    - Explicación teórica básica de qué es y cómo funciona el efecto de scroll
