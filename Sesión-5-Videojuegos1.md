@@ -235,7 +235,7 @@ _cpct_keyboardStatusBuffer:: .ds 10
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-5/scroll-01.gif)
 
-El problema que hay ahora es que va **3 veces más lento!!!***. Este scroll pesa mucho
+El problema que hay ahora es que va **3 veces más lento!!!**. Este scroll pesa mucho
 
 # Sesión V1-5.3: Scroll por software + double buffer en ensamblador Z80
 
