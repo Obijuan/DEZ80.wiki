@@ -172,6 +172,8 @@ También he comentado la bola que se movía, la colisión y la bala. Sólo he de
 
 Los colores cambian con respecto al vídeo porque estoy usando la paleta anterior. De momento lo dejo así
 
+## Haciendo scroll del mapa
+
 ## TODO
 
 Usaremos un tilemap de 166 maps (de 4x4) de ancho y 17 tiles de alto. En la pantalla pintamos una anchura de 40 tiles
