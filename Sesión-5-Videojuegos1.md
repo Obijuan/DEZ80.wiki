@@ -108,7 +108,7 @@ initialize_game:
 
 ## Poniendo el mapa del oeste
 
-Para implementar el scroll voy a poner el mismo mapa del vídeo. Se encuentra en el repositorio del juego xxxx
+Para implementar el scroll voy a poner el mismo mapa del vídeo. Se encuentra en el repositorio del juego [kungfuguns](https://github.com/lronaldo/kungfuguns)
 
 ## TODO
 
