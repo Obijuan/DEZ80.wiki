@@ -175,6 +175,55 @@ Los colores cambian con respecto al vídeo porque estoy usando la paleta anterio
 
 ## Haciendo scroll del mapa
 
+Para hacer scroll del mapa hay que incrementar la variable `viewp_ptr`. Definimos estas dos nuevas funciones en **map2.s**:
+
+```asm
+;;=========================================
+;; Checks keyboard and scrolls the map
+;;=========================================
+map2_update::
+  ;;-- Check for key 'D' being pressed
+  ld hl, #Key_D               ;;-- hl = Key_D Keycode
+  call cpct_isKeyPressed_asm
+  ret z
+
+    ;;-- D is pressed
+    call map2_scrollRight
+  
+  ret
+
+;;=========================================
+;; Scrolls the map to the right
+;;=========================================
+map2_scrollRight::
+  ld hl, (viewp_ptr)
+  inc hl
+  ld (viewp_ptr), hl
+  
+  ret
+```
+
+Una es para **hacer scroll** y la otra para **actualizar el mapa** cuando se aprieta la tecla
+
+Desde el main llamamos a las funciones del mapa (desde el bucle principal)
+
+```asm
+  main_loop:
+
+    call hero_erase     ;; Erase the hero
+
+    call hero_update     ;; Update the Hero
+    call map2_update      ;; Update the map
+ 
+    call hero_draw      ;;-- Draw the hero
+    call map2_draw
+  
+    ;;-- Wait for the raster to finish
+    call cpct_waitVSYNC_asm
+
+    jp main_loop
+```
+
 ## TODO
 
 Usaremos un tilemap de 166 maps (de 4x4) de ancho y 17 tiles de alto. En la pantalla pintamos una anchura de 40 tiles
