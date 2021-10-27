@@ -4,6 +4,7 @@
 * [Sesión V1-5.2: Efecto de scroll por software en ensamblador Z80](#sesi%C3%B3n-v1-52-efecto-de-scroll-por-software-en-ensamblador-z80)  
   * [Llevando el mapa a map.s](#llevando-el-mapa-a-maps)  
   * [Poniendo el mapa del oeste](#poniendo-el-mapa-del-oeste)  
+  * [Haciendo Scroll del mapa](#haciendo-scroll-del-mapa)  
 
 # Sesión V1-5.1: Revisión de dudas y Consejos en ensamblador Z80
 
