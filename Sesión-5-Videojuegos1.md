@@ -8,6 +8,7 @@
 * [Sesión V1-5.3: Scroll por software + doble buffer en ensamblador z80](#sesi%C3%B3n-v1-53-scroll-por-software--double-buffer-en-ensamblador-z80)  
   * [Estimando el tiempo en dibujar el mapa](#estimando-el-tiempo-en-dibujar-el-mapa)  
   * [Doble buffer](#doble-buffer)  
+* [Sesión v1-5.4: Planificando y preparando la entrega](#sesi%C3%B3n-v1-54-planificando-y-preparando-la-entrega)  
 
 # Sesión V1-5.1: Revisión de dudas y Consejos en ensamblador Z80
 
