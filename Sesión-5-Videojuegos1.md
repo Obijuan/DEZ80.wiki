@@ -434,10 +434,21 @@ El scroll ya funciona bien. El personaje parpadea porque se está dibujando sól
 
 # Sesión V1-5.4: Planificando y preparando la entrega
 
-* [Vídeo 22. Planificando y preparando la entrega](https://www.youtube.com/watch?v=LhRqdI9UhqY&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=23)
+* [Vídeo 23. Planificando y preparando la entrega](https://www.youtube.com/watch?v=LhRqdI9UhqY&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=23)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/LhRqdI9UhqY/0.jpg)](https://www.youtube.com/watch?v=LhRqdI9UhqY&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=23)
 
 
 ## TODO
 
+http://cpcrulez.fr/emulateurs_UTIL-CDT-CDT2WAV.htm
+
+```
+java -jar CDT2WAV.jar
+```
+
+# Sesión 6: Llamar a funciones en C desde ensamblador del Z80
+
+* [Vídeo 24. Llamar a funciones en C desde ensamblador del Z80](https://www.youtube.com/watch?v=Q7XMgQfmXgU&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=24)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/Q7XMgQfmXgU/0.jpg)](https://www.youtube.com/watch?v=Q7XMgQfmXgU&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=24)
