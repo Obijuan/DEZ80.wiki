@@ -303,6 +303,8 @@ Para poder redibujar el mapa, y además solucionar problemas de flikering... **N
 
 ## Doble buffer
 
+La idea es dibujar en otra parte de la memoria, de forma que la imagen que saque el raster permanezca fija durante todo el proceso. Mientras el raster actua, en paralelo se dibuja en la parte de la memoria oculta. Al terminar el raster se dibujará esta nueva imagen (que es estable). Y así se continúa todo el rato: mientras una la usa el raster, se dibujar en la otra. Y luego se cambian
+
 ## TODO
 
 Analizamos el rendimiento del scroll por software implementado en la sesión anterior (https://www.youtube.com/watch?v=d9uYD...) y buscamos soluciones y mejoras utilizando doble buffer:
