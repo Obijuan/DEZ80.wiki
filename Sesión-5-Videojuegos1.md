@@ -431,5 +431,12 @@ Este es el **resultado**:
 
 El scroll ya funciona bien. El personaje parpadea porque se está dibujando sólo en uno de los buffers (y no en el otro)
 
+# Sesión V1-5.4: Planificando y preparando la entrega
+
+* [Vídeo 22. Planificando y preparando la entrega](https://www.youtube.com/watch?v=LhRqdI9UhqY&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=23)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/LhRqdI9UhqY/0.jpg)](https://www.youtube.com/watch?v=LhRqdI9UhqY&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=23)
+
+
 ## TODO
 
