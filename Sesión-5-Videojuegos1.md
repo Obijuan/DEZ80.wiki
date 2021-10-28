@@ -299,7 +299,7 @@ Si se **comenta** la llamada `call map2_draw` para que no se redibuje el mapa, e
 
 Viendo ese color verde, si hay que dibujar 6 sprites ya nos hemos comido todo el tiempo del fotograma. Y no sólo eso. Sino que hay sprites que se dibujan cuando el raster va por la mitad, y nunca se verán en pantalla porque el raster ya ha pasado (en ese momento no estaban en la memoria de video, se han añadido después, por lo que ya no se ven). Todo esto genera probelmas de **flikering** (parpadeos)
 
-Para poder redibujar el mapa, y además solucionar problemas de flikering... utilizamos el **doble buffer**
+Para poder redibujar el mapa, y además solucionar problemas de flikering... **NO HAY QUE DIBUJAR** directamente en la memoria de vídeo,  sino que ha que utilizar el **doble buffer**
 
 ## Doble buffer
 
