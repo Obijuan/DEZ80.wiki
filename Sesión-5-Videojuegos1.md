@@ -243,4 +243,77 @@ El problema que hay ahora es que va **3 veces más lento!!!**. Este scroll pesa 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/xMKCECUQs04/0.jpg)](https://www.youtube.com/watch?v=xMKCECUQs04&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=22)
 
+## Estimando el tiempo en dibujar el mapa
+
+Dibujar el mapa lleva mucho tiempo. Tarda **3 veces** más que cuando no se redibuja. En la documentación de cpctelera se encuentra el tiempo que tarda (parametrizado). Para este ejemplo tarda 50.000µs (50ms). El raster tarda aproximadamente 20ms (un poquito menos) en dibujar un fotograma. Por eso, ahora estamos tardando en torno a 3 veces más
+
+Vamos a hacer un experimento para verlo "visualmente", cambiando el **color del borde**. Para ello usamos esta **macro**:
+
+```asm
+;;===============================
+;; Macro: Change the border color
+;; Useful for debuging
+;;===============================
+.macro setBorder color
+    ;;-- H: Set the color
+    ;;-- L: 0x10 means Border color
+    ld hl, #0x'color'10  ;-- The character ' is used for concatenating elements
+    call cpct_setPALColour_asm
+.endm
+```
+En el **bucle principal** ponemos el **color del borde a 1**. Antes de dibujar el personaje lo cambiamos a **2**, y al terminar lo ponemos otra vez a 1. De esta forma vemos cuánto tarda en dibujarse el personaje. El resto del tiempo se dedica al mapa
+
+El personaje que tengo en mi programa es pequeño. Voy a dibujarlo 3 veces para que tarde más tiempo y poder verlo mejor (como en el vídeo). Este es el bucle principal:
+
+```asm
+main_loop:
+
+    setBorder 1
+
+    call hero_erase     ;; Erase the hero
+    call hero_update     ;; Update the Hero
+    call map2_update      ;; Update the map
+
+    setBorder 2
+    call hero_draw      ;;-- Draw the hero
+    call hero_draw
+    call hero_draw
+    setBorder 1
+
+    ;call map2_draw
+  
+    ;;-- Wait for the raster to finish
+    call cpct_waitVSYNC_asm
+
+    jp main_loop
+```
+
+Esto es lo que vemos al ejecutarlo:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-5/mapa-2.png)
+
 ## TODO
+
+Analizamos el rendimiento del scroll por software implementado en la sesión anterior (https://www.youtube.com/watch?v=d9uYD...) y buscamos soluciones y mejoras utilizando doble buffer:
+  
+   - Significado del parpadeo en franjas de color de borde de pantalla
+   - Problema de tardar en dibujar más que el raster
+   - Doble buffer: dibujado fuera de memoria de vídeo que no se muestra en pantalla
+   - Mover el puntero de memoria de vídeo para intercambiar entre buffers de pantalla
+   - Código automodificable: usando los valores inmediatos del código máquina como variables
+   - Uso de constantes con direcciones de memoria para apuntar al código automodificable
+   - Identificando y corrigiendo problemas
+      - Cuidado al modificar funciones para recibir parámetros (y las llamadas ya existentes)
+      - Modificando la localización de la pila de programa para que no esté en el buffer secundario
+      - Problema de interpretación de operaciones aritméticas indirectas (XOR (HL))
+      - Necesidad de limpieza del buffer secundario antes de usarlo como buffer de pantalla (LDIR)
+   - Uso de pantallas más pequeñas para optimizar el scroll
+   - Necesidad del uso de doble buffer en general para dibujar en pantalla
+   - Sincronización a velocidad mínima para evitar cambios de velocidad en el juego
+   - Formas más rápidas de realizar el scroll por software (LDIR, PUSH y POP)
+   - Comparación de scroll por software con scroll por hardware
+   - Mantenimiento de la coherencia de redibujado con dos buffers (2 posiciones anteriores)
+   - Problema de repintado de sprites en condiciones de scroll por hardware
+   - Posibilidades de cambiar las condiciones de la pantalla usando el CRTC 
+      - Ejemplos: modo de 32 caracteres y modo de pantalla lineal
+
