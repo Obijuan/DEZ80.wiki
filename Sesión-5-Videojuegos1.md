@@ -281,7 +281,7 @@ main_loop:
     call hero_draw
     setBorder 1
 
-    ;call map2_draw
+    call map2_draw
   
     ;;-- Wait for the raster to finish
     call cpct_waitVSYNC_asm
@@ -293,12 +293,20 @@ Esto es lo que vemos al ejecutarlo:
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-5/mapa-2.png)
 
+En la parte superior se ve el **color verde**. Pero además este color **parpadea**. Lo verde es lo que tarda el personaje en dibujarse y lo gris el mapa. Primero se dibujar verde, luego gris hasta completar el fotograma. En el siguiente fotograma se dibuja todo gris y en el tercero también. Luego vuelve a comenzar. Por ese se ve que el verde parpadea: está sólo durante 1 fotograma, y durante 3 no se muestra. Por eso se ve parpadeando
+
+Si se **comenta** la llamada `call map2_draw` para que no se redibuje el mapa, entonces se verá el color verde **sin parpadeo**
+
+Viendo ese color verde, si hay que dibujar 6 sprites ya nos hemos comido todo el tiempo del fotograma. Y no sólo eso. Sino que hay sprites que se dibujan cuando el raster va por la mitad, y nunca se verán en pantalla porque el raster ya ha pasado (en ese momento no estaban en la memoria de video, se han añadido después, por lo que ya no se ven). Todo esto genera probelmas de **flikering** (parpadeos)
+
+Para poder redibujar el mapa, y además solucionar problemas de flikering... utilizamos el **doble buffer**
+
+## Doble buffer
+
 ## TODO
 
 Analizamos el rendimiento del scroll por software implementado en la sesión anterior (https://www.youtube.com/watch?v=d9uYD...) y buscamos soluciones y mejoras utilizando doble buffer:
   
-   - Significado del parpadeo en franjas de color de borde de pantalla
-   - Problema de tardar en dibujar más que el raster
    - Doble buffer: dibujado fuera de memoria de vídeo que no se muestra en pantalla
    - Mover el puntero de memoria de vídeo para intercambiar entre buffers de pantalla
    - Código automodificable: usando los valores inmediatos del código máquina como variables
