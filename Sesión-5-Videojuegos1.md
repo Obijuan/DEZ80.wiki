@@ -314,27 +314,122 @@ De la dirección de vídeo, los bits más significatimos se llaman **página** y
 
 Para cambiar la dirección de comienzo de la memoria de vídeo usamos las función  [cpct_setVideoMemoryPage](https://lronaldo.github.io/cpctelera/files/video/cpct_setVideoMemoryPage-s.html)  y [cpct_setVideoMemoryOffset](https://lronaldo.github.io/cpctelera/files/video/cpct_setVideoMemoryOffset-s.html)
 
+En **map2.s** definimos una variable que contiene el **puntero al buffer de video**:
 
+```asm
+videoPtr:   .dw #0x8000   ;;-- Video buffer address
+```
+
+La función de dibujado del mapa la modificamos para aceptar como parámetro (por DE) la dirección del buffer de video donde dibujar
+
+```asm
+;;=========================================
+;; Draw the full map
+;;
+;; INPUTS:
+;;   DE: Video memory location where to draw
+;;=========================================
+map2_draw::
+
+  ;;-- Draw the level0
+  ld hl, (viewp_ptr)   ;;-- Parameter for the cpct_etm_drawTileBox function
+  push hl              ;;-- Insert tilemap data pointer
+  push de              ;;-- Inser the videomemory location
+  ld bc,#0x0000   ;;-- Tile 0,0
+  ld de,#0x1128   ;;-- Height/Width in tiles (of the map)
+  ld a,#map2_width   ;;-- Number of tiles in the row
+  call cpct_etm_drawTileBox2x4_asm  ;; Draw the map!!
+  ret
+```
+
+Y esta es la función que cambia los buffers. El cambio se hace con código automodificable. En l hay que cargar los valores 0x20 ó 0x30. La instrucción tiene dos bytes (el opcode 0x2E y luego el valor). Definimos la **etiqueta modifier** para que tenga la dirección de este valor 
+
+
+```asm
+;;=========================================
+;; Switches Video Buffers
+;;=========================================
+map2_switchBuffers::
+
+  ;-- Self modifiyin code. It contains the address of the inmediate value 
+  ;;-- to load in the l regiger
+  modifier = . + 1
+  ld l, #0x20  ;;-- 0x20 for memory address 0x8000, 0x30 for address 0xC0000 
+  call cpct_setVideoMemoryPage_asm
+
+  ;;-- Change the value (Next time it is called another values is used)
+  ld hl, #modifier
+  ld a, #0x10
+  xor (hl)       ;-- Change between 0x20 and 0x30 values
+  ld (modifier), a
+
+  ;-- Change the current video pointer
+  ld hl, #videoPtr+1
+  ld a, #0x40
+  xor (hl)
+  ld (videoPtr+1), a
+
+  ret
+```
+
+En el bucle principal, tras llamar a la función del sincronizado vertical, hacemos el cambio de los buffers:
+
+```asm
+main_loop:
+
+    setBorder 1
+
+    call hero_erase     ;; Erase the hero
+    call hero_update     ;; Update the Hero
+    call map2_update      ;; Update the map
+
+    setBorder 2
+    call hero_draw      ;;-- Draw the hero
+    call hero_draw
+    call hero_draw
+    setBorder 1
+
+    call map2_getVieoPtr
+    ex de,hl       ;;-- DE=Pointer to the videoBuffer
+    call map2_draw
+  
+    ;;-- Wait for the raster to finish
+    call cpct_waitVSYNC_asm
+
+    ;;-- Switch the buffers
+    call map2_switchBuffers
+
+    jp main_loop
+```
+
+Además tenemos que borrar el buffer que está en la dirección 0x8000 inicialmente, porque tendrá valores aleatorios que se dibujarían
+
+```asm
+;;=========================================
+;; Map initialization
+;;=========================================
+map2_initialize::
+
+  ;;-- Draw the map
+  ;;-- Configure the tileset
+  ld hl,#_g2_tileset
+  call cpct_etm_setTileset2x4_asm
+
+  ld hl, #0x8000
+  ld de, #0x8001
+  ld (hl), #00
+  ld bc, #0x4000
+  ldir
+
+  ret
+```
+Se utiliza la instrucción `ldir` que copia de la dirección de hl a de el número de bytes indicados en bc
+
+Este es el **resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-5/scroll-02.gif)
+
+El scroll ya funciona bien. El personaje parpadea porque se está dibujando sólo en uno de los buffers (y no en el otro)
 
 ## TODO
-
-Analizamos el rendimiento del scroll por software implementado en la sesión anterior (https://www.youtube.com/watch?v=d9uYD...) y buscamos soluciones y mejoras utilizando doble buffer:
-  
-   - Mover el puntero de memoria de vídeo para intercambiar entre buffers de pantalla
-   - Código automodificable: usando los valores inmediatos del código máquina como variables
-   - Uso de constantes con direcciones de memoria para apuntar al código automodificable
-   - Identificando y corrigiendo problemas
-      - Cuidado al modificar funciones para recibir parámetros (y las llamadas ya existentes)
-      - Modificando la localización de la pila de programa para que no esté en el buffer secundario
-      - Problema de interpretación de operaciones aritméticas indirectas (XOR (HL))
-      - Necesidad de limpieza del buffer secundario antes de usarlo como buffer de pantalla (LDIR)
-   - Uso de pantallas más pequeñas para optimizar el scroll
-   - Necesidad del uso de doble buffer en general para dibujar en pantalla
-   - Sincronización a velocidad mínima para evitar cambios de velocidad en el juego
-   - Formas más rápidas de realizar el scroll por software (LDIR, PUSH y POP)
-   - Comparación de scroll por software con scroll por hardware
-   - Mantenimiento de la coherencia de redibujado con dos buffers (2 posiciones anteriores)
-   - Problema de repintado de sprites en condiciones de scroll por hardware
-   - Posibilidades de cambiar las condiciones de la pantalla usando el CRTC 
-      - Ejemplos: modo de 32 caracteres y modo de pantalla lineal
 
