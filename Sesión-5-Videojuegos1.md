@@ -310,7 +310,11 @@ La **memoria de vídeo** va de la dirección `0xC000` hasta la `0xFFFF` por defe
 
 Lo importante es mantener la **coherencia** entre los **dos buffers**
 
-Para cambiar la dirección de comienzo de la memoria de vídeo usamos la función  [cpct_setVideoMemoryPage](https://lronaldo.github.io/cpctelera/files/video/cpct_setVideoMemoryPage-s.html)  
+De la dirección de vídeo, los bits más significatimos se llaman **página** y los menos significativos **offset**
+
+Para cambiar la dirección de comienzo de la memoria de vídeo usamos las función  [cpct_setVideoMemoryPage](https://lronaldo.github.io/cpctelera/files/video/cpct_setVideoMemoryPage-s.html)  y [cpct_setVideoMemoryOffset](https://lronaldo.github.io/cpctelera/files/video/cpct_setVideoMemoryOffset-s.html)
+
+
 
 ## TODO
 
