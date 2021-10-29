@@ -8,6 +8,8 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Q7XMgQfmXgU/0.jpg)](https://www.youtube.com/watch?v=Q7XMgQfmXgU&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=24)
 
+También podemos programar en C. El código C se traduce a ensamblador
+
 ## TODO
 
 Aprendemos a llamar a funciones con código escrito en lenguaje C, desde nuestros programas en ensamblador Z80:
