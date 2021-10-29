@@ -438,10 +438,13 @@ El scroll ya funciona bien. El personaje parpadea porque se está dibujando sól
 
 [![Click to see the youtube video](http://img.youtube.com/vi/LhRqdI9UhqY/0.jpg)](https://www.youtube.com/watch?v=LhRqdI9UhqY&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=23)
 
+Los ficheros CDT son los que contienen nuestro programa, en el formato contenedor de cinta de casete. Para cargalos en un amstrad real hay que convertirlo a fichero .wav (fichero de sonido). Luego se reproduce en el móvil y la salida de audio se lleva a un casete reproductor
+
+Para realizar la conversión a .wav se utiliza el programa [CDT2WAV](http://cpcrulez.fr/emulateurs_UTIL-CDT-CDT2WAV.htm)
 
 ## TODO
 
-http://cpcrulez.fr/emulateurs_UTIL-CDT-CDT2WAV.htm
+
 
 ```
 java -jar CDT2WAV.jar
