@@ -440,15 +440,29 @@ El scroll ya funciona bien. El personaje parpadea porque se está dibujando sól
 
 Los ficheros CDT son los que contienen nuestro programa, en el formato contenedor de cinta de casete. Para cargalos en un amstrad real hay que convertirlo a fichero .wav (fichero de sonido). Luego se reproduce en el móvil y la salida de audio se lleva a un casete reproductor
 
-Para realizar la conversión a .wav se utiliza el programa [CDT2WAV](http://cpcrulez.fr/emulateurs_UTIL-CDT-CDT2WAV.htm)
+Para realizar la conversión a .wav se utiliza el programa [CDT2WAV](http://cpcrulez.fr/emulateurs_UTIL-CDT-CDT2WAV.htm). El programa está en JAVA, por lo que es multiplataforma, aunque en la zona de descarga sólo estén disponibles los ficheros para _Windows.
+
+Una vez descargado y descromprimido el zip, se ejecuta con el siguiente comando:
+```
+java -jar CDT2WAV.jar
+```
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-5/cdt-01.png)
+
+Ahora abrimos el fichero .cdt generado con cpctelera al hacer make:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-5/cdt-02.png)
+
+La conversión se realiza automáticamente y se almacena en el mismo directorio donde estaba el fichero .cdt. Desde el cdt2wav podemos escuchar el sonido también
+
+Este es el fichero convertido: [practica.wav](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-5/practica.wav)
+
 
 ## TODO
 
 
 
-```
-java -jar CDT2WAV.jar
-```
+
 
 # Sesión 6: Llamar a funciones en C desde ensamblador del Z80
 
