@@ -9,6 +9,7 @@
   * [Estimando el tiempo en dibujar el mapa](#estimando-el-tiempo-en-dibujar-el-mapa)  
   * [Doble buffer](#doble-buffer)  
 * [Sesión v1-5.4: Planificando y preparando la entrega](#sesi%C3%B3n-v1-54-planificando-y-preparando-la-entrega)  
+  * [Conversión de CDT a WAV](#conversion-de-cdt-a-wav)  
 
 # Sesión V1-5.1: Revisión de dudas y Consejos en ensamblador Z80
 
