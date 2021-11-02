@@ -72,3 +72,4 @@ hero_update::
 
 ![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-6/enemigo-01.gif)  
 
+**¡¡CURSO TERMINADO!!** 😀️😀️😀️😀️😀️  ¡¡Gracias Fran!!
