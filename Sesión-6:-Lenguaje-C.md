@@ -8,25 +8,67 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Q7XMgQfmXgU/0.jpg)](https://www.youtube.com/watch?v=Q7XMgQfmXgU&list=PLmxqg54iaXrjA0wzZmc_HDeZxs-vDwDFS&index=24)
 
-También podemos programar en C. El código C se traduce a ensamblador
+También podemos programar en C. El código C se traduce a ensamblador. Desde el código en ensamblador podemos llamar a funciones escritas en C (que se ha traducido a ensamblador)
 
-## TODO
+Para llamar a la función sólo hay que hacer un call... pero hay que saber cómo pasar los parámetros. Y cómo lograr que desde C se acceda a nuestras estructuras
 
-Aprendemos a llamar a funciones con código escrito en lenguaje C, desde nuestros programas en ensamblador Z80:
-   - C se traduce a ensamblador: termina siendo como el resto del código ensamblador
-   - Implementando una pseudo-IA simple en C: seguimiento en eje X
-   - Análisis del código y decisión de dónde llamar a la IA
-   - Creación de una función vacía en C y análisis del código generado en ensamblador
-   - Llamada a una función escrita en C con call a la etiqueta generada
-   - Estructuras de datos en C y su relación con ensamblador
-   - Entendiendo cómo C traduce una estructura de datos a una distribución de bytes en memoria
-   - Declaración de una estructura en C con el mismo layout de memoria que las entidades de nuestros personajes
-   - Importancia del orden y tamaño de los campos de una estructura en C respecto a su layout en memoria
-   - Importancia de los tipos de datos en C y su relación con los valores no tipados de ensamblador
-   - Paso de parámetros en C usando la convención de llamada estándar (stdcall)
-   - Importancia de manejar correctamente la pila: debe dejarse en el mismo estado tras el call
-   - Sobrecarga burocrática en las llamadas en C respecto a ensamblador y costes asociados
-   - Analizando el código generado por la función de la pseudo-IA en C
-   - Uso de pocas variables en C permite que el código generado sea aceptable
-   - Uso de HL como puntero a la pila para obtener los parámetros sin usar POP
-   - Entendiendo el orden de los parámetros en la pila y el añadido de la dirección de retorno (creado por call)
+Partimos de una versión del juego SIN SCROLL (Se ha quitado)
+
+Vamos a colocar una segunda entidad que se programa mediante una IA muy básica: que nos siga el movimiento ddl programa principal
+
+La función en C la definimos en el fichero `enemy.c`:
+
+```c
+#include <cpctelera.h>
+
+typedef struct {
+    u8 x, y;
+    u8 w, h;
+    u8* spr;
+    u8* spr1;
+    u8 sn;
+    u8 cnt;
+    u8 jump;
+} TEntity ;
+
+void moveEnemy(TEntity* enemy, TEntity* myself) {
+
+  if (myself->x < enemy->x) {
+      --enemy->x;
+  } else if (myself->x > enemy->x) {
+      ++enemy->x;
+  }
+}
+```
+
+Y ahora lo llamamos desde hero.s:
+
+```c
+;;======================
+;; Updates the Hero
+;; DESTROYS: AF, BC, HL
+;;=======================
+hero_update::
+  call jumpControl      ;;-- Do jumps
+
+  ld ix, #hero_data
+  call checkUserInput   ;; Check if user pressed keys
+
+  ;;-- POner los parametros en la pila (de derecha a izquierda)
+  ld hl, #hero_data
+  push hl
+  ld hl, #hero2_data
+  push hl
+  call _moveEnemy
+
+  ;;-- Sacar parametros de la pila, porque la función en C 
+  ;;-- debe dejar la pila como estaba (convención)
+  pop af
+  pop af
+  ret
+```
+
+* Este es el **resultado**:
+
+![](https://github.com/Obijuan/DEZ80/raw/main/Wiki/RA2017-sesion-V1-6/enemigo-01.gif)  
+
